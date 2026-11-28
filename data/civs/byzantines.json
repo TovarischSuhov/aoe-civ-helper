@@ -282,46 +282,46 @@
   "stats": {
     "winRate": 48.09,
     "playRate": 1.59,
-    "picks": 9411,
+    "picks": 9401,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T13:06:23.000Z",
+    "updated": "2026-11-28T22:29:55.000Z",
     "window": "2026-09-05 → 2026-11-28",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/byzantines",
     "byMapType": {
       "open": {
-        "winRate": 47.74,
+        "winRate": 47.76,
         "playRate": 1.62,
-        "picks": 3100
+        "picks": 3103
       },
       "other": {
-        "winRate": 48.11,
+        "winRate": 48.05,
         "playRate": 1.58,
-        "picks": 5390
+        "picks": 5376
       },
       "closed": {
-        "winRate": 47.63,
-        "playRate": 1.51,
-        "picks": 718
+        "winRate": 47.75,
+        "playRate": 1.5,
+        "picks": 710
       },
       "nomad": {
-        "winRate": 55.75,
+        "winRate": 56.42,
         "playRate": 1.83,
-        "picks": 174
+        "picks": 179
       },
       "water": {
-        "winRate": 48.28,
-        "playRate": 1.82,
-        "picks": 29
+        "winRate": 48.48,
+        "playRate": 1.76,
+        "picks": 33
       }
     },
     "strongAgainst": [
       {
         "name": "tatars",
-        "games": 162,
-        "winRate": 61.11
+        "games": 160,
+        "winRate": 61.88
       },
       {
         "name": "saracens",
@@ -330,30 +330,25 @@
       },
       {
         "name": "britons",
-        "games": 195,
-        "winRate": 57.44
+        "games": 193,
+        "winRate": 56.48
+      },
+      {
+        "name": "magyars",
+        "games": 218,
+        "winRate": 55.05
       },
       {
         "name": "burmese",
         "games": 160,
         "winRate": 55
-      },
-      {
-        "name": "persians",
-        "games": 235,
-        "winRate": 54.89
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
-        "games": 111,
-        "winRate": 36.04
-      },
-      {
-        "name": "celts",
-        "games": 182,
-        "winRate": 39.56
+        "games": 113,
+        "winRate": 36.28
       },
       {
         "name": "portuguese",
@@ -362,13 +357,18 @@
       },
       {
         "name": "chinese",
-        "games": 238,
-        "winRate": 39.92
+        "games": 240,
+        "winRate": 39.58
+      },
+      {
+        "name": "celts",
+        "games": 181,
+        "winRate": 39.78
       },
       {
         "name": "sicilians",
-        "games": 178,
-        "winRate": 40.45
+        "games": 180,
+        "winRate": 41.11
       }
     ]
   },

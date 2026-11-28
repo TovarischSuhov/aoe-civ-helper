@@ -295,12 +295,12 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.39,
+    "winRate": 49.42,
     "playRate": 1.18,
-    "picks": 6969,
+    "picks": 6967,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T13:06:23.000Z",
+    "updated": "2026-11-28T22:29:55.000Z",
     "window": "2026-09-05 → 2026-11-28",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
@@ -309,27 +309,27 @@
       "other": {
         "winRate": 49.06,
         "playRate": 1.21,
-        "picks": 4117
+        "picks": 4109
       },
       "open": {
-        "winRate": 50.88,
+        "winRate": 50.86,
         "playRate": 1.18,
-        "picks": 2268
+        "picks": 2269
       },
       "closed": {
-        "winRate": 45.82,
+        "winRate": 46.44,
         "playRate": 0.98,
-        "picks": 467
+        "picks": 463
       },
       "nomad": {
-        "winRate": 48,
-        "playRate": 1.05,
-        "picks": 100
+        "winRate": 46.73,
+        "playRate": 1.1,
+        "picks": 107
       },
       "water": {
-        "winRate": 35.29,
-        "playRate": 1.07,
-        "picks": 17
+        "winRate": 42.11,
+        "playRate": 1.01,
+        "picks": 19
       }
     },
     "strongAgainst": [
@@ -350,20 +350,25 @@
       },
       {
         "name": "portuguese",
-        "games": 120,
-        "winRate": 58.33
+        "games": 121,
+        "winRate": 58.68
       },
       {
-        "name": "saxons",
-        "games": 100,
-        "winRate": 58
+        "name": "varangians",
+        "games": 127,
+        "winRate": 57.48
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
-        "games": 85,
-        "winRate": 40
+        "games": 84,
+        "winRate": 38.1
+      },
+      {
+        "name": "vikings",
+        "games": 112,
+        "winRate": 41.07
       },
       {
         "name": "mayans",
@@ -373,17 +378,12 @@
       {
         "name": "chinese",
         "games": 197,
-        "winRate": 41.62
+        "winRate": 42.13
       },
       {
         "name": "vietnamese",
-        "games": 124,
-        "winRate": 41.94
-      },
-      {
-        "name": "vikings",
-        "games": 113,
-        "winRate": 42.48
+        "games": 122,
+        "winRate": 42.62
       }
     ]
   },

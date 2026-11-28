@@ -338,75 +338,75 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.39,
-    "playRate": 1.7,
-    "picks": 10015,
+    "winRate": 47.43,
+    "playRate": 1.69,
+    "picks": 9999,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T13:06:23.000Z",
+    "updated": "2026-11-28T22:29:55.000Z",
     "window": "2026-09-05 → 2026-11-28",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/lithuanians",
     "byMapType": {
+      "open": {
+        "winRate": 47.38,
+        "playRate": 1.7,
+        "picks": 3261
+      },
       "other": {
-        "winRate": 47.51,
-        "playRate": 1.72,
-        "picks": 5837
+        "winRate": 47.52,
+        "playRate": 1.71,
+        "picks": 5816
       },
       "closed": {
-        "winRate": 46.13,
-        "playRate": 1.5,
-        "picks": 711
-      },
-      "open": {
-        "winRate": 47.32,
-        "playRate": 1.7,
-        "picks": 3265
+        "winRate": 45.9,
+        "playRate": 1.49,
+        "picks": 708
       },
       "nomad": {
-        "winRate": 49.69,
-        "playRate": 1.72,
-        "picks": 163
+        "winRate": 50.59,
+        "playRate": 1.74,
+        "picks": 170
       },
       "water": {
-        "winRate": 48.72,
-        "playRate": 2.45,
-        "picks": 39
+        "winRate": 52.27,
+        "playRate": 2.35,
+        "picks": 44
       }
     },
     "strongAgainst": [
       {
         "name": "portuguese",
-        "games": 177,
-        "winRate": 54.8
+        "games": 179,
+        "winRate": 55.31
+      },
+      {
+        "name": "incas",
+        "games": 146,
+        "winRate": 54.79
+      },
+      {
+        "name": "georgians",
+        "games": 132,
+        "winRate": 54.55
       },
       {
         "name": "sicilians",
-        "games": 181,
-        "winRate": 54.14
+        "games": 182,
+        "winRate": 54.4
       },
       {
         "name": "saxons",
         "games": 163,
         "winRate": 53.99
-      },
-      {
-        "name": "incas",
-        "games": 145,
-        "winRate": 53.79
-      },
-      {
-        "name": "georgians",
-        "games": 132,
-        "winRate": 53.03
       }
     ],
     "weakAgainst": [
       {
         "name": "koreans",
-        "games": 165,
-        "winRate": 38.18
+        "games": 164,
+        "winRate": 38.41
       },
       {
         "name": "mapuche",
@@ -414,19 +414,19 @@
         "winRate": 39.22
       },
       {
-        "name": "hindustanis",
-        "games": 178,
-        "winRate": 40.45
+        "name": "mayans",
+        "games": 197,
+        "winRate": 40.61
       },
       {
-        "name": "mayans",
-        "games": 199,
-        "winRate": 41.21
+        "name": "hindustanis",
+        "games": 178,
+        "winRate": 41.01
       },
       {
         "name": "turks",
-        "games": 150,
-        "winRate": 42
+        "games": 151,
+        "winRate": 41.72
       }
     ]
   },
