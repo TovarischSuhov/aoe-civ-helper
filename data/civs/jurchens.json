@@ -366,40 +366,40 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 46.1,
+    "winRate": 46.07,
     "playRate": 1.17,
     "picks": 6883,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T13:27:31.000Z",
+    "updated": "2026-11-29T22:42:24.000Z",
     "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/jurchens",
     "byMapType": {
+      "open": {
+        "winRate": 46.59,
+        "playRate": 1.17,
+        "picks": 2230
+      },
       "other": {
         "winRate": 45.61,
         "playRate": 1.17,
-        "picks": 3951
-      },
-      "open": {
-        "winRate": 46.68,
-        "playRate": 1.17,
-        "picks": 2232
+        "picks": 3953
       },
       "closed": {
-        "winRate": 48.53,
+        "winRate": 48.52,
         "playRate": 1.22,
-        "picks": 577
+        "picks": 575
       },
       "nomad": {
-        "winRate": 40.2,
+        "winRate": 40.38,
         "playRate": 1.02,
-        "picks": 102
+        "picks": 104
       },
       "water": {
         "winRate": 38.1,
-        "playRate": 0.96,
+        "playRate": 0.89,
         "picks": 21
       }
     },
@@ -411,18 +411,18 @@
       },
       {
         "name": "armenians",
-        "games": 102,
-        "winRate": 58.82
-      },
-      {
-        "name": "teutons",
-        "games": 115,
-        "winRate": 54.78
+        "games": 103,
+        "winRate": 58.25
       },
       {
         "name": "slavs",
-        "games": 110,
-        "winRate": 54.55
+        "games": 111,
+        "winRate": 54.95
+      },
+      {
+        "name": "teutons",
+        "games": 114,
+        "winRate": 54.39
       },
       {
         "name": "varangians",
@@ -432,19 +432,14 @@
     ],
     "weakAgainst": [
       {
-        "name": "malians",
-        "games": 121,
-        "winRate": 36.36
-      },
-      {
         "name": "tupi",
-        "games": 72,
-        "winRate": 37.5
+        "games": 71,
+        "winRate": 36.62
       },
       {
-        "name": "malay",
-        "games": 134,
-        "winRate": 38.06
+        "name": "malians",
+        "games": 120,
+        "winRate": 36.67
       },
       {
         "name": "bulgarians",
@@ -455,6 +450,11 @@
         "name": "georgians",
         "games": 80,
         "winRate": 38.75
+      },
+      {
+        "name": "malay",
+        "games": 134,
+        "winRate": 38.81
       }
     ]
   },

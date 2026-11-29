@@ -323,48 +323,48 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 48.86,
-    "playRate": 1.42,
-    "picks": 8351,
+    "winRate": 48.8,
+    "playRate": 1.41,
+    "picks": 8320,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T13:27:31.000Z",
+    "updated": "2026-11-29T22:42:24.000Z",
     "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/burmese",
     "byMapType": {
+      "closed": {
+        "winRate": 53.21,
+        "playRate": 1.56,
+        "picks": 733
+      },
       "other": {
-        "winRate": 48.03,
-        "playRate": 1.38,
-        "picks": 4662
+        "winRate": 48.02,
+        "playRate": 1.37,
+        "picks": 4640
       },
       "open": {
-        "winRate": 48.93,
+        "winRate": 48.83,
         "playRate": 1.44,
-        "picks": 2753
-      },
-      "closed": {
-        "winRate": 53.45,
-        "playRate": 1.57,
-        "picks": 739
+        "picks": 2746
       },
       "nomad": {
         "winRate": 50.31,
-        "playRate": 1.58,
-        "picks": 159
+        "playRate": 1.59,
+        "picks": 163
       },
       "water": {
         "winRate": 50,
-        "playRate": 1.74,
+        "playRate": 1.6,
         "picks": 38
       }
     },
     "strongAgainst": [
       {
         "name": "hindustanis",
-        "games": 151,
-        "winRate": 58.28
+        "games": 147,
+        "winRate": 59.18
       },
       {
         "name": "danes",
@@ -377,14 +377,14 @@
         "winRate": 56.42
       },
       {
+        "name": "gurjaras",
+        "games": 140,
+        "winRate": 55.71
+      },
+      {
         "name": "slavs",
         "games": 124,
         "winRate": 55.65
-      },
-      {
-        "name": "gurjaras",
-        "games": 141,
-        "winRate": 55.32
       }
     ],
     "weakAgainst": [
@@ -399,19 +399,19 @@
         "winRate": 38.55
       },
       {
-        "name": "huns",
-        "games": 167,
-        "winRate": 40.72
+        "name": "malay",
+        "games": 170,
+        "winRate": 40.59
       },
       {
-        "name": "malay",
-        "games": 171,
-        "winRate": 40.94
+        "name": "huns",
+        "games": 169,
+        "winRate": 41.42
       },
       {
         "name": "japanese",
-        "games": 180,
-        "winRate": 41.11
+        "games": 182,
+        "winRate": 41.76
       }
     ]
   },
