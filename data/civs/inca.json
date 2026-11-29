@@ -301,19 +301,24 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.15,
+    "winRate": 47.24,
     "playRate": 1.57,
-    "picks": 9271,
+    "picks": 9287,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/inca",
     "byMapType": {
+      "open": {
+        "winRate": 46.59,
+        "playRate": 1.61,
+        "picks": 3082
+      },
       "other": {
-        "winRate": 47.64,
+        "winRate": 47.73,
         "playRate": 1.62,
         "picks": 5485
       },
@@ -322,32 +327,32 @@
         "playRate": 1.13,
         "picks": 534
       },
-      "open": {
-        "winRate": 46.49,
-        "playRate": 1.61,
-        "picks": 3078
-      },
       "nomad": {
-        "winRate": 50,
+        "winRate": 49.67,
         "playRate": 1.52,
-        "picks": 148
+        "picks": 153
       },
       "water": {
-        "winRate": 53.85,
-        "playRate": 1.39,
-        "picks": 26
+        "winRate": 54.55,
+        "playRate": 1.51,
+        "picks": 33
       }
     },
     "strongAgainst": [
       {
         "name": "koreans",
-        "games": 151,
-        "winRate": 60.26
+        "games": 154,
+        "winRate": 59.74
       },
       {
         "name": "saracens",
-        "games": 132,
-        "winRate": 59.09
+        "games": 133,
+        "winRate": 59.4
+      },
+      {
+        "name": "tupi",
+        "games": 83,
+        "winRate": 57.83
       },
       {
         "name": "georgians",
@@ -355,41 +360,36 @@
         "winRate": 57.38
       },
       {
-        "name": "tupi",
-        "games": 84,
-        "winRate": 57.14
-      },
-      {
         "name": "slavs",
-        "games": 124,
-        "winRate": 54.84
+        "games": 126,
+        "winRate": 55.56
       }
     ],
     "weakAgainst": [
       {
-        "name": "wu",
-        "games": 102,
-        "winRate": 34.31
-      },
-      {
         "name": "japanese",
-        "games": 231,
-        "winRate": 35.06
+        "games": 232,
+        "winRate": 34.91
       },
       {
         "name": "franks",
-        "games": 159,
-        "winRate": 35.85
+        "games": 161,
+        "winRate": 35.4
+      },
+      {
+        "name": "wu",
+        "games": 101,
+        "winRate": 35.64
       },
       {
         "name": "bulgarians",
-        "games": 160,
-        "winRate": 38.75
+        "games": 158,
+        "winRate": 38.61
       },
       {
         "name": "khitans",
-        "games": 137,
-        "winRate": 39.42
+        "games": 136,
+        "winRate": 38.97
       }
     ]
   },

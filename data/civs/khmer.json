@@ -323,48 +323,48 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 50.66,
+    "winRate": 50.77,
     "playRate": 2.53,
-    "picks": 14923,
+    "picks": 14905,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khmer",
     "byMapType": {
-      "closed": {
-        "winRate": 51.56,
-        "playRate": 2.64,
-        "picks": 1251
+      "open": {
+        "winRate": 51.14,
+        "playRate": 2.53,
+        "picks": 4838
       },
       "other": {
-        "winRate": 50.57,
-        "playRate": 2.54,
-        "picks": 8612
-      },
-      "open": {
-        "winRate": 50.91,
+        "winRate": 50.66,
         "playRate": 2.53,
-        "picks": 4842
+        "picks": 8590
+      },
+      "closed": {
+        "winRate": 51.52,
+        "playRate": 2.64,
+        "picks": 1246
       },
       "nomad": {
-        "winRate": 42.94,
-        "playRate": 1.81,
-        "picks": 177
+        "winRate": 42.93,
+        "playRate": 1.83,
+        "picks": 184
       },
       "water": {
-        "winRate": 46.34,
-        "playRate": 2.19,
-        "picks": 41
+        "winRate": 42.55,
+        "playRate": 2.15,
+        "picks": 47
       }
     },
     "strongAgainst": [
       {
         "name": "britons",
-        "games": 237,
-        "winRate": 63.71
+        "games": 238,
+        "winRate": 63.87
       },
       {
         "name": "saracens",
@@ -383,25 +383,25 @@
       },
       {
         "name": "saxons",
-        "games": 262,
-        "winRate": 57.63
+        "games": 264,
+        "winRate": 57.58
       }
     ],
     "weakAgainst": [
       {
         "name": "magyars",
-        "games": 456,
-        "winRate": 41.23
-      },
-      {
-        "name": "khitans",
-        "games": 155,
-        "winRate": 41.94
+        "games": 454,
+        "winRate": 41.41
       },
       {
         "name": "hindustanis",
         "games": 288,
         "winRate": 42.36
+      },
+      {
+        "name": "khitans",
+        "games": 157,
+        "winRate": 42.68
       },
       {
         "name": "malians",

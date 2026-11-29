@@ -314,53 +314,58 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.4,
+    "winRate": 48.44,
     "playRate": 1.39,
-    "picks": 8210,
+    "picks": 8185,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/slavs",
     "byMapType": {
       "other": {
-        "winRate": 49.16,
-        "playRate": 1.39,
-        "picks": 4711
-      },
-      "closed": {
-        "winRate": 47.77,
-        "playRate": 1.28,
-        "picks": 605
+        "winRate": 49.14,
+        "playRate": 1.38,
+        "picks": 4689
       },
       "open": {
-        "winRate": 47.6,
+        "winRate": 47.73,
         "playRate": 1.45,
-        "picks": 2771
+        "picks": 2774
+      },
+      "closed": {
+        "winRate": 47.91,
+        "playRate": 1.27,
+        "picks": 597
       },
       "nomad": {
         "winRate": 39.6,
-        "playRate": 1.04,
+        "playRate": 1.01,
         "picks": 101
       },
       "water": {
-        "winRate": 45.45,
-        "playRate": 1.18,
-        "picks": 22
+        "winRate": 45.83,
+        "playRate": 1.1,
+        "picks": 24
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 91,
-        "winRate": 59.34
+        "games": 92,
+        "winRate": 59.78
       },
       {
         "name": "ethiopians",
-        "games": 164,
-        "winRate": 59.15
+        "games": 162,
+        "winRate": 58.64
+      },
+      {
+        "name": "goths",
+        "games": 130,
+        "winRate": 56.92
       },
       {
         "name": "byzantines",
@@ -371,11 +376,6 @@
         "name": "mapuche",
         "games": 87,
         "winRate": 56.32
-      },
-      {
-        "name": "saxons",
-        "games": 105,
-        "winRate": 56.19
       }
     ],
     "weakAgainst": [
@@ -385,24 +385,24 @@
         "winRate": 36.59
       },
       {
-        "name": "romans",
-        "games": 123,
-        "winRate": 39.02
-      },
-      {
         "name": "vikings",
-        "games": 153,
-        "winRate": 39.22
-      },
-      {
-        "name": "turks",
-        "games": 143,
-        "winRate": 39.86
+        "games": 151,
+        "winRate": 39.07
       },
       {
         "name": "mongols",
-        "games": 358,
-        "winRate": 39.94
+        "games": 355,
+        "winRate": 39.44
+      },
+      {
+        "name": "turks",
+        "games": 144,
+        "winRate": 39.58
+      },
+      {
+        "name": "romans",
+        "games": 121,
+        "winRate": 39.67
       }
     ]
   },

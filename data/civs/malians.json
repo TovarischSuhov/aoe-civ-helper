@@ -381,41 +381,41 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 52.23,
+    "winRate": 52.25,
     "playRate": 1.58,
-    "picks": 9352,
+    "picks": 9343,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malians",
     "byMapType": {
-      "other": {
-        "winRate": 51.88,
-        "playRate": 1.61,
-        "picks": 5455
-      },
       "open": {
         "winRate": 52.51,
         "playRate": 1.58,
-        "picks": 3028
+        "picks": 3026
       },
       "closed": {
-        "winRate": 53.64,
+        "winRate": 53.89,
         "playRate": 1.42,
-        "picks": 673
+        "picks": 668
+      },
+      "other": {
+        "winRate": 51.88,
+        "playRate": 1.61,
+        "picks": 5451
       },
       "nomad": {
-        "winRate": 52.44,
-        "playRate": 1.68,
-        "picks": 164
+        "winRate": 52.12,
+        "playRate": 1.64,
+        "picks": 165
       },
       "water": {
-        "winRate": 56.25,
-        "playRate": 1.71,
-        "picks": 32
+        "winRate": 57.58,
+        "playRate": 1.51,
+        "picks": 33
       }
     },
     "strongAgainst": [
@@ -430,14 +430,14 @@
         "winRate": 63.91
       },
       {
+        "name": "jurchens",
+        "games": 121,
+        "winRate": 63.64
+      },
+      {
         "name": "varangians",
         "games": 181,
         "winRate": 63.54
-      },
-      {
-        "name": "jurchens",
-        "games": 120,
-        "winRate": 63.33
       },
       {
         "name": "goths",
@@ -447,29 +447,29 @@
     ],
     "weakAgainst": [
       {
+        "name": "chinese",
+        "games": 233,
+        "winRate": 41.63
+      },
+      {
         "name": "saxons",
         "games": 144,
         "winRate": 41.67
       },
       {
-        "name": "chinese",
-        "games": 233,
-        "winRate": 42.06
-      },
-      {
         "name": "huns",
-        "games": 172,
-        "winRate": 43.02
+        "games": 171,
+        "winRate": 43.27
       },
       {
         "name": "mongols",
-        "games": 449,
-        "winRate": 45.43
+        "games": 448,
+        "winRate": 45.09
       },
       {
         "name": "koreans",
         "games": 175,
-        "winRate": 45.71
+        "winRate": 46.29
       }
     ]
   },

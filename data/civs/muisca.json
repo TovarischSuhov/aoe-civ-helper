@@ -378,41 +378,41 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 48.48,
+    "winRate": 48.53,
     "playRate": 0.92,
-    "picks": 5458,
+    "picks": 5442,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/muisca",
     "byMapType": {
-      "other": {
-        "winRate": 48.59,
-        "playRate": 0.9,
-        "picks": 3056
+      "closed": {
+        "winRate": 47.11,
+        "playRate": 0.95,
+        "picks": 450
       },
       "open": {
-        "winRate": 48.47,
+        "winRate": 48.51,
         "playRate": 0.95,
-        "picks": 1826
+        "picks": 1816
       },
-      "closed": {
-        "winRate": 47.26,
-        "playRate": 0.96,
-        "picks": 457
+      "other": {
+        "winRate": 48.64,
+        "playRate": 0.9,
+        "picks": 3053
       },
       "nomad": {
-        "winRate": 47.62,
-        "playRate": 1.08,
-        "picks": 105
+        "winRate": 48.6,
+        "playRate": 1.07,
+        "picks": 107
       },
       "water": {
-        "winRate": 71.43,
-        "playRate": 0.75,
-        "picks": 14
+        "winRate": 68.75,
+        "playRate": 0.73,
+        "picks": 16
       }
     },
     "strongAgainst": [
@@ -432,26 +432,21 @@
         "winRate": 59.09
       },
       {
-        "name": "vikings",
-        "games": 90,
-        "winRate": 58.89
-      },
-      {
         "name": "italians",
         "games": 104,
         "winRate": 58.65
+      },
+      {
+        "name": "vikings",
+        "games": 89,
+        "winRate": 58.43
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
-        "games": 56,
-        "winRate": 33.93
-      },
-      {
-        "name": "bohemians",
-        "games": 106,
-        "winRate": 36.79
+        "games": 55,
+        "winRate": 34.55
       },
       {
         "name": "jurchens",
@@ -459,14 +454,19 @@
         "winRate": 37.68
       },
       {
-        "name": "armenians",
-        "games": 100,
-        "winRate": 38
+        "name": "bohemians",
+        "games": 103,
+        "winRate": 37.86
       },
       {
         "name": "magyars",
         "games": 145,
         "winRate": 38.62
+      },
+      {
+        "name": "armenians",
+        "games": 100,
+        "winRate": 39
       }
     ]
   },

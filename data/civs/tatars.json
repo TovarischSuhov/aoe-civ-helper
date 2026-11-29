@@ -335,41 +335,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.42,
+    "winRate": 47.43,
     "playRate": 1.57,
-    "picks": 9252,
+    "picks": 9233,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-28T22:29:55.000Z",
-    "window": "2026-09-05 → 2026-11-28",
+    "updated": "2026-11-29T13:27:31.000Z",
+    "window": "2026-09-06 → 2026-11-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tatars",
     "byMapType": {
       "other": {
-        "winRate": 47.66,
+        "winRate": 47.64,
         "playRate": 1.6,
-        "picks": 5441
+        "picks": 5416
       },
       "open": {
         "winRate": 47.19,
-        "playRate": 1.63,
-        "picks": 3115
+        "playRate": 1.62,
+        "picks": 3111
       },
       "closed": {
-        "winRate": 46.34,
-        "playRate": 1.15,
-        "picks": 546
+        "winRate": 46.25,
+        "playRate": 1.16,
+        "picks": 547
       },
       "nomad": {
-        "winRate": 48.44,
-        "playRate": 1.31,
-        "picks": 128
+        "winRate": 49.62,
+        "playRate": 1.3,
+        "picks": 131
       },
       "water": {
-        "winRate": 40.91,
-        "playRate": 1.18,
-        "picks": 22
+        "winRate": 46.43,
+        "playRate": 1.28,
+        "picks": 28
       }
     },
     "strongAgainst": [
@@ -380,8 +380,8 @@
       },
       {
         "name": "slavs",
-        "games": 137,
-        "winRate": 57.66
+        "games": 136,
+        "winRate": 57.35
       },
       {
         "name": "georgians",
@@ -389,12 +389,12 @@
         "winRate": 56.76
       },
       {
-        "name": "cumans",
+        "name": "turks",
         "games": 150,
         "winRate": 54.67
       },
       {
-        "name": "turks",
+        "name": "cumans",
         "games": 150,
         "winRate": 54.67
       }
@@ -402,13 +402,18 @@
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 196,
-        "winRate": 35.71
+        "games": 197,
+        "winRate": 35.53
       },
       {
         "name": "byzantines",
-        "games": 160,
-        "winRate": 38.13
+        "games": 162,
+        "winRate": 37.65
+      },
+      {
+        "name": "portuguese",
+        "games": 163,
+        "winRate": 39.88
       },
       {
         "name": "romans",
@@ -416,14 +421,9 @@
         "winRate": 40.16
       },
       {
-        "name": "portuguese",
-        "games": 162,
-        "winRate": 40.74
-      },
-      {
         "name": "vikings",
-        "games": 214,
-        "winRate": 41.12
+        "games": 212,
+        "winRate": 40.57
       }
     ]
   },
