@@ -289,41 +289,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.15,
+    "winRate": 48.03,
     "playRate": 1.75,
-    "picks": 10307,
+    "picks": 10292,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/sicilians",
     "byMapType": {
-      "other": {
-        "winRate": 48.84,
-        "playRate": 1.76,
-        "picks": 5952
-      },
       "open": {
         "winRate": 47.39,
-        "playRate": 1.79,
-        "picks": 3431
+        "playRate": 1.8,
+        "picks": 3429
+      },
+      "other": {
+        "winRate": 48.64,
+        "playRate": 1.76,
+        "picks": 5940
       },
       "closed": {
-        "winRate": 45.84,
+        "winRate": 45.87,
         "playRate": 1.53,
-        "picks": 722
+        "picks": 715
       },
       "nomad": {
-        "winRate": 48.43,
-        "playRate": 1.55,
-        "picks": 159
+        "winRate": 48.45,
+        "playRate": 1.54,
+        "picks": 161
       },
       "water": {
-        "winRate": 51.16,
-        "playRate": 1.81,
-        "picks": 43
+        "winRate": 48.94,
+        "playRate": 1.72,
+        "picks": 47
       }
     },
     "strongAgainst": [
@@ -349,35 +349,35 @@
       },
       {
         "name": "koreans",
-        "games": 189,
-        "winRate": 56.61
+        "games": 190,
+        "winRate": 56.84
       }
     ],
     "weakAgainst": [
       {
         "name": "vikings",
-        "games": 156,
-        "winRate": 37.82
+        "games": 154,
+        "winRate": 37.66
       },
       {
         "name": "romans",
-        "games": 149,
-        "winRate": 39.6
+        "games": 148,
+        "winRate": 38.51
       },
       {
         "name": "malay",
-        "games": 173,
-        "winRate": 39.88
-      },
-      {
-        "name": "bohemians",
-        "games": 176,
-        "winRate": 40.34
+        "games": 171,
+        "winRate": 39.18
       },
       {
         "name": "chinese",
-        "games": 237,
-        "winRate": 40.93
+        "games": 234,
+        "winRate": 40.17
+      },
+      {
+        "name": "bohemians",
+        "games": 177,
+        "winRate": 40.68
       }
     ]
   },

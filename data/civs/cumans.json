@@ -330,53 +330,48 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.3,
+    "winRate": 48.14,
     "playRate": 1.66,
-    "picks": 9770,
+    "picks": 9762,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/cumans",
     "byMapType": {
-      "closed": {
-        "winRate": 51.79,
-        "playRate": 2.38,
-        "picks": 1118
+      "open": {
+        "winRate": 46.83,
+        "playRate": 1.53,
+        "picks": 2917
       },
       "other": {
-        "winRate": 48.33,
+        "winRate": 48.18,
         "playRate": 1.64,
-        "picks": 5541
+        "picks": 5535
       },
-      "open": {
-        "winRate": 47.11,
-        "playRate": 1.53,
-        "picks": 2919
+      "closed": {
+        "winRate": 51.86,
+        "playRate": 2.36,
+        "picks": 1105
       },
       "nomad": {
-        "winRate": 44.79,
-        "playRate": 1.59,
-        "picks": 163
+        "winRate": 44.64,
+        "playRate": 1.6,
+        "picks": 168
       },
       "water": {
-        "winRate": 48.28,
-        "playRate": 1.22,
-        "picks": 29
+        "winRate": 48.65,
+        "playRate": 1.35,
+        "picks": 37
       }
     },
     "strongAgainst": [
       {
         "name": "jurchens",
-        "games": 122,
-        "winRate": 58.2
-      },
-      {
-        "name": "vietnamese",
-        "games": 195,
-        "winRate": 56.92
+        "games": 121,
+        "winRate": 57.85
       },
       {
         "name": "lithuanians",
@@ -385,40 +380,45 @@
       },
       {
         "name": "berbers",
-        "games": 158,
-        "winRate": 56.33
+        "games": 159,
+        "winRate": 56.6
       },
       {
-        "name": "slavs",
-        "games": 157,
-        "winRate": 55.41
+        "name": "vietnamese",
+        "games": 194,
+        "winRate": 56.19
+      },
+      {
+        "name": "saxons",
+        "games": 152,
+        "winRate": 55.26
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 196,
-        "winRate": 38.27
+        "games": 195,
+        "winRate": 38.46
       },
       {
         "name": "celts",
-        "games": 181,
-        "winRate": 39.78
+        "games": 178,
+        "winRate": 39.33
       },
       {
         "name": "spanish",
-        "games": 225,
-        "winRate": 42.22
+        "games": 226,
+        "winRate": 42.04
       },
       {
         "name": "italians",
-        "games": 195,
-        "winRate": 42.56
+        "games": 194,
+        "winRate": 42.27
       },
       {
-        "name": "mapuche",
-        "games": 77,
-        "winRate": 42.86
+        "name": "koreans",
+        "games": 137,
+        "winRate": 42.34
       }
     ]
   },

@@ -333,58 +333,58 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 53.94,
+    "winRate": 53.99,
     "playRate": 2.13,
-    "picks": 12539,
+    "picks": 12549,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/maya",
     "byMapType": {
+      "closed": {
+        "winRate": 49.11,
+        "playRate": 1.55,
+        "picks": 727
+      },
       "open": {
-        "winRate": 55.85,
-        "playRate": 2.54,
-        "picks": 4856
+        "winRate": 55.88,
+        "playRate": 2.55,
+        "picks": 4864
       },
       "other": {
-        "winRate": 53.09,
+        "winRate": 53.2,
         "playRate": 1.98,
-        "picks": 6706
-      },
-      "closed": {
-        "winRate": 49.45,
-        "playRate": 1.56,
-        "picks": 732
+        "picks": 6701
       },
       "nomad": {
-        "winRate": 53.73,
-        "playRate": 1.96,
-        "picks": 201
+        "winRate": 53.43,
+        "playRate": 1.95,
+        "picks": 204
       },
       "water": {
-        "winRate": 47.73,
-        "playRate": 1.85,
-        "picks": 44
+        "winRate": 49.06,
+        "playRate": 1.94,
+        "picks": 53
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 241,
-        "winRate": 65.98
+        "games": 242,
+        "winRate": 66.12
       },
       {
         "name": "portuguese",
-        "games": 195,
-        "winRate": 64.62
+        "games": 194,
+        "winRate": 64.95
       },
       {
         "name": "tatars",
-        "games": 197,
-        "winRate": 64.47
+        "games": 201,
+        "winRate": 64.68
       },
       {
         "name": "turks",
@@ -393,8 +393,8 @@
       },
       {
         "name": "cumans",
-        "games": 196,
-        "winRate": 61.73
+        "games": 195,
+        "winRate": 61.54
       }
     ],
     "weakAgainst": [
@@ -406,22 +406,22 @@
       {
         "name": "chinese",
         "games": 386,
-        "winRate": 45.6
+        "winRate": 45.08
+      },
+      {
+        "name": "slavs",
+        "games": 172,
+        "winRate": 45.93
       },
       {
         "name": "dravidians",
         "games": 182,
-        "winRate": 45.6
-      },
-      {
-        "name": "slavs",
-        "games": 173,
-        "winRate": 45.66
+        "winRate": 46.15
       },
       {
         "name": "wu",
         "games": 136,
-        "winRate": 47.79
+        "winRate": 47.06
       }
     ]
   },

@@ -342,46 +342,46 @@
   "stats": {
     "winRate": 48.83,
     "playRate": 1.89,
-    "picks": 11115,
+    "picks": 11109,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/poles",
     "byMapType": {
-      "closed": {
-        "winRate": 53.73,
-        "playRate": 2.85,
-        "picks": 1340
-      },
       "other": {
-        "winRate": 48.59,
+        "winRate": 48.58,
         "playRate": 1.79,
-        "picks": 6053
+        "picks": 6046
       },
       "open": {
-        "winRate": 47.52,
-        "playRate": 1.83,
+        "winRate": 47.58,
+        "playRate": 1.84,
         "picks": 3508
       },
+      "closed": {
+        "winRate": 53.64,
+        "playRate": 2.84,
+        "picks": 1331
+      },
       "nomad": {
-        "winRate": 46.15,
+        "winRate": 45.66,
         "playRate": 1.65,
-        "picks": 169
+        "picks": 173
       },
       "water": {
-        "winRate": 48.89,
-        "playRate": 1.9,
-        "picks": 45
+        "winRate": 49.02,
+        "playRate": 1.87,
+        "picks": 51
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 190,
-        "winRate": 56.32
+        "games": 191,
+        "winRate": 56.54
       },
       {
         "name": "saracens",
@@ -399,36 +399,36 @@
         "winRate": 55.36
       },
       {
-        "name": "teutons",
-        "games": 223,
-        "winRate": 54.71
+        "name": "portuguese",
+        "games": 176,
+        "winRate": 55.11
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 236,
-        "winRate": 38.98
+        "games": 235,
+        "winRate": 38.72
       },
       {
         "name": "tupi",
-        "games": 88,
-        "winRate": 39.77
+        "games": 89,
+        "winRate": 39.33
       },
       {
         "name": "japanese",
-        "games": 274,
-        "winRate": 40.88
-      },
-      {
-        "name": "dravidians",
-        "games": 179,
-        "winRate": 41.34
+        "games": 271,
+        "winRate": 40.96
       },
       {
         "name": "vikings",
         "games": 188,
-        "winRate": 42.02
+        "winRate": 41.49
+      },
+      {
+        "name": "dravidians",
+        "games": 178,
+        "winRate": 41.57
       }
     ]
   },

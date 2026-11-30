@@ -366,53 +366,58 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 46.07,
+    "winRate": 46.12,
     "playRate": 1.17,
-    "picks": 6883,
+    "picks": 6862,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/jurchens",
     "byMapType": {
       "open": {
-        "winRate": 46.59,
-        "playRate": 1.17,
-        "picks": 2230
-      },
-      "other": {
-        "winRate": 45.61,
-        "playRate": 1.17,
-        "picks": 3953
+        "winRate": 46.62,
+        "playRate": 1.16,
+        "picks": 2222
       },
       "closed": {
-        "winRate": 48.52,
-        "playRate": 1.22,
-        "picks": 575
+        "winRate": 48.42,
+        "playRate": 1.21,
+        "picks": 568
+      },
+      "other": {
+        "winRate": 45.69,
+        "playRate": 1.17,
+        "picks": 3942
       },
       "nomad": {
-        "winRate": 40.38,
-        "playRate": 1.02,
-        "picks": 104
+        "winRate": 41.51,
+        "playRate": 1.01,
+        "picks": 106
       },
       "water": {
-        "winRate": 38.1,
-        "playRate": 0.89,
-        "picks": 21
+        "winRate": 37.5,
+        "playRate": 0.88,
+        "picks": 24
       }
     },
     "strongAgainst": [
       {
         "name": "muisca",
-        "games": 69,
-        "winRate": 62.32
+        "games": 67,
+        "winRate": 62.69
       },
       {
         "name": "armenians",
-        "games": 103,
-        "winRate": 58.25
+        "games": 104,
+        "winRate": 57.69
+      },
+      {
+        "name": "teutons",
+        "games": 115,
+        "winRate": 55.65
       },
       {
         "name": "slavs",
@@ -420,22 +425,12 @@
         "winRate": 54.95
       },
       {
-        "name": "teutons",
-        "games": 114,
-        "winRate": 54.39
-      },
-      {
-        "name": "varangians",
-        "games": 126,
-        "winRate": 53.97
+        "name": "romans",
+        "games": 83,
+        "winRate": 54.22
       }
     ],
     "weakAgainst": [
-      {
-        "name": "tupi",
-        "games": 71,
-        "winRate": 36.62
-      },
       {
         "name": "malians",
         "games": 120,
@@ -444,17 +439,22 @@
       {
         "name": "bulgarians",
         "games": 111,
-        "winRate": 38.74
-      },
-      {
-        "name": "georgians",
-        "games": 80,
-        "winRate": 38.75
+        "winRate": 37.84
       },
       {
         "name": "malay",
-        "games": 134,
-        "winRate": 38.81
+        "games": 136,
+        "winRate": 38.24
+      },
+      {
+        "name": "tupi",
+        "games": 68,
+        "winRate": 38.24
+      },
+      {
+        "name": "georgians",
+        "games": 78,
+        "winRate": 38.46
       }
     ]
   },

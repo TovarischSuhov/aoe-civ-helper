@@ -315,58 +315,58 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 51.12,
+    "winRate": 51.05,
     "playRate": 1.51,
-    "picks": 8878,
+    "picks": 8876,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/dravidians",
     "byMapType": {
       "other": {
-        "winRate": 50.92,
+        "winRate": 50.86,
         "playRate": 1.49,
-        "picks": 5051
-      },
-      "open": {
-        "winRate": 50.67,
-        "playRate": 1.48,
-        "picks": 2838
+        "picks": 5041
       },
       "closed": {
-        "winRate": 52.76,
+        "winRate": 52.62,
         "playRate": 1.46,
-        "picks": 688
+        "picks": 686
+      },
+      "open": {
+        "winRate": 50.58,
+        "playRate": 1.48,
+        "picks": 2825
       },
       "nomad": {
-        "winRate": 56.22,
-        "playRate": 2.28,
-        "picks": 233
+        "winRate": 55.97,
+        "playRate": 2.32,
+        "picks": 243
       },
       "water": {
-        "winRate": 50,
-        "playRate": 2.87,
-        "picks": 68
+        "winRate": 50.62,
+        "playRate": 2.96,
+        "picks": 81
       }
     },
     "strongAgainst": [
       {
         "name": "ethiopians",
-        "games": 171,
-        "winRate": 61.4
+        "games": 169,
+        "winRate": 60.95
       },
       {
         "name": "saxons",
-        "games": 123,
-        "winRate": 60.16
+        "games": 127,
+        "winRate": 60.63
       },
       {
         "name": "burgundians",
-        "games": 157,
-        "winRate": 59.24
+        "games": 155,
+        "winRate": 59.35
       },
       {
         "name": "portuguese",
@@ -375,25 +375,20 @@
       },
       {
         "name": "poles",
-        "games": 179,
-        "winRate": 58.66
+        "games": 178,
+        "winRate": 58.43
       }
     ],
     "weakAgainst": [
       {
         "name": "bulgarians",
-        "games": 145,
-        "winRate": 40
+        "games": 146,
+        "winRate": 39.73
       },
       {
         "name": "franks",
-        "games": 135,
-        "winRate": 40.74
-      },
-      {
-        "name": "georgians",
-        "games": 125,
-        "winRate": 43.2
+        "games": 137,
+        "winRate": 40.15
       },
       {
         "name": "khitans",
@@ -401,9 +396,14 @@
         "winRate": 43.37
       },
       {
-        "name": "persians",
-        "games": 237,
-        "winRate": 44.3
+        "name": "georgians",
+        "games": 124,
+        "winRate": 43.55
+      },
+      {
+        "name": "berbers",
+        "games": 155,
+        "winRate": 43.87
       }
     ]
   },

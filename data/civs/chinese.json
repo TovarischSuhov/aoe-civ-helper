@@ -327,58 +327,53 @@
     "takeaway": "#1 at the very top Elo. Cheaper techs + extra farm food + fire lancers + Chu Ko Nu shine mid/late, but you start down 200 food and need strong game sense to exploit the cheaper techs."
   },
   "stats": {
-    "winRate": 54.56,
+    "winRate": 54.6,
     "playRate": 2.71,
-    "picks": 15965,
+    "picks": 15955,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/chinese",
     "byMapType": {
       "other": {
-        "winRate": 54.68,
+        "winRate": 54.73,
         "playRate": 2.69,
-        "picks": 9080
-      },
-      "open": {
-        "winRate": 54.58,
-        "playRate": 2.96,
-        "picks": 5654
+        "picks": 9076
       },
       "closed": {
-        "winRate": 54.29,
-        "playRate": 2.01,
-        "picks": 945
+        "winRate": 54.49,
+        "playRate": 2,
+        "picks": 936
+      },
+      "open": {
+        "winRate": 54.56,
+        "playRate": 2.96,
+        "picks": 5643
       },
       "nomad": {
-        "winRate": 52.75,
-        "playRate": 2.13,
-        "picks": 218
+        "winRate": 52.7,
+        "playRate": 2.12,
+        "picks": 222
       },
       "water": {
-        "winRate": 45.59,
-        "playRate": 2.87,
-        "picks": 68
+        "winRate": 48.72,
+        "playRate": 2.85,
+        "picks": 78
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 202,
-        "winRate": 65.35
+        "games": 203,
+        "winRate": 65.52
       },
       {
         "name": "tupi",
-        "games": 276,
-        "winRate": 61.96
-      },
-      {
-        "name": "spanish",
-        "games": 332,
-        "winRate": 61.75
+        "games": 275,
+        "winRate": 61.82
       },
       {
         "name": "varangians",
@@ -388,34 +383,39 @@
       {
         "name": "vietnamese",
         "games": 399,
-        "winRate": 61.15
+        "winRate": 61.4
+      },
+      {
+        "name": "spanish",
+        "games": 333,
+        "winRate": 61.26
       }
     ],
     "weakAgainst": [
       {
         "name": "slavs",
-        "games": 178,
-        "winRate": 45.51
+        "games": 181,
+        "winRate": 45.86
       },
       {
         "name": "khmer",
         "games": 412,
-        "winRate": 45.87
+        "winRate": 46.36
       },
       {
         "name": "vikings",
-        "games": 262,
-        "winRate": 47.33
+        "games": 261,
+        "winRate": 46.74
       },
       {
         "name": "burgundians",
-        "games": 233,
-        "winRate": 48.93
+        "games": 231,
+        "winRate": 48.92
       },
       {
-        "name": "poles",
-        "games": 280,
-        "winRate": 49.64
+        "name": "bulgarians",
+        "games": 274,
+        "winRate": 49.27
       }
     ]
   },

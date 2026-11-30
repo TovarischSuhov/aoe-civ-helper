@@ -288,53 +288,53 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 43.3,
-    "playRate": 2.14,
-    "picks": 12620,
+    "winRate": 43.28,
+    "playRate": 2.15,
+    "picks": 12663,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-29T22:42:24.000Z",
-    "window": "2026-09-06 → 2026-11-29",
+    "updated": "2026-11-30T15:34:09.000Z",
+    "window": "2026-09-07 → 2026-11-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/varangians",
     "byMapType": {
       "other": {
-        "winRate": 43.8,
-        "playRate": 2.31,
-        "picks": 7797
+        "winRate": 43.79,
+        "playRate": 2.32,
+        "picks": 7822
       },
       "open": {
-        "winRate": 42.18,
-        "playRate": 1.89,
-        "picks": 3613
+        "winRate": 42.11,
+        "playRate": 1.9,
+        "picks": 3624
       },
       "closed": {
-        "winRate": 42.27,
-        "playRate": 1.91,
-        "picks": 899
+        "winRate": 42.24,
+        "playRate": 1.93,
+        "picks": 902
       },
       "nomad": {
-        "winRate": 46.48,
-        "playRate": 2.5,
-        "picks": 256
+        "winRate": 46.69,
+        "playRate": 2.45,
+        "picks": 257
       },
       "water": {
-        "winRate": 49.09,
-        "playRate": 2.32,
-        "picks": 55
+        "winRate": 50,
+        "playRate": 2.12,
+        "picks": 58
       }
     },
     "strongAgainst": [
       {
-        "name": "slavs",
-        "games": 118,
-        "winRate": 53.39
-      },
-      {
         "name": "sicilians",
         "games": 201,
         "winRate": 53.23
+      },
+      {
+        "name": "slavs",
+        "games": 119,
+        "winRate": 52.94
       },
       {
         "name": "incas",
@@ -354,29 +354,29 @@
     ],
     "weakAgainst": [
       {
+        "name": "shu",
+        "games": 81,
+        "winRate": 33.33
+      },
+      {
         "name": "armenians",
         "games": 208,
         "winRate": 33.65
       },
       {
-        "name": "shu",
-        "games": 80,
-        "winRate": 33.75
-      },
-      {
         "name": "mayans",
-        "games": 241,
-        "winRate": 34.02
+        "games": 242,
+        "winRate": 33.88
       },
       {
         "name": "mapuche",
-        "games": 80,
-        "winRate": 35
+        "games": 81,
+        "winRate": 34.57
       },
       {
-        "name": "wu",
-        "games": 91,
-        "winRate": 35.16
+        "name": "ethiopians",
+        "games": 210,
+        "winRate": 35.24
       }
     ]
   },
