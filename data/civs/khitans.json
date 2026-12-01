@@ -359,53 +359,53 @@
     "takeaway": "Pastures (faster than farms) + doubled melee-attack upgrades + faster scouts → Steppe Lancers, a bleed-damage infantry unique unit, and a discounted early Heavy Cavalry Archer — a textbook eco + synergy + transitions civ."
   },
   "stats": {
-    "winRate": 48.77,
+    "winRate": 48.71,
     "playRate": 1.17,
-    "picks": 6897,
+    "picks": 6883,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-30T15:34:09.000Z",
-    "window": "2026-09-07 → 2026-11-30",
+    "updated": "2026-12-01T06:55:52.000Z",
+    "window": "2026-09-08 → 2026-12-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khitans",
     "byMapType": {
+      "closed": {
+        "winRate": 49.17,
+        "playRate": 0.9,
+        "picks": 421
+      },
       "open": {
-        "winRate": 48.64,
+        "winRate": 48.8,
         "playRate": 1.25,
-        "picks": 2387
+        "picks": 2383
       },
       "other": {
-        "winRate": 48.65,
-        "playRate": 1.17,
-        "picks": 3934
-      },
-      "closed": {
-        "winRate": 50,
-        "playRate": 0.91,
-        "picks": 428
+        "winRate": 48.52,
+        "playRate": 1.16,
+        "picks": 3920
       },
       "nomad": {
-        "winRate": 49.57,
-        "playRate": 1.1,
-        "picks": 115
+        "winRate": 49.59,
+        "playRate": 1.12,
+        "picks": 121
       },
       "water": {
-        "winRate": 54.55,
-        "playRate": 1.21,
-        "picks": 33
+        "winRate": 55.26,
+        "playRate": 1.23,
+        "picks": 38
       }
     },
     "strongAgainst": [
       {
         "name": "incas",
-        "games": 136,
-        "winRate": 61.03
+        "games": 135,
+        "winRate": 60.74
       },
       {
         "name": "portuguese",
-        "games": 111,
-        "winRate": 59.46
+        "games": 108,
+        "winRate": 59.26
       },
       {
         "name": "varangians",
@@ -414,25 +414,30 @@
       },
       {
         "name": "sicilians",
-        "games": 130,
-        "winRate": 57.69
+        "games": 125,
+        "winRate": 58.4
       },
       {
-        "name": "khmer",
-        "games": 157,
-        "winRate": 56.69
+        "name": "dravidians",
+        "games": 84,
+        "winRate": 57.14
       }
     ],
     "weakAgainst": [
       {
         "name": "malay",
-        "games": 110,
-        "winRate": 37.27
+        "games": 112,
+        "winRate": 37.5
       },
       {
         "name": "celts",
-        "games": 99,
-        "winRate": 37.37
+        "games": 97,
+        "winRate": 38.14
+      },
+      {
+        "name": "tupi",
+        "games": 82,
+        "winRate": 39.02
       },
       {
         "name": "ethiopians",
@@ -443,11 +448,6 @@
         "name": "britons",
         "games": 125,
         "winRate": 40
-      },
-      {
-        "name": "tupi",
-        "games": 84,
-        "winRate": 40.48
       }
     ]
   },

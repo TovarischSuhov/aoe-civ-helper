@@ -273,85 +273,80 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.42,
+    "winRate": 49.5,
     "playRate": 2.89,
-    "picks": 17035,
+    "picks": 17023,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-30T15:34:09.000Z",
-    "window": "2026-09-07 → 2026-11-30",
+    "updated": "2026-12-01T06:55:52.000Z",
+    "window": "2026-09-08 → 2026-12-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/magyars",
     "byMapType": {
-      "closed": {
-        "winRate": 49.83,
-        "playRate": 2.45,
-        "picks": 1148
+      "open": {
+        "winRate": 48.97,
+        "playRate": 3.17,
+        "picks": 6049
       },
       "other": {
-        "winRate": 49.63,
-        "playRate": 2.83,
-        "picks": 9552
+        "winRate": 49.76,
+        "playRate": 2.82,
+        "picks": 9527
       },
-      "open": {
-        "winRate": 49.01,
-        "playRate": 3.17,
-        "picks": 6042
+      "closed": {
+        "winRate": 50.13,
+        "playRate": 2.44,
+        "picks": 1137
       },
       "nomad": {
-        "winRate": 52.48,
-        "playRate": 1.93,
-        "picks": 202
+        "winRate": 52.63,
+        "playRate": 1.94,
+        "picks": 209
       },
       "water": {
-        "winRate": 41.76,
-        "playRate": 3.33,
-        "picks": 91
+        "winRate": 42.57,
+        "playRate": 3.26,
+        "picks": 101
       }
     },
     "strongAgainst": [
+      {
+        "name": "muisca",
+        "games": 144,
+        "winRate": 62.5
+      },
       {
         "name": "varangians",
         "games": 411,
         "winRate": 62.04
       },
       {
-        "name": "muisca",
-        "games": 140,
-        "winRate": 61.43
-      },
-      {
         "name": "teutons",
-        "games": 278,
-        "winRate": 61.15
-      },
-      {
-        "name": "khmer",
-        "games": 456,
-        "winRate": 58.77
+        "games": 280,
+        "winRate": 61.07
       },
       {
         "name": "lithuanians",
         "games": 283,
-        "winRate": 57.95
+        "winRate": 58.66
+      },
+      {
+        "name": "khmer",
+        "games": 457,
+        "winRate": 58.42
       }
     ],
     "weakAgainst": [
       {
         "name": "vikings",
-        "games": 286,
-        "winRate": 40.21
+        "games": 284,
+        "winRate": 40.49
       },
       {
         "name": "huns",
-        "games": 385,
-        "winRate": 40.78
-      },
-      {
-        "name": "mapuche",
-        "games": 151,
-        "winRate": 41.06
+        "games": 384,
+        "winRate": 40.63
       },
       {
         "name": "berbers",
@@ -360,8 +355,13 @@
       },
       {
         "name": "mayans",
-        "games": 338,
-        "winRate": 41.72
+        "games": 336,
+        "winRate": 41.96
+      },
+      {
+        "name": "mapuche",
+        "games": 149,
+        "winRate": 42.28
       }
     ]
   },

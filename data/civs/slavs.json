@@ -314,41 +314,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.43,
+    "winRate": 48.54,
     "playRate": 1.39,
-    "picks": 8160,
+    "picks": 8157,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-11-30T15:34:09.000Z",
-    "window": "2026-09-07 → 2026-11-30",
+    "updated": "2026-12-01T06:55:52.000Z",
+    "window": "2026-09-08 → 2026-12-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/slavs",
     "byMapType": {
-      "other": {
-        "winRate": 49.29,
-        "playRate": 1.38,
-        "picks": 4666
-      },
       "open": {
-        "winRate": 47.5,
+        "winRate": 47.76,
         "playRate": 1.45,
-        "picks": 2764
+        "picks": 2762
+      },
+      "other": {
+        "winRate": 49.36,
+        "playRate": 1.38,
+        "picks": 4662
       },
       "closed": {
-        "winRate": 47.97,
+        "winRate": 47.54,
         "playRate": 1.26,
-        "picks": 592
+        "picks": 589
       },
       "nomad": {
-        "winRate": 40,
-        "playRate": 1,
-        "picks": 105
+        "winRate": 41.12,
+        "playRate": 0.99,
+        "picks": 107
       },
       "water": {
-        "winRate": 39.39,
-        "playRate": 1.21,
-        "picks": 33
+        "winRate": 40.54,
+        "playRate": 1.19,
+        "picks": 37
       }
     },
     "strongAgainst": [
@@ -368,14 +368,14 @@
         "winRate": 57.94
       },
       {
-        "name": "britons",
-        "games": 160,
-        "winRate": 56.88
-      },
-      {
         "name": "byzantines",
         "games": 154,
-        "winRate": 56.49
+        "winRate": 57.14
+      },
+      {
+        "name": "britons",
+        "games": 161,
+        "winRate": 56.52
       }
     ],
     "weakAgainst": [
@@ -386,8 +386,13 @@
       },
       {
         "name": "turks",
-        "games": 144,
-        "winRate": 38.89
+        "games": 142,
+        "winRate": 38.73
+      },
+      {
+        "name": "mongols",
+        "games": 353,
+        "winRate": 39.09
       },
       {
         "name": "vikings",
@@ -395,14 +400,9 @@
         "winRate": 39.1
       },
       {
-        "name": "mongols",
-        "games": 355,
-        "winRate": 39.15
-      },
-      {
         "name": "romans",
-        "games": 118,
-        "winRate": 39.83
+        "games": 119,
+        "winRate": 39.5
       }
     ]
   },
