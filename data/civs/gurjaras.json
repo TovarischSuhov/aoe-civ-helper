@@ -371,80 +371,85 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 48.33,
+    "winRate": 48.39,
     "playRate": 1.25,
-    "picks": 7343,
+    "picks": 7324,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-01T06:55:52.000Z",
-    "window": "2026-09-08 → 2026-12-01",
+    "updated": "2026-12-02T13:54:56.000Z",
+    "window": "2026-09-09 → 2026-12-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/gurjaras",
     "byMapType": {
       "other": {
-        "winRate": 48.69,
+        "winRate": 48.81,
         "playRate": 1.26,
-        "picks": 4266
-      },
-      "open": {
-        "winRate": 48.11,
-        "playRate": 1.22,
-        "picks": 2324
+        "picks": 4247
       },
       "closed": {
-        "winRate": 47.34,
-        "playRate": 1.21,
-        "picks": 564
+        "winRate": 47.22,
+        "playRate": 1.2,
+        "picks": 557
+      },
+      "open": {
+        "winRate": 48.21,
+        "playRate": 1.22,
+        "picks": 2321
       },
       "nomad": {
-        "winRate": 47.74,
-        "playRate": 1.44,
-        "picks": 155
+        "winRate": 46.01,
+        "playRate": 1.43,
+        "picks": 163
       },
       "water": {
-        "winRate": 38.24,
-        "playRate": 1.1,
-        "picks": 34
+        "winRate": 38.89,
+        "playRate": 0.98,
+        "picks": 36
       }
     },
     "strongAgainst": [
       {
-        "name": "danes",
-        "games": 73,
-        "winRate": 60.27
+        "name": "khitans",
+        "games": 111,
+        "winRate": 60.36
       },
       {
         "name": "varangians",
-        "games": 99,
-        "winRate": 59.6
+        "games": 100,
+        "winRate": 60
       },
       {
-        "name": "khitans",
+        "name": "jurchens",
         "games": 108,
         "winRate": 59.26
       },
       {
-        "name": "jurchens",
-        "games": 109,
-        "winRate": 58.72
+        "name": "turks",
+        "games": 149,
+        "winRate": 59.06
       },
       {
-        "name": "turks",
-        "games": 152,
-        "winRate": 58.55
+        "name": "danes",
+        "games": 75,
+        "winRate": 58.67
       }
     ],
     "weakAgainst": [
       {
         "name": "muisca",
-        "games": 61,
-        "winRate": 29.51
+        "games": 65,
+        "winRate": 29.23
       },
       {
         "name": "koreans",
+        "games": 132,
+        "winRate": 33.33
+      },
+      {
+        "name": "malians",
         "games": 130,
-        "winRate": 33.08
+        "winRate": 33.85
       },
       {
         "name": "wu",
@@ -452,14 +457,9 @@
         "winRate": 35.48
       },
       {
-        "name": "malians",
-        "games": 133,
-        "winRate": 36.09
-      },
-      {
         "name": "italians",
-        "games": 132,
-        "winRate": 36.36
+        "games": 130,
+        "winRate": 36.15
       }
     ]
   },

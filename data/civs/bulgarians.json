@@ -288,41 +288,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.54,
+    "winRate": 50.7,
     "playRate": 1.75,
-    "picks": 10324,
+    "picks": 10309,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-01T06:55:52.000Z",
-    "window": "2026-09-08 → 2026-12-01",
+    "updated": "2026-12-02T13:54:56.000Z",
+    "window": "2026-09-09 → 2026-12-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/bulgarians",
     "byMapType": {
-      "other": {
-        "winRate": 50.77,
-        "playRate": 1.75,
-        "picks": 5903
-      },
       "open": {
-        "winRate": 50.44,
+        "winRate": 50.55,
         "playRate": 1.85,
-        "picks": 3533
+        "picks": 3525
+      },
+      "other": {
+        "winRate": 50.89,
+        "playRate": 1.75,
+        "picks": 5872
       },
       "closed": {
-        "winRate": 48.48,
-        "playRate": 1.41,
+        "winRate": 48.93,
+        "playRate": 1.42,
         "picks": 656
       },
       "nomad": {
-        "winRate": 55.42,
-        "playRate": 1.54,
-        "picks": 166
+        "winRate": 57.06,
+        "playRate": 1.55,
+        "picks": 177
       },
       "water": {
-        "winRate": 43.94,
-        "playRate": 2.13,
-        "picks": 66
+        "winRate": 44.3,
+        "playRate": 2.15,
+        "picks": 79
       }
     },
     "strongAgainst": [
@@ -332,51 +332,51 @@
         "winRate": 69.39
       },
       {
+        "name": "incas",
+        "games": 158,
+        "winRate": 62.03
+      },
+      {
         "name": "tupi",
-        "games": 111,
-        "winRate": 62.16
+        "games": 110,
+        "winRate": 61.82
       },
       {
         "name": "jurchens",
-        "games": 111,
-        "winRate": 62.16
+        "games": 110,
+        "winRate": 60.91
       },
       {
-        "name": "incas",
-        "games": 159,
-        "winRate": 61.64
-      },
-      {
-        "name": "dravidians",
-        "games": 146,
-        "winRate": 60.27
+        "name": "danes",
+        "games": 110,
+        "winRate": 60.91
       }
     ],
     "weakAgainst": [
       {
         "name": "celts",
-        "games": 171,
-        "winRate": 42.69
-      },
-      {
-        "name": "mayans",
-        "games": 248,
-        "winRate": 43.15
+        "games": 168,
+        "winRate": 42.86
       },
       {
         "name": "huns",
-        "games": 193,
-        "winRate": 43.52
-      },
-      {
-        "name": "gurjaras",
-        "games": 146,
-        "winRate": 43.84
+        "games": 190,
+        "winRate": 43.16
       },
       {
         "name": "mongols",
         "games": 627,
-        "winRate": 44.18
+        "winRate": 44.02
+      },
+      {
+        "name": "wu",
+        "games": 111,
+        "winRate": 44.14
+      },
+      {
+        "name": "mayans",
+        "games": 251,
+        "winRate": 44.22
       }
     ]
   },

@@ -351,41 +351,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 51.11,
+    "winRate": 51.32,
     "playRate": 1.04,
-    "picks": 6151,
+    "picks": 6122,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-01T06:55:52.000Z",
-    "window": "2026-09-08 → 2026-12-01",
+    "updated": "2026-12-02T13:54:56.000Z",
+    "window": "2026-09-09 → 2026-12-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
+      "closed": {
+        "winRate": 44.56,
+        "playRate": 1.01,
+        "picks": 469
+      },
       "other": {
-        "winRate": 52.25,
+        "winRate": 52.43,
         "playRate": 1.03,
-        "picks": 3487
+        "picks": 3452
       },
       "open": {
-        "winRate": 50.4,
+        "winRate": 50.64,
         "playRate": 1.06,
-        "picks": 2024
-      },
-      "closed": {
-        "winRate": 44.4,
-        "playRate": 1.01,
-        "picks": 473
+        "picks": 2022
       },
       "nomad": {
-        "winRate": 55.47,
-        "playRate": 1.27,
-        "picks": 137
+        "winRate": 54.86,
+        "playRate": 1.26,
+        "picks": 144
       },
       "water": {
-        "winRate": 53.33,
-        "playRate": 0.97,
-        "picks": 30
+        "winRate": 57.14,
+        "playRate": 0.95,
+        "picks": 35
       }
     },
     "strongAgainst": [
@@ -401,25 +401,30 @@
       },
       {
         "name": "incas",
-        "games": 102,
-        "winRate": 62.75
+        "games": 106,
+        "winRate": 61.32
       },
       {
         "name": "wei",
-        "games": 94,
-        "winRate": 60.64
+        "games": 95,
+        "winRate": 61.05
       },
       {
-        "name": "shu",
-        "games": 59,
-        "winRate": 57.63
+        "name": "slavs",
+        "games": 84,
+        "winRate": 60.71
       }
     ],
     "weakAgainst": [
       {
         "name": "bohemians",
         "games": 107,
-        "winRate": 39.25
+        "winRate": 40.19
+      },
+      {
+        "name": "malians",
+        "games": 113,
+        "winRate": 40.71
       },
       {
         "name": "chinese",
@@ -427,19 +432,14 @@
         "winRate": 40.74
       },
       {
-        "name": "malians",
-        "games": 114,
-        "winRate": 41.23
-      },
-      {
         "name": "portuguese",
         "games": 97,
         "winRate": 42.27
       },
       {
-        "name": "muisca",
-        "games": 49,
-        "winRate": 42.86
+        "name": "georgians",
+        "games": 75,
+        "winRate": 42.67
       }
     ]
   },
