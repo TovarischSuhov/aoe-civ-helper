@@ -289,68 +289,68 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.99,
+    "winRate": 47.88,
     "playRate": 1.74,
-    "picks": 10249,
+    "picks": 10238,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-02T13:54:56.000Z",
-    "window": "2026-09-09 → 2026-12-02",
+    "updated": "2026-12-03T18:14:20.000Z",
+    "window": "2026-09-10 → 2026-12-03",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/sicilians",
     "byMapType": {
-      "closed": {
-        "winRate": 45.9,
-        "playRate": 1.53,
-        "picks": 708
-      },
       "other": {
-        "winRate": 48.5,
+        "winRate": 48.44,
         "playRate": 1.75,
-        "picks": 5886
+        "picks": 5855
       },
       "open": {
-        "winRate": 47.54,
-        "playRate": 1.79,
-        "picks": 3418
+        "winRate": 47.35,
+        "playRate": 1.8,
+        "picks": 3421
+      },
+      "closed": {
+        "winRate": 45.75,
+        "playRate": 1.53,
+        "picks": 706
       },
       "nomad": {
-        "winRate": 48.54,
+        "winRate": 48.89,
         "playRate": 1.5,
-        "picks": 171
+        "picks": 180
       },
       "water": {
-        "winRate": 46.97,
-        "playRate": 1.8,
-        "picks": 66
+        "winRate": 46.05,
+        "playRate": 1.79,
+        "picks": 76
       }
     },
     "strongAgainst": [
+      {
+        "name": "danes",
+        "games": 116,
+        "winRate": 59.48
+      },
       {
         "name": "byzantines",
         "games": 179,
         "winRate": 59.22
       },
       {
-        "name": "danes",
-        "games": 114,
-        "winRate": 58.77
-      },
-      {
-        "name": "mapuche",
-        "games": 109,
-        "winRate": 57.8
+        "name": "jurchens",
+        "games": 118,
+        "winRate": 57.63
       },
       {
         "name": "goths",
-        "games": 166,
-        "winRate": 57.23
+        "games": 168,
+        "winRate": 57.14
       },
       {
-        "name": "jurchens",
-        "games": 120,
-        "winRate": 56.67
+        "name": "mapuche",
+        "games": 106,
+        "winRate": 56.6
       }
     ],
     "weakAgainst": [
@@ -360,24 +360,24 @@
         "winRate": 37.58
       },
       {
-        "name": "romans",
-        "games": 146,
-        "winRate": 38.36
-      },
-      {
         "name": "malay",
         "games": 171,
-        "winRate": 39.18
+        "winRate": 38.6
+      },
+      {
+        "name": "romans",
+        "games": 147,
+        "winRate": 38.78
       },
       {
         "name": "chinese",
-        "games": 230,
-        "winRate": 39.57
+        "games": 232,
+        "winRate": 40.09
       },
       {
         "name": "bohemians",
         "games": 177,
-        "winRate": 40.68
+        "winRate": 41.24
       }
     ]
   },

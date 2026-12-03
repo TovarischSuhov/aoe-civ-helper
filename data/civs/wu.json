@@ -351,95 +351,95 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 51.32,
+    "winRate": 51.22,
     "playRate": 1.04,
-    "picks": 6122,
+    "picks": 6103,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-02T13:54:56.000Z",
-    "window": "2026-09-09 → 2026-12-02",
+    "updated": "2026-12-03T18:14:20.000Z",
+    "window": "2026-09-10 → 2026-12-03",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
-      "closed": {
-        "winRate": 44.56,
-        "playRate": 1.01,
-        "picks": 469
-      },
       "other": {
-        "winRate": 52.43,
-        "playRate": 1.03,
-        "picks": 3452
+        "winRate": 52.48,
+        "playRate": 1.02,
+        "picks": 3428
+      },
+      "closed": {
+        "winRate": 44.11,
+        "playRate": 1.01,
+        "picks": 467
       },
       "open": {
-        "winRate": 50.64,
+        "winRate": 50.35,
         "playRate": 1.06,
-        "picks": 2022
+        "picks": 2012
       },
       "nomad": {
-        "winRate": 54.86,
-        "playRate": 1.26,
-        "picks": 144
+        "winRate": 54.49,
+        "playRate": 1.3,
+        "picks": 156
       },
       "water": {
-        "winRate": 57.14,
-        "playRate": 0.95,
-        "picks": 35
+        "winRate": 57.5,
+        "playRate": 0.94,
+        "picks": 40
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 93,
-        "winRate": 64.52
+        "games": 91,
+        "winRate": 64.84
       },
       {
         "name": "varangians",
-        "games": 94,
-        "winRate": 62.77
+        "games": 96,
+        "winRate": 63.54
+      },
+      {
+        "name": "shu",
+        "games": 55,
+        "winRate": 61.82
       },
       {
         "name": "incas",
-        "games": 106,
-        "winRate": 61.32
-      },
-      {
-        "name": "wei",
-        "games": 95,
-        "winRate": 61.05
+        "games": 107,
+        "winRate": 61.68
       },
       {
         "name": "slavs",
-        "games": 84,
-        "winRate": 60.71
+        "games": 83,
+        "winRate": 60.24
       }
     ],
     "weakAgainst": [
       {
         "name": "bohemians",
-        "games": 107,
-        "winRate": 40.19
+        "games": 105,
+        "winRate": 40
       },
       {
         "name": "malians",
-        "games": 113,
-        "winRate": 40.71
+        "games": 117,
+        "winRate": 41.03
+      },
+      {
+        "name": "portuguese",
+        "games": 92,
+        "winRate": 41.3
+      },
+      {
+        "name": "georgians",
+        "games": 77,
+        "winRate": 41.56
       },
       {
         "name": "chinese",
         "games": 135,
-        "winRate": 40.74
-      },
-      {
-        "name": "portuguese",
-        "games": 97,
-        "winRate": 42.27
-      },
-      {
-        "name": "georgians",
-        "games": 75,
-        "winRate": 42.67
+        "winRate": 42.22
       }
     ]
   },

@@ -269,95 +269,95 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.4,
+    "winRate": 49.46,
     "playRate": 2.33,
-    "picks": 13730,
+    "picks": 13709,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-02T13:54:56.000Z",
-    "window": "2026-09-09 → 2026-12-02",
+    "updated": "2026-12-03T18:14:20.000Z",
+    "window": "2026-09-10 → 2026-12-03",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/spanish",
     "byMapType": {
-      "other": {
-        "winRate": 49.24,
-        "playRate": 2.34,
-        "picks": 7878
-      },
       "open": {
-        "winRate": 48.07,
+        "winRate": 48.25,
         "playRate": 2.01,
-        "picks": 3826
+        "picks": 3828
+      },
+      "other": {
+        "winRate": 49.27,
+        "playRate": 2.34,
+        "picks": 7827
       },
       "closed": {
-        "winRate": 52.81,
-        "playRate": 3.11,
-        "picks": 1441
+        "winRate": 52.61,
+        "playRate": 3.12,
+        "picks": 1439
       },
       "nomad": {
-        "winRate": 53.36,
-        "playRate": 4.3,
-        "picks": 491
+        "winRate": 53.66,
+        "playRate": 4.2,
+        "picks": 505
       },
       "water": {
-        "winRate": 43.62,
-        "playRate": 2.56,
-        "picks": 94
+        "winRate": 45.45,
+        "playRate": 2.59,
+        "picks": 110
       }
     },
     "strongAgainst": [
       {
         "name": "celts",
-        "games": 211,
-        "winRate": 61.14
+        "games": 212,
+        "winRate": 60.85
       },
       {
         "name": "varangians",
-        "games": 298,
-        "winRate": 58.72
+        "games": 303,
+        "winRate": 58.75
+      },
+      {
+        "name": "wei",
+        "games": 208,
+        "winRate": 57.69
       },
       {
         "name": "cumans",
-        "games": 228,
-        "winRate": 58.33
-      },
-      {
-        "name": "romans",
-        "games": 153,
-        "winRate": 56.21
+        "games": 226,
+        "winRate": 57.52
       },
       {
         "name": "burgundians",
-        "games": 301,
-        "winRate": 56.15
+        "games": 297,
+        "winRate": 55.89
       }
     ],
     "weakAgainst": [
       {
         "name": "shu",
-        "games": 119,
-        "winRate": 37.82
+        "games": 118,
+        "winRate": 38.14
       },
       {
         "name": "chinese",
-        "games": 338,
-        "winRate": 38.76
+        "games": 340,
+        "winRate": 39.41
       },
       {
         "name": "italians",
-        "games": 285,
-        "winRate": 39.65
+        "games": 289,
+        "winRate": 39.45
       },
       {
         "name": "bohemians",
         "games": 304,
-        "winRate": 42.43
+        "winRate": 42.11
       },
       {
-        "name": "hindustanis",
-        "games": 260,
-        "winRate": 43.08
+        "name": "huns",
+        "games": 275,
+        "winRate": 43.27
       }
     ]
   },
