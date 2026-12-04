@@ -378,58 +378,58 @@
     "takeaway": "Settlements act as multi-resource camps (wood savings) and train buffed trash; Bolas Riders and Kona generate gold per kill. A slow start that scales strongly into mid/late game."
   },
   "stats": {
-    "winRate": 49.7,
+    "winRate": 49.8,
     "playRate": 0.96,
-    "picks": 5648,
+    "picks": 5637,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-03T18:14:20.000Z",
-    "window": "2026-09-10 → 2026-12-03",
+    "updated": "2026-12-04T13:54:10.000Z",
+    "window": "2026-09-11 → 2026-12-04",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/mapuche",
     "byMapType": {
+      "closed": {
+        "winRate": 45.7,
+        "playRate": 0.73,
+        "picks": 337
+      },
       "open": {
-        "winRate": 50.81,
-        "playRate": 1.04,
-        "picks": 1976
+        "winRate": 50.92,
+        "playRate": 1.03,
+        "picks": 1966
       },
       "other": {
-        "winRate": 49.54,
+        "winRate": 49.69,
         "playRate": 0.95,
-        "picks": 3183
-      },
-      "closed": {
-        "winRate": 45.77,
-        "playRate": 0.74,
-        "picks": 343
+        "picks": 3180
       },
       "nomad": {
-        "winRate": 49.56,
-        "playRate": 0.94,
-        "picks": 113
+        "winRate": 49.57,
+        "playRate": 0.93,
+        "picks": 115
       },
       "water": {
-        "winRate": 39.39,
-        "playRate": 0.78,
-        "picks": 33
+        "winRate": 38.46,
+        "playRate": 0.84,
+        "picks": 39
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 82,
-        "winRate": 65.85
+        "games": 83,
+        "winRate": 66.27
       },
       {
         "name": "berbers",
-        "games": 95,
-        "winRate": 62.11
+        "games": 94,
+        "winRate": 62.77
       },
       {
         "name": "lithuanians",
-        "games": 99,
-        "winRate": 61.62
+        "games": 102,
+        "winRate": 61.76
       },
       {
         "name": "danes",
@@ -438,30 +438,30 @@
       },
       {
         "name": "magyars",
-        "games": 144,
-        "winRate": 59.03
+        "games": 142,
+        "winRate": 59.86
       }
     ],
     "weakAgainst": [
-      {
-        "name": "bulgarians",
-        "games": 98,
-        "winRate": 30.61
-      },
       {
         "name": "tupi",
         "games": 61,
         "winRate": 31.15
       },
       {
+        "name": "bulgarians",
+        "games": 99,
+        "winRate": 32.32
+      },
+      {
         "name": "romans",
-        "games": 70,
-        "winRate": 32.86
+        "games": 71,
+        "winRate": 33.8
       },
       {
         "name": "celts",
         "games": 107,
-        "winRate": 35.51
+        "winRate": 36.45
       },
       {
         "name": "italians",

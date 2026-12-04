@@ -361,75 +361,75 @@
     "takeaway": "Extra wood + fast infantry + fast-firing siege make men-at-arms openings and castle-age pushes brutal — but the 1v1 late game falls off (expensive, one-dimensional tech tree)."
   },
   "stats": {
-    "winRate": 51.02,
-    "playRate": 1.72,
-    "picks": 10103,
+    "winRate": 50.84,
+    "playRate": 1.73,
+    "picks": 10141,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-03T18:14:20.000Z",
-    "window": "2026-09-10 → 2026-12-03",
+    "updated": "2026-12-04T13:54:10.000Z",
+    "window": "2026-09-11 → 2026-12-04",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/celts",
     "byMapType": {
-      "other": {
-        "winRate": 50.36,
-        "playRate": 1.72,
-        "picks": 5764
+      "closed": {
+        "winRate": 48.74,
+        "playRate": 1.46,
+        "picks": 673
       },
       "open": {
-        "winRate": 52.27,
+        "winRate": 52.19,
         "playRate": 1.78,
-        "picks": 3398
+        "picks": 3401
       },
-      "closed": {
-        "winRate": 49.11,
-        "playRate": 1.46,
-        "picks": 674
+      "other": {
+        "winRate": 50.19,
+        "playRate": 1.73,
+        "picks": 5784
       },
       "nomad": {
-        "winRate": 55.98,
-        "playRate": 1.74,
-        "picks": 209
+        "winRate": 55.81,
+        "playRate": 1.73,
+        "picks": 215
       },
       "water": {
-        "winRate": 48.28,
-        "playRate": 1.37,
-        "picks": 58
+        "winRate": 44.12,
+        "playRate": 1.46,
+        "picks": 68
       }
     },
     "strongAgainst": [
       {
         "name": "mapuche",
         "games": 107,
-        "winRate": 64.49
+        "winRate": 63.55
       },
       {
         "name": "khitans",
-        "games": 99,
-        "winRate": 63.64
+        "games": 98,
+        "winRate": 63.27
       },
       {
         "name": "cumans",
-        "games": 176,
-        "winRate": 61.36
-      },
-      {
-        "name": "saracens",
-        "games": 162,
-        "winRate": 60.49
+        "games": 175,
+        "winRate": 61.71
       },
       {
         "name": "berbers",
-        "games": 170,
-        "winRate": 60
+        "games": 173,
+        "winRate": 60.12
+      },
+      {
+        "name": "byzantines",
+        "games": 173,
+        "winRate": 60.12
       }
     ],
     "weakAgainst": [
       {
         "name": "spanish",
-        "games": 212,
-        "winRate": 39.15
+        "games": 211,
+        "winRate": 39.34
       },
       {
         "name": "teutons",
@@ -438,18 +438,18 @@
       },
       {
         "name": "malay",
+        "games": 169,
+        "winRate": 44.38
+      },
+      {
+        "name": "dravidians",
         "games": 166,
         "winRate": 44.58
       },
       {
-        "name": "dravidians",
-        "games": 165,
-        "winRate": 44.85
-      },
-      {
         "name": "mayans",
-        "games": 232,
-        "winRate": 45.69
+        "games": 234,
+        "winRate": 45.3
       }
     ]
   },
