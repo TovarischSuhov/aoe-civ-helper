@@ -357,53 +357,58 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 50.27,
+    "winRate": 50.31,
     "playRate": 1.09,
-    "picks": 6380,
+    "picks": 6398,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-04T13:54:10.000Z",
+    "updated": "2026-12-04T23:17:37.000Z",
     "window": "2026-09-11 → 2026-12-04",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tupi",
     "byMapType": {
-      "other": {
-        "winRate": 50.73,
-        "playRate": 1.06,
-        "picks": 3556
-      },
       "open": {
-        "winRate": 49.96,
+        "winRate": 50,
         "playRate": 1.18,
-        "picks": 2250
+        "picks": 2256
+      },
+      "other": {
+        "winRate": 50.74,
+        "playRate": 1.07,
+        "picks": 3559
       },
       "closed": {
-        "winRate": 45.24,
-        "playRate": 0.91,
-        "picks": 420
+        "winRate": 45.39,
+        "playRate": 0.92,
+        "picks": 423
       },
       "nomad": {
-        "winRate": 58.77,
-        "playRate": 0.92,
-        "picks": 114
+        "winRate": 59.32,
+        "playRate": 0.93,
+        "picks": 118
       },
       "water": {
-        "winRate": 55,
-        "playRate": 0.86,
-        "picks": 40
+        "winRate": 54.76,
+        "playRate": 0.85,
+        "picks": 42
       }
     },
     "strongAgainst": [
       {
         "name": "mapuche",
-        "games": 61,
-        "winRate": 68.85
+        "games": 62,
+        "winRate": 67.74
       },
       {
         "name": "goths",
         "games": 80,
         "winRate": 66.25
+      },
+      {
+        "name": "poles",
+        "games": 93,
+        "winRate": 61.29
       },
       {
         "name": "jurchens",
@@ -412,35 +417,30 @@
       },
       {
         "name": "khitans",
-        "games": 82,
-        "winRate": 60.98
-      },
-      {
-        "name": "poles",
-        "games": 92,
-        "winRate": 60.87
+        "games": 83,
+        "winRate": 60.24
       }
     ],
     "weakAgainst": [
-      {
-        "name": "huns",
-        "games": 138,
-        "winRate": 37.68
-      },
       {
         "name": "bulgarians",
         "games": 111,
         "winRate": 38.74
       },
       {
+        "name": "huns",
+        "games": 139,
+        "winRate": 38.85
+      },
+      {
         "name": "bengalis",
-        "games": 84,
-        "winRate": 40.48
+        "games": 83,
+        "winRate": 39.76
       },
       {
         "name": "chinese",
-        "games": 266,
-        "winRate": 40.6
+        "games": 267,
+        "winRate": 40.82
       },
       {
         "name": "shu",

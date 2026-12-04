@@ -295,48 +295,48 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 52.58,
+    "winRate": 52.56,
     "playRate": 1.68,
-    "picks": 9870,
+    "picks": 9887,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-04T13:54:10.000Z",
+    "updated": "2026-12-04T23:17:37.000Z",
     "window": "2026-09-11 → 2026-12-04",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malay",
     "byMapType": {
+      "open": {
+        "winRate": 51.88,
+        "playRate": 1.53,
+        "picks": 2924
+      },
       "other": {
-        "winRate": 52.56,
+        "winRate": 52.52,
         "playRate": 1.68,
-        "picks": 5596
+        "picks": 5600
       },
       "closed": {
-        "winRate": 55.13,
+        "winRate": 55.22,
         "playRate": 2.25,
         "picks": 1034
       },
-      "open": {
-        "winRate": 51.93,
-        "playRate": 1.53,
-        "picks": 2925
-      },
       "nomad": {
-        "winRate": 49.14,
-        "playRate": 1.87,
-        "picks": 232
+        "winRate": 49.79,
+        "playRate": 1.88,
+        "picks": 239
       },
       "water": {
-        "winRate": 55.42,
-        "playRate": 1.78,
-        "picks": 83
+        "winRate": 54.44,
+        "playRate": 1.81,
+        "picks": 90
       }
     },
     "strongAgainst": [
       {
         "name": "khitans",
-        "games": 107,
-        "winRate": 63.55
+        "games": 106,
+        "winRate": 63.21
       },
       {
         "name": "gurjaras",
@@ -345,13 +345,13 @@
       },
       {
         "name": "sicilians",
-        "games": 171,
-        "winRate": 61.4
+        "games": 172,
+        "winRate": 61.05
       },
       {
         "name": "jurchens",
-        "games": 136,
-        "winRate": 61.03
+        "games": 135,
+        "winRate": 60.74
       },
       {
         "name": "danes",
@@ -363,27 +363,27 @@
       {
         "name": "shu",
         "games": 106,
-        "winRate": 44.34
-      },
-      {
-        "name": "vikings",
-        "games": 195,
-        "winRate": 44.62
+        "winRate": 43.4
       },
       {
         "name": "wu",
-        "games": 113,
-        "winRate": 45.13
+        "games": 112,
+        "winRate": 44.64
+      },
+      {
+        "name": "vikings",
+        "games": 194,
+        "winRate": 44.85
       },
       {
         "name": "bulgarians",
         "games": 159,
-        "winRate": 45.28
+        "winRate": 45.91
       },
       {
-        "name": "saxons",
-        "games": 180,
-        "winRate": 46.67
+        "name": "malians",
+        "games": 163,
+        "winRate": 46.63
       }
     ]
   },
