@@ -338,46 +338,46 @@
   "stats": {
     "winRate": 48.55,
     "playRate": 1.48,
-    "picks": 8685,
+    "picks": 8688,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-05T13:25:24.000Z",
+    "updated": "2026-12-05T22:42:41.000Z",
     "window": "2026-09-12 → 2026-12-05",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/goths",
     "byMapType": {
-      "other": {
-        "winRate": 48.62,
-        "playRate": 1.44,
-        "picks": 4796
-      },
       "closed": {
-        "winRate": 43.2,
-        "playRate": 1.28,
-        "picks": 588
+        "winRate": 43.57,
+        "playRate": 1.27,
+        "picks": 583
       },
       "open": {
-        "winRate": 49.8,
+        "winRate": 49.72,
         "playRate": 1.61,
-        "picks": 3066
+        "picks": 3071
+      },
+      "other": {
+        "winRate": 48.58,
+        "playRate": 1.44,
+        "picks": 4792
       },
       "nomad": {
-        "winRate": 43.35,
+        "winRate": 43.5,
         "playRate": 1.34,
-        "picks": 173
+        "picks": 177
       },
       "water": {
-        "winRate": 46.77,
-        "playRate": 1.19,
-        "picks": 62
+        "winRate": 49.23,
+        "playRate": 1.18,
+        "picks": 65
       }
     },
     "strongAgainst": [
       {
         "name": "vietnamese",
-        "games": 200,
-        "winRate": 60
+        "games": 199,
+        "winRate": 59.8
       },
       {
         "name": "shu",
@@ -385,36 +385,36 @@
         "winRate": 56.7
       },
       {
+        "name": "dravidians",
+        "games": 133,
+        "winRate": 55.64
+      },
+      {
         "name": "britons",
-        "games": 160,
-        "winRate": 55.63
+        "games": 161,
+        "winRate": 55.28
       },
       {
         "name": "khitans",
         "games": 98,
         "winRate": 55.1
-      },
-      {
-        "name": "dravidians",
-        "games": 133,
-        "winRate": 54.89
       }
     ],
     "weakAgainst": [
       {
         "name": "tupi",
-        "games": 81,
-        "winRate": 33.33
+        "games": 82,
+        "winRate": 32.93
       },
       {
         "name": "japanese",
-        "games": 237,
-        "winRate": 37.55
+        "games": 238,
+        "winRate": 36.97
       },
       {
         "name": "romans",
-        "games": 134,
-        "winRate": 39.55
+        "games": 133,
+        "winRate": 39.85
       },
       {
         "name": "bohemians",
@@ -423,8 +423,8 @@
       },
       {
         "name": "malians",
-        "games": 141,
-        "winRate": 41.13
+        "games": 140,
+        "winRate": 40.71
       }
     ]
   },
