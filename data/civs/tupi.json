@@ -357,41 +357,41 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 50.43,
+    "winRate": 50.49,
     "playRate": 1.1,
-    "picks": 6452,
+    "picks": 6459,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-06T13:36:13.000Z",
+    "updated": "2026-12-06T22:48:05.000Z",
     "window": "2026-09-13 → 2026-12-06",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tupi",
     "byMapType": {
+      "closed": {
+        "winRate": 44.84,
+        "playRate": 0.91,
+        "picks": 417
+      },
       "other": {
-        "winRate": 51.04,
+        "winRate": 51.14,
         "playRate": 1.08,
-        "picks": 3595
+        "picks": 3596
       },
       "open": {
         "winRate": 50.16,
         "playRate": 1.18,
-        "picks": 2255
-      },
-      "closed": {
-        "winRate": 44.89,
-        "playRate": 0.92,
-        "picks": 421
+        "picks": 2257
       },
       "nomad": {
-        "winRate": 55.15,
+        "winRate": 54.68,
         "playRate": 1,
-        "picks": 136
+        "picks": 139
       },
       "water": {
-        "winRate": 53.33,
-        "playRate": 0.78,
-        "picks": 45
+        "winRate": 54,
+        "playRate": 0.81,
+        "picks": 50
       }
     },
     "strongAgainst": [
@@ -407,8 +407,8 @@
       },
       {
         "name": "jurchens",
-        "games": 62,
-        "winRate": 64.52
+        "games": 61,
+        "winRate": 65.57
       },
       {
         "name": "khitans",
@@ -429,8 +429,8 @@
       },
       {
         "name": "huns",
-        "games": 142,
-        "winRate": 38.73
+        "games": 144,
+        "winRate": 38.89
       },
       {
         "name": "bulgarians",
@@ -439,13 +439,13 @@
       },
       {
         "name": "chinese",
-        "games": 272,
-        "winRate": 40.07
+        "games": 271,
+        "winRate": 40.59
       },
       {
         "name": "shu",
-        "games": 49,
-        "winRate": 40.82
+        "games": 50,
+        "winRate": 42
       }
     ]
   },
