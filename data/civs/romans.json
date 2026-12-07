@@ -348,48 +348,48 @@
     "takeaway": "+5% faster gather/build/repair and doubled infantry-armor effect make Romans strong at any game length — dominant under 20 minutes — with flexible infantry / crossbow / cavalry / siege follow-up."
   },
   "stats": {
-    "winRate": 54,
+    "winRate": 53.96,
     "playRate": 1.35,
-    "picks": 7945,
+    "picks": 7950,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-06T22:48:05.000Z",
-    "window": "2026-09-13 → 2026-12-06",
+    "updated": "2026-12-07T15:30:27.000Z",
+    "window": "2026-09-14 → 2026-12-07",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/romans",
     "byMapType": {
       "other": {
-        "winRate": 54.84,
+        "winRate": 54.75,
         "playRate": 1.37,
         "picks": 4564
       },
       "open": {
-        "winRate": 53.29,
+        "winRate": 53.35,
         "playRate": 1.42,
-        "picks": 2708
+        "picks": 2705
       },
       "closed": {
-        "winRate": 50.88,
-        "playRate": 0.99,
-        "picks": 454
+        "winRate": 51.1,
+        "playRate": 1,
+        "picks": 456
       },
       "nomad": {
-        "winRate": 46.71,
+        "winRate": 46.79,
         "playRate": 1.09,
-        "picks": 152
+        "picks": 156
       },
       "water": {
-        "winRate": 62.69,
-        "playRate": 1.08,
-        "picks": 67
+        "winRate": 60.87,
+        "playRate": 1.06,
+        "picks": 69
       }
     },
     "strongAgainst": [
       {
         "name": "muisca",
-        "games": 60,
-        "winRate": 66.67
+        "games": 61,
+        "winRate": 67.21
       },
       {
         "name": "mapuche",
@@ -403,8 +403,8 @@
       },
       {
         "name": "sicilians",
-        "games": 150,
-        "winRate": 62
+        "games": 148,
+        "winRate": 62.16
       },
       {
         "name": "georgians",
@@ -414,19 +414,19 @@
     ],
     "weakAgainst": [
       {
-        "name": "spanish",
-        "games": 149,
-        "winRate": 44.97
+        "name": "japanese",
+        "games": 219,
+        "winRate": 44.75
       },
       {
-        "name": "japanese",
-        "games": 220,
-        "winRate": 45
+        "name": "spanish",
+        "games": 149,
+        "winRate": 45.64
       },
       {
         "name": "burmese",
-        "games": 114,
-        "winRate": 46.49
+        "games": 116,
+        "winRate": 45.69
       },
       {
         "name": "jurchens",
@@ -434,9 +434,9 @@
         "winRate": 46.91
       },
       {
-        "name": "mongols",
-        "games": 530,
-        "winRate": 48.11
+        "name": "tupi",
+        "games": 71,
+        "winRate": 47.89
       }
     ]
   },

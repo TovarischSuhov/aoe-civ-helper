@@ -343,95 +343,95 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.05,
-    "playRate": 1.86,
-    "picks": 10952,
+    "winRate": 50.09,
+    "playRate": 1.85,
+    "picks": 10926,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-06T22:48:05.000Z",
-    "window": "2026-09-13 → 2026-12-06",
+    "updated": "2026-12-07T15:30:27.000Z",
+    "window": "2026-09-14 → 2026-12-07",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/bohemians",
     "byMapType": {
-      "closed": {
-        "winRate": 52.24,
-        "playRate": 4.01,
-        "picks": 1830
-      },
       "other": {
-        "winRate": 49.41,
-        "playRate": 1.73,
-        "picks": 5762
+        "winRate": 49.42,
+        "playRate": 1.72,
+        "picks": 5736
+      },
+      "closed": {
+        "winRate": 52.16,
+        "playRate": 4.01,
+        "picks": 1829
       },
       "open": {
-        "winRate": 50.22,
+        "winRate": 50.39,
         "playRate": 1.56,
-        "picks": 2975
+        "picks": 2965
       },
       "nomad": {
-        "winRate": 46.91,
-        "playRate": 1.97,
-        "picks": 275
+        "winRate": 47.18,
+        "playRate": 1.99,
+        "picks": 284
       },
       "water": {
         "winRate": 50,
-        "playRate": 1.77,
-        "picks": 110
+        "playRate": 1.73,
+        "picks": 112
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 148,
-        "winRate": 65.54
+        "games": 150,
+        "winRate": 65.33
       },
       {
         "name": "muisca",
-        "games": 100,
-        "winRate": 62
+        "games": 98,
+        "winRate": 62.24
       },
       {
         "name": "saracens",
-        "games": 162,
-        "winRate": 61.11
+        "games": 164,
+        "winRate": 60.98
       },
       {
         "name": "goths",
-        "games": 145,
-        "winRate": 60
+        "games": 144,
+        "winRate": 60.42
       },
       {
         "name": "sicilians",
-        "games": 177,
-        "winRate": 58.76
+        "games": 178,
+        "winRate": 58.99
       }
     ],
     "weakAgainst": [
       {
         "name": "shu",
-        "games": 99,
-        "winRate": 39.39
+        "games": 100,
+        "winRate": 39
       },
       {
         "name": "turks",
-        "games": 308,
-        "winRate": 41.88
-      },
-      {
-        "name": "bengalis",
-        "games": 202,
-        "winRate": 42.08
+        "games": 305,
+        "winRate": 41.31
       },
       {
         "name": "mayans",
-        "games": 189,
-        "winRate": 42.33
+        "games": 187,
+        "winRate": 41.71
+      },
+      {
+        "name": "bengalis",
+        "games": 197,
+        "winRate": 42.13
       },
       {
         "name": "malay",
-        "games": 233,
-        "winRate": 42.49
+        "games": 229,
+        "winRate": 42.79
       }
     ]
   },

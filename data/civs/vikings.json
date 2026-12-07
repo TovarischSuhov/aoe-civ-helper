@@ -358,95 +358,95 @@
     "takeaway": "Free Wheelbarrow + Hand Cart is a huge farming boost that saves two expensive techs and Town Center time — a multi-villager advantage that lets you flex into infantry, crossbows, or knights."
   },
   "stats": {
-    "winRate": 52.7,
+    "winRate": 52.76,
     "playRate": 1.79,
-    "picks": 10555,
+    "picks": 10565,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-06T22:48:05.000Z",
-    "window": "2026-09-13 → 2026-12-06",
+    "updated": "2026-12-07T15:30:27.000Z",
+    "window": "2026-09-14 → 2026-12-07",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/vikings",
     "byMapType": {
+      "other": {
+        "winRate": 52.83,
+        "playRate": 1.79,
+        "picks": 5945
+      },
+      "closed": {
+        "winRate": 53.63,
+        "playRate": 1.45,
+        "picks": 662
+      },
       "open": {
-        "winRate": 52.98,
+        "winRate": 53.01,
         "playRate": 1.85,
         "picks": 3522
       },
-      "other": {
-        "winRate": 52.67,
-        "playRate": 1.79,
-        "picks": 5954
-      },
-      "closed": {
-        "winRate": 53.5,
-        "playRate": 1.44,
-        "picks": 658
-      },
       "nomad": {
-        "winRate": 47.19,
+        "winRate": 46.72,
         "playRate": 1.92,
-        "picks": 267
+        "picks": 274
       },
       "water": {
-        "winRate": 53.25,
-        "playRate": 2.48,
-        "picks": 154
+        "winRate": 51.23,
+        "playRate": 2.5,
+        "picks": 162
       }
     },
     "strongAgainst": [
       {
         "name": "sicilians",
-        "games": 157,
-        "winRate": 63.06
+        "games": 155,
+        "winRate": 63.87
       },
       {
         "name": "georgians",
-        "games": 108,
-        "winRate": 62.96
+        "games": 107,
+        "winRate": 62.62
       },
       {
         "name": "slavs",
-        "games": 151,
-        "winRate": 62.25
+        "games": 152,
+        "winRate": 62.5
       },
       {
         "name": "saracens",
-        "games": 160,
-        "winRate": 61.25
+        "games": 163,
+        "winRate": 61.96
       },
       {
         "name": "byzantines",
-        "games": 186,
-        "winRate": 59.68
+        "games": 187,
+        "winRate": 59.89
       }
     ],
     "weakAgainst": [
       {
         "name": "muisca",
-        "games": 93,
-        "winRate": 40.86
+        "games": 94,
+        "winRate": 40.43
       },
       {
         "name": "ethiopians",
-        "games": 180,
-        "winRate": 42.22
+        "games": 179,
+        "winRate": 41.9
       },
       {
         "name": "saxons",
-        "games": 170,
-        "winRate": 42.94
+        "games": 174,
+        "winRate": 43.1
       },
       {
         "name": "aztecs",
-        "games": 156,
-        "winRate": 42.95
+        "games": 155,
+        "winRate": 43.87
       },
       {
         "name": "wei",
-        "games": 163,
-        "winRate": 44.17
+        "games": 164,
+        "winRate": 44.51
       }
     ]
   },
