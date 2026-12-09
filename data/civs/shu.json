@@ -352,58 +352,53 @@
     "takeaway": "Lumberjacks that also generate food fund an archer + fast-siege + War Chariot castle-age push — overwhelming early-castle pressure, though it falls off late (like Celts)."
   },
   "stats": {
-    "winRate": 51.29,
+    "winRate": 51.13,
     "playRate": 0.9,
-    "picks": 5325,
+    "picks": 5326,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-08T05:05:11.000Z",
-    "window": "2026-09-15 → 2026-12-08",
+    "updated": "2026-12-09T01:52:52.000Z",
+    "window": "2026-09-16 → 2026-12-09",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/shu",
     "byMapType": {
-      "other": {
-        "winRate": 51.38,
-        "playRate": 0.9,
-        "picks": 2997
-      },
       "open": {
-        "winRate": 52.06,
+        "winRate": 51.84,
         "playRate": 0.93,
-        "picks": 1769
+        "picks": 1767
+      },
+      "other": {
+        "winRate": 51.21,
+        "playRate": 0.9,
+        "picks": 2986
       },
       "closed": {
         "winRate": 50,
         "playRate": 0.81,
-        "picks": 366
+        "picks": 370
       },
       "nomad": {
-        "winRate": 42.4,
-        "playRate": 0.86,
-        "picks": 125
+        "winRate": 42.64,
+        "playRate": 0.85,
+        "picks": 129
       },
       "water": {
-        "winRate": 50,
+        "winRate": 51.35,
         "playRate": 1,
-        "picks": 68
+        "picks": 74
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 86,
-        "winRate": 65.12
+        "games": 88,
+        "winRate": 64.77
       },
       {
         "name": "burmese",
-        "games": 93,
-        "winRate": 63.44
-      },
-      {
-        "name": "bohemians",
-        "games": 98,
-        "winRate": 61.22
+        "games": 91,
+        "winRate": 62.64
       },
       {
         "name": "tupi",
@@ -411,36 +406,41 @@
         "winRate": 61.22
       },
       {
-        "name": "portuguese",
-        "games": 75,
-        "winRate": 60
+        "name": "bohemians",
+        "games": 101,
+        "winRate": 59.41
+      },
+      {
+        "name": "muisca",
+        "games": 49,
+        "winRate": 59.18
       }
     ],
     "weakAgainst": [
       {
         "name": "hindustanis",
-        "games": 106,
-        "winRate": 36.79
+        "games": 104,
+        "winRate": 36.54
       },
       {
         "name": "koreans",
-        "games": 71,
-        "winRate": 39.44
-      },
-      {
-        "name": "chinese",
-        "games": 137,
-        "winRate": 40.88
+        "games": 73,
+        "winRate": 38.36
       },
       {
         "name": "wu",
-        "games": 56,
-        "winRate": 41.07
+        "games": 54,
+        "winRate": 40.74
       },
       {
         "name": "khmer",
-        "games": 118,
-        "winRate": 41.53
+        "games": 120,
+        "winRate": 40.83
+      },
+      {
+        "name": "chinese",
+        "games": 142,
+        "winRate": 40.85
       }
     ]
   },
