@@ -289,41 +289,41 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.53,
+    "winRate": 47.47,
     "playRate": 1.74,
-    "picks": 10287,
+    "picks": 10288,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-09T01:52:52.000Z",
+    "updated": "2026-12-09T17:57:51.000Z",
     "window": "2026-09-16 → 2026-12-09",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/sicilians",
     "byMapType": {
       "other": {
-        "winRate": 48.03,
+        "winRate": 47.93,
         "playRate": 1.74,
-        "picks": 5782
+        "picks": 5783
+      },
+      "open": {
+        "winRate": 47.15,
+        "playRate": 1.8,
+        "picks": 3419
       },
       "closed": {
-        "winRate": 46.26,
+        "winRate": 46.12,
         "playRate": 1.53,
         "picks": 696
       },
-      "open": {
-        "winRate": 47.12,
-        "playRate": 1.8,
-        "picks": 3425
-      },
       "nomad": {
-        "winRate": 47.06,
-        "playRate": 1.57,
-        "picks": 238
+        "winRate": 47.3,
+        "playRate": 1.56,
+        "picks": 241
       },
       "water": {
-        "winRate": 43.84,
-        "playRate": 1.98,
-        "picks": 146
+        "winRate": 43.62,
+        "playRate": 1.94,
+        "picks": 149
       }
     },
     "strongAgainst": [
@@ -349,15 +349,20 @@
       },
       {
         "name": "jurchens",
-        "games": 116,
-        "winRate": 56.9
+        "games": 115,
+        "winRate": 56.52
       }
     ],
     "weakAgainst": [
       {
         "name": "vikings",
-        "games": 157,
-        "winRate": 35.03
+        "games": 156,
+        "winRate": 35.26
+      },
+      {
+        "name": "khitans",
+        "games": 119,
+        "winRate": 37.82
       },
       {
         "name": "malay",
@@ -365,18 +370,13 @@
         "winRate": 37.99
       },
       {
-        "name": "khitans",
-        "games": 121,
-        "winRate": 38.02
+        "name": "bohemians",
+        "games": 175,
+        "winRate": 40
       },
       {
         "name": "romans",
-        "games": 146,
-        "winRate": 39.73
-      },
-      {
-        "name": "bohemians",
-        "games": 175,
+        "games": 145,
         "winRate": 40
       }
     ]

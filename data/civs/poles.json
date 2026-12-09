@@ -340,48 +340,48 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.4,
+    "winRate": 48.33,
     "playRate": 1.88,
-    "picks": 11129,
+    "picks": 11122,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-09T01:52:52.000Z",
+    "updated": "2026-12-09T17:57:51.000Z",
     "window": "2026-09-16 → 2026-12-09",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/poles",
     "byMapType": {
+      "open": {
+        "winRate": 47.72,
+        "playRate": 1.83,
+        "picks": 3470
+      },
+      "other": {
+        "winRate": 47.89,
+        "playRate": 1.8,
+        "picks": 5999
+      },
       "closed": {
-        "winRate": 53.11,
+        "winRate": 53.03,
         "playRate": 2.79,
         "picks": 1269
       },
-      "other": {
-        "winRate": 47.96,
-        "playRate": 1.81,
-        "picks": 6011
-      },
-      "open": {
-        "winRate": 47.71,
-        "playRate": 1.82,
-        "picks": 3475
-      },
       "nomad": {
-        "winRate": 43.7,
-        "playRate": 1.68,
-        "picks": 254
+        "winRate": 42.75,
+        "playRate": 1.69,
+        "picks": 262
       },
       "water": {
         "winRate": 50,
-        "playRate": 1.63,
-        "picks": 120
+        "playRate": 1.59,
+        "picks": 122
       }
     },
     "strongAgainst": [
       {
         "name": "sicilians",
-        "games": 184,
-        "winRate": 57.07
+        "games": 185,
+        "winRate": 57.3
       },
       {
         "name": "varangians",
@@ -390,45 +390,45 @@
       },
       {
         "name": "ethiopians",
-        "games": 204,
-        "winRate": 54.41
+        "games": 202,
+        "winRate": 54.95
       },
       {
         "name": "portuguese",
-        "games": 174,
-        "winRate": 54.02
+        "games": 173,
+        "winRate": 54.34
       },
       {
         "name": "saracens",
-        "games": 145,
-        "winRate": 53.79
+        "games": 149,
+        "winRate": 53.69
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 237,
-        "winRate": 37.13
+        "games": 236,
+        "winRate": 36.44
       },
       {
         "name": "dravidians",
-        "games": 170,
-        "winRate": 38.24
-      },
-      {
-        "name": "tupi",
-        "games": 94,
-        "winRate": 39.36
+        "games": 169,
+        "winRate": 37.87
       },
       {
         "name": "japanese",
-        "games": 274,
-        "winRate": 39.42
+        "games": 276,
+        "winRate": 39.13
+      },
+      {
+        "name": "tupi",
+        "games": 95,
+        "winRate": 40
       },
       {
         "name": "malians",
-        "games": 185,
-        "winRate": 40.54
+        "games": 183,
+        "winRate": 40.98
       }
     ]
   },

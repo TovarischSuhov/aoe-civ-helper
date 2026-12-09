@@ -280,76 +280,71 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.06,
-    "playRate": 1.6,
-    "picks": 9484,
+    "winRate": 48.07,
+    "playRate": 1.61,
+    "picks": 9498,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-09T01:52:52.000Z",
+    "updated": "2026-12-09T17:57:51.000Z",
     "window": "2026-09-16 → 2026-12-09",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/byzantines",
     "byMapType": {
-      "other": {
-        "winRate": 47.93,
-        "playRate": 1.6,
-        "picks": 5324
-      },
       "open": {
-        "winRate": 47.8,
+        "winRate": 47.84,
         "playRate": 1.63,
-        "picks": 3107
+        "picks": 3098
+      },
+      "other": {
+        "winRate": 47.95,
+        "playRate": 1.61,
+        "picks": 5337
       },
       "closed": {
-        "winRate": 47.7,
+        "winRate": 47.63,
         "playRate": 1.49,
-        "picks": 675
+        "picks": 676
       },
       "nomad": {
-        "winRate": 54.1,
-        "playRate": 1.77,
-        "picks": 268
+        "winRate": 53.48,
+        "playRate": 1.76,
+        "picks": 273
       },
       "water": {
-        "winRate": 49.09,
+        "winRate": 50,
         "playRate": 1.49,
-        "picks": 110
+        "picks": 114
       }
     },
     "strongAgainst": [
       {
         "name": "tatars",
         "games": 161,
-        "winRate": 62.11
+        "winRate": 62.73
       },
       {
         "name": "britons",
-        "games": 187,
-        "winRate": 57.22
+        "games": 185,
+        "winRate": 56.76
       },
       {
         "name": "saracens",
-        "games": 142,
-        "winRate": 56.34
-      },
-      {
-        "name": "gurjaras",
-        "games": 111,
+        "games": 145,
         "winRate": 55.86
       },
       {
         "name": "lithuanians",
-        "games": 187,
-        "winRate": 55.61
+        "games": 188,
+        "winRate": 55.85
+      },
+      {
+        "name": "gurjaras",
+        "games": 111,
+        "winRate": 54.95
       }
     ],
     "weakAgainst": [
-      {
-        "name": "celts",
-        "games": 176,
-        "winRate": 39.2
-      },
       {
         "name": "sicilians",
         "games": 174,
@@ -357,18 +352,23 @@
       },
       {
         "name": "malians",
-        "games": 152,
-        "winRate": 40.13
+        "games": 153,
+        "winRate": 39.87
+      },
+      {
+        "name": "romans",
+        "games": 124,
+        "winRate": 40.32
+      },
+      {
+        "name": "celts",
+        "games": 173,
+        "winRate": 40.46
       },
       {
         "name": "chinese",
-        "games": 231,
-        "winRate": 40.26
-      },
-      {
-        "name": "vikings",
-        "games": 184,
-        "winRate": 40.76
+        "games": 232,
+        "winRate": 40.95
       }
     ]
   },
