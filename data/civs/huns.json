@@ -362,78 +362,78 @@
   "stats": {
     "winRate": 52.49,
     "playRate": 2.07,
-    "picks": 12253,
+    "picks": 12248,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-09T17:57:51.000Z",
-    "window": "2026-09-16 → 2026-12-09",
+    "updated": "2026-12-10T19:45:57.000Z",
+    "window": "2026-09-17 → 2026-12-10",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/huns",
     "byMapType": {
-      "open": {
-        "winRate": 52.93,
-        "playRate": 2.1,
-        "picks": 3988
-      },
       "other": {
         "winRate": 52.33,
         "playRate": 2.14,
-        "picks": 7110
+        "picks": 7095
+      },
+      "open": {
+        "winRate": 52.9,
+        "playRate": 2.09,
+        "picks": 3951
       },
       "closed": {
-        "winRate": 52.36,
-        "playRate": 1.35,
-        "picks": 615
+        "winRate": 52.66,
+        "playRate": 1.37,
+        "picks": 638
       },
       "nomad": {
-        "winRate": 51.33,
-        "playRate": 2.43,
-        "picks": 376
+        "winRate": 51.46,
+        "playRate": 2.42,
+        "picks": 377
       },
       "water": {
-        "winRate": 51.22,
+        "winRate": 51.34,
         "playRate": 2.14,
-        "picks": 164
+        "picks": 187
       }
     },
     "strongAgainst": [
       {
-        "name": "saracens",
-        "games": 176,
-        "winRate": 61.93
-      },
-      {
         "name": "tupi",
         "games": 138,
-        "winRate": 61.59
+        "winRate": 62.32
       },
       {
         "name": "varangians",
-        "games": 290,
-        "winRate": 61.38
+        "games": 294,
+        "winRate": 61.22
       },
       {
-        "name": "slavs",
-        "games": 161,
-        "winRate": 58.39
+        "name": "saracens",
+        "games": 177,
+        "winRate": 61.02
       },
       {
         "name": "jurchens",
         "games": 141,
-        "winRate": 58.16
+        "winRate": 58.87
+      },
+      {
+        "name": "slavs",
+        "games": 156,
+        "winRate": 58.33
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
         "games": 133,
-        "winRate": 39.1
+        "winRate": 37.59
       },
       {
         "name": "mayans",
-        "games": 256,
-        "winRate": 39.45
+        "games": 254,
+        "winRate": 39.76
       },
       {
         "name": "vikings",
@@ -442,13 +442,13 @@
       },
       {
         "name": "mongols",
-        "games": 767,
-        "winRate": 46.41
+        "games": 775,
+        "winRate": 46.45
       },
       {
-        "name": "chinese",
-        "games": 366,
-        "winRate": 46.45
+        "name": "celts",
+        "games": 209,
+        "winRate": 46.89
       }
     ]
   },
