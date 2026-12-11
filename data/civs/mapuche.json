@@ -378,31 +378,31 @@
     "takeaway": "Settlements act as multi-resource camps (wood savings) and train buffed trash; Bolas Riders and Kona generate gold per kill. A slow start that scales strongly into mid/late game."
   },
   "stats": {
-    "winRate": 49.5,
+    "winRate": 49.59,
     "playRate": 0.94,
-    "picks": 5572,
+    "picks": 5549,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-10T19:45:57.000Z",
-    "window": "2026-09-17 → 2026-12-10",
+    "updated": "2026-12-11T20:58:03.000Z",
+    "window": "2026-09-18 → 2026-12-11",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/mapuche",
     "byMapType": {
-      "open": {
-        "winRate": 50.24,
-        "playRate": 1.01,
-        "picks": 1897
-      },
       "other": {
-        "winRate": 49.28,
+        "winRate": 49.4,
         "playRate": 0.94,
-        "picks": 3121
+        "picks": 3101
+      },
+      "open": {
+        "winRate": 50.29,
+        "playRate": 1,
+        "picks": 1871
       },
       "closed": {
-        "winRate": 46.61,
+        "winRate": 46.55,
         "playRate": 0.73,
-        "picks": 339
+        "picks": 348
       },
       "nomad": {
         "winRate": 51.72,
@@ -410,9 +410,9 @@
         "picks": 145
       },
       "water": {
-        "winRate": 48.57,
-        "playRate": 0.8,
-        "picks": 70
+        "winRate": 50,
+        "playRate": 0.85,
+        "picks": 84
       }
     },
     "strongAgainst": [
@@ -428,30 +428,30 @@
       },
       {
         "name": "khitans",
-        "games": 65,
-        "winRate": 61.54
-      },
-      {
-        "name": "gurjaras",
-        "games": 80,
-        "winRate": 60
+        "games": 64,
+        "winRate": 62.5
       },
       {
         "name": "berbers",
-        "games": 88,
-        "winRate": 59.09
+        "games": 89,
+        "winRate": 59.55
+      },
+      {
+        "name": "gurjaras",
+        "games": 78,
+        "winRate": 58.97
       }
     ],
     "weakAgainst": [
       {
         "name": "bulgarians",
-        "games": 98,
-        "winRate": 33.67
+        "games": 99,
+        "winRate": 33.33
       },
       {
         "name": "tupi",
-        "games": 65,
-        "winRate": 33.85
+        "games": 64,
+        "winRate": 34.38
       },
       {
         "name": "romans",
@@ -460,13 +460,13 @@
       },
       {
         "name": "celts",
-        "games": 110,
-        "winRate": 36.36
+        "games": 111,
+        "winRate": 36.04
       },
       {
         "name": "muisca",
-        "games": 58,
-        "winRate": 39.66
+        "games": 55,
+        "winRate": 38.18
       }
     ]
   },

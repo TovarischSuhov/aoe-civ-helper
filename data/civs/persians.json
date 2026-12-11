@@ -328,95 +328,95 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 51.55,
-    "playRate": 2.73,
-    "picks": 16162,
+    "winRate": 51.51,
+    "playRate": 2.74,
+    "picks": 16178,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-10T19:45:57.000Z",
-    "window": "2026-09-17 → 2026-12-10",
+    "updated": "2026-12-11T20:58:03.000Z",
+    "window": "2026-09-18 → 2026-12-11",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/persians",
     "byMapType": {
-      "other": {
-        "winRate": 51.34,
-        "playRate": 2.67,
-        "picks": 8863
-      },
       "open": {
-        "winRate": 51.75,
-        "playRate": 2.82,
-        "picks": 5314
+        "winRate": 51.85,
+        "playRate": 2.81,
+        "picks": 5265
+      },
+      "other": {
+        "winRate": 51.29,
+        "playRate": 2.68,
+        "picks": 8852
       },
       "closed": {
-        "winRate": 48.44,
-        "playRate": 2.07,
-        "picks": 962
+        "winRate": 47.94,
+        "playRate": 2.09,
+        "picks": 997
       },
       "nomad": {
-        "winRate": 55.52,
+        "winRate": 55.44,
         "playRate": 4.24,
-        "picks": 661
+        "picks": 662
       },
       "water": {
-        "winRate": 54.97,
-        "playRate": 4.14,
-        "picks": 362
+        "winRate": 54.48,
+        "playRate": 4.06,
+        "picks": 402
       }
     },
     "strongAgainst": [
       {
         "name": "sicilians",
-        "games": 276,
-        "winRate": 59.78
+        "games": 275,
+        "winRate": 60.36
       },
       {
         "name": "tatars",
-        "games": 234,
-        "winRate": 58.97
-      },
-      {
-        "name": "tupi",
-        "games": 184,
-        "winRate": 58.7
+        "games": 235,
+        "winRate": 58.72
       },
       {
         "name": "turks",
-        "games": 196,
-        "winRate": 58.67
+        "games": 201,
+        "winRate": 58.71
       },
       {
         "name": "varangians",
-        "games": 439,
-        "winRate": 58.31
+        "games": 441,
+        "winRate": 58.05
+      },
+      {
+        "name": "tupi",
+        "games": 181,
+        "winRate": 58.01
       }
     ],
     "weakAgainst": [
       {
         "name": "huns",
-        "games": 341,
-        "winRate": 44.28
+        "games": 340,
+        "winRate": 44.12
       },
       {
         "name": "vikings",
-        "games": 298,
-        "winRate": 44.3
+        "games": 292,
+        "winRate": 44.18
       },
       {
         "name": "byzantines",
-        "games": 252,
-        "winRate": 45.63
+        "games": 251,
+        "winRate": 46.22
+      },
+      {
+        "name": "malians",
+        "games": 240,
+        "winRate": 46.25
       },
       {
         "name": "mapuche",
         "games": 153,
         "winRate": 46.41
-      },
-      {
-        "name": "italians",
-        "games": 286,
-        "winRate": 46.5
       }
     ]
   },

@@ -353,73 +353,73 @@
   "stats": {
     "winRate": 50.78,
     "playRate": 1.04,
-    "picks": 6132,
+    "picks": 6150,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-10T19:45:57.000Z",
-    "window": "2026-09-17 → 2026-12-10",
+    "updated": "2026-12-11T20:58:03.000Z",
+    "window": "2026-09-18 → 2026-12-11",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
-      "closed": {
-        "winRate": 44.29,
-        "playRate": 0.94,
-        "picks": 438
+      "open": {
+        "winRate": 49.31,
+        "playRate": 1.04,
+        "picks": 1943
       },
       "other": {
-        "winRate": 51.97,
-        "playRate": 1.02,
-        "picks": 3396
+        "winRate": 52.03,
+        "playRate": 1.03,
+        "picks": 3392
       },
-      "open": {
-        "winRate": 49.36,
-        "playRate": 1.04,
-        "picks": 1961
+      "closed": {
+        "winRate": 44.69,
+        "playRate": 0.95,
+        "picks": 452
       },
       "nomad": {
-        "winRate": 54.34,
-        "playRate": 1.4,
-        "picks": 219
+        "winRate": 54.09,
+        "playRate": 1.41,
+        "picks": 220
       },
       "water": {
-        "winRate": 57.63,
-        "playRate": 1.35,
-        "picks": 118
+        "winRate": 55.24,
+        "playRate": 1.45,
+        "picks": 143
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 85,
-        "winRate": 65.88
+        "games": 84,
+        "winRate": 66.67
       },
       {
         "name": "varangians",
-        "games": 107,
-        "winRate": 61.68
-      },
-      {
-        "name": "burmese",
-        "games": 96,
-        "winRate": 61.46
+        "games": 109,
+        "winRate": 61.47
       },
       {
         "name": "slavs",
-        "games": 87,
-        "winRate": 60.92
+        "games": 85,
+        "winRate": 61.18
       },
       {
-        "name": "danes",
-        "games": 74,
-        "winRate": 59.46
+        "name": "goths",
+        "games": 83,
+        "winRate": 60.24
+      },
+      {
+        "name": "burmese",
+        "games": 99,
+        "winRate": 59.6
       }
     ],
     "weakAgainst": [
       {
         "name": "malians",
-        "games": 123,
-        "winRate": 39.84
+        "games": 125,
+        "winRate": 39.2
       },
       {
         "name": "armenians",
@@ -428,18 +428,18 @@
       },
       {
         "name": "magyars",
-        "games": 144,
-        "winRate": 41.67
+        "games": 149,
+        "winRate": 42.28
       },
       {
         "name": "georgians",
-        "games": 84,
-        "winRate": 41.67
+        "games": 85,
+        "winRate": 42.35
       },
       {
         "name": "mongols",
         "games": 290,
-        "winRate": 42.41
+        "winRate": 43.1
       }
     ]
   },

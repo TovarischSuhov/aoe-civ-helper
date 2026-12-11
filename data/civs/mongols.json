@@ -380,31 +380,31 @@
     "takeaway": "Honourable mention: the best scout opening + Mangudai; even better on maps with extra huntables, but Arabia late-game stats are weak."
   },
   "stats": {
-    "winRate": 53.06,
+    "winRate": 53.08,
     "playRate": 6.42,
-    "picks": 37943,
+    "picks": 37955,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-10T19:45:57.000Z",
-    "window": "2026-09-17 → 2026-12-10",
+    "updated": "2026-12-11T20:58:03.000Z",
+    "window": "2026-09-18 → 2026-12-11",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/mongols",
     "byMapType": {
-      "other": {
-        "winRate": 52.99,
-        "playRate": 6.81,
-        "picks": 22562
-      },
       "open": {
         "winRate": 53.22,
         "playRate": 6.45,
-        "picks": 12171
+        "picks": 12079
+      },
+      "other": {
+        "winRate": 53.05,
+        "playRate": 6.83,
+        "picks": 22558
       },
       "closed": {
-        "winRate": 52.99,
-        "playRate": 4.32,
-        "picks": 2008
+        "winRate": 52.88,
+        "playRate": 4.33,
+        "picks": 2067
       },
       "nomad": {
         "winRate": 52.5,
@@ -412,63 +412,63 @@
         "picks": 699
       },
       "water": {
-        "winRate": 53.48,
-        "playRate": 5.75,
-        "picks": 503
+        "winRate": 52.17,
+        "playRate": 5.58,
+        "picks": 552
       }
     },
     "strongAgainst": [
       {
         "name": "slavs",
-        "games": 356,
-        "winRate": 61.8
+        "games": 359,
+        "winRate": 62.12
       },
       {
         "name": "varangians",
-        "games": 1063,
-        "winRate": 61.15
+        "games": 1073,
+        "winRate": 60.86
       },
       {
         "name": "teutons",
-        "games": 525,
-        "winRate": 60.19
-      },
-      {
-        "name": "aztecs",
-        "games": 421,
-        "winRate": 59.62
+        "games": 533,
+        "winRate": 59.85
       },
       {
         "name": "saracens",
-        "games": 365,
-        "winRate": 59.45
+        "games": 370,
+        "winRate": 59.73
+      },
+      {
+        "name": "aztecs",
+        "games": 422,
+        "winRate": 59.72
       }
     ],
     "weakAgainst": [
       {
         "name": "britons",
-        "games": 542,
-        "winRate": 43.54
+        "games": 547,
+        "winRate": 44.24
       },
       {
         "name": "italians",
-        "games": 563,
-        "winRate": 44.94
+        "games": 565,
+        "winRate": 44.96
       },
       {
         "name": "chinese",
-        "games": 1373,
-        "winRate": 45.96
+        "games": 1376,
+        "winRate": 46
       },
       {
         "name": "bengalis",
-        "games": 332,
-        "winRate": 46.39
+        "games": 330,
+        "winRate": 46.67
       },
       {
         "name": "tupi",
-        "games": 476,
-        "winRate": 47.27
+        "games": 471,
+        "winRate": 46.92
       }
     ]
   },

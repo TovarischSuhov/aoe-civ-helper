@@ -301,31 +301,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.72,
+    "winRate": 47.59,
     "playRate": 1.58,
-    "picks": 9345,
+    "picks": 9355,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-10T19:45:57.000Z",
-    "window": "2026-09-17 → 2026-12-10",
+    "updated": "2026-12-11T20:58:03.000Z",
+    "window": "2026-09-18 → 2026-12-11",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/inca",
     "byMapType": {
-      "closed": {
-        "winRate": 44.22,
-        "playRate": 1.17,
-        "picks": 545
-      },
       "other": {
-        "winRate": 48.58,
+        "winRate": 48.36,
         "playRate": 1.61,
-        "picks": 5334
+        "picks": 5320
       },
       "open": {
-        "winRate": 46.78,
+        "winRate": 46.89,
         "playRate": 1.64,
-        "picks": 3091
+        "picks": 3075
+      },
+      "closed": {
+        "winRate": 43.56,
+        "playRate": 1.19,
+        "picks": 567
       },
       "nomad": {
         "winRate": 50.22,
@@ -333,9 +333,9 @@
         "picks": 229
       },
       "water": {
-        "winRate": 45.21,
-        "playRate": 1.67,
-        "picks": 146
+        "winRate": 45.73,
+        "playRate": 1.66,
+        "picks": 164
       }
     },
     "strongAgainst": [
@@ -345,24 +345,24 @@
         "winRate": 60.13
       },
       {
-        "name": "tupi",
-        "games": 89,
-        "winRate": 58.43
-      },
-      {
-        "name": "georgians",
-        "games": 120,
-        "winRate": 57.5
+        "name": "berbers",
+        "games": 153,
+        "winRate": 57.52
       },
       {
         "name": "saracens",
-        "games": 136,
-        "winRate": 57.35
+        "games": 137,
+        "winRate": 56.93
       },
       {
-        "name": "berbers",
-        "games": 156,
+        "name": "georgians",
+        "games": 117,
         "winRate": 56.41
+      },
+      {
+        "name": "tupi",
+        "games": 91,
+        "winRate": 56.04
       }
     ],
     "weakAgainst": [
@@ -373,23 +373,23 @@
       },
       {
         "name": "japanese",
-        "games": 248,
-        "winRate": 35.48
-      },
-      {
-        "name": "khitans",
-        "games": 124,
-        "winRate": 39.52
+        "games": 247,
+        "winRate": 34.82
       },
       {
         "name": "wei",
-        "games": 131,
-        "winRate": 39.69
+        "games": 127,
+        "winRate": 37.8
+      },
+      {
+        "name": "khitans",
+        "games": 122,
+        "winRate": 40.16
       },
       {
         "name": "wu",
-        "games": 111,
-        "winRate": 41.44
+        "games": 107,
+        "winRate": 41.12
       }
     ]
   },
