@@ -348,31 +348,31 @@
     "takeaway": "+5% faster gather/build/repair and doubled infantry-armor effect make Romans strong at any game length — dominant under 20 minutes — with flexible infantry / crossbow / cavalry / siege follow-up."
   },
   "stats": {
-    "winRate": 54.25,
+    "winRate": 54.27,
     "playRate": 1.34,
-    "picks": 7926,
+    "picks": 7894,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-12T19:43:52.000Z",
-    "window": "2026-09-19 → 2026-12-12",
+    "updated": "2026-12-13T19:09:32.000Z",
+    "window": "2026-09-20 → 2026-12-13",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/romans",
     "byMapType": {
       "open": {
-        "winRate": 53.82,
-        "playRate": 1.41,
-        "picks": 2620
+        "winRate": 53.77,
+        "playRate": 1.4,
+        "picks": 2585
       },
       "other": {
-        "winRate": 54.89,
-        "playRate": 1.37,
-        "picks": 4505
+        "winRate": 55.01,
+        "playRate": 1.36,
+        "picks": 4490
       },
       "closed": {
-        "winRate": 52.85,
+        "winRate": 52.3,
         "playRate": 1.01,
-        "picks": 492
+        "picks": 501
       },
       "nomad": {
         "winRate": 45.56,
@@ -380,16 +380,16 @@
         "picks": 169
       },
       "water": {
-        "winRate": 57.14,
-        "playRate": 1.27,
-        "picks": 140
+        "winRate": 57.05,
+        "playRate": 1.23,
+        "picks": 149
       }
     },
     "strongAgainst": [
       {
         "name": "muisca",
-        "games": 62,
-        "winRate": 67.74
+        "games": 65,
+        "winRate": 67.69
       },
       {
         "name": "mapuche",
@@ -397,46 +397,46 @@
         "winRate": 65.71
       },
       {
-        "name": "danes",
-        "games": 108,
-        "winRate": 62.96
+        "name": "huns",
+        "games": 133,
+        "winRate": 62.41
       },
       {
-        "name": "huns",
-        "games": 135,
-        "winRate": 62.22
+        "name": "danes",
+        "games": 109,
+        "winRate": 62.39
       },
       {
         "name": "georgians",
-        "games": 88,
-        "winRate": 61.36
+        "games": 86,
+        "winRate": 61.63
       }
     ],
     "weakAgainst": [
       {
-        "name": "burmese",
-        "games": 115,
-        "winRate": 44.35
+        "name": "jurchens",
+        "games": 83,
+        "winRate": 43.37
       },
       {
-        "name": "jurchens",
-        "games": 85,
-        "winRate": 44.71
+        "name": "burmese",
+        "games": 115,
+        "winRate": 45.22
       },
       {
         "name": "tupi",
-        "games": 67,
-        "winRate": 44.78
+        "games": 66,
+        "winRate": 45.45
+      },
+      {
+        "name": "spanish",
+        "games": 149,
+        "winRate": 45.64
       },
       {
         "name": "japanese",
         "games": 216,
-        "winRate": 46.3
-      },
-      {
-        "name": "spanish",
-        "games": 148,
-        "winRate": 46.62
+        "winRate": 46.76
       }
     ]
   },

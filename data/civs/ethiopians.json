@@ -306,31 +306,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.44,
+    "winRate": 49.46,
     "playRate": 1.87,
-    "picks": 11044,
+    "picks": 11052,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-12T19:43:52.000Z",
-    "window": "2026-09-19 → 2026-12-12",
+    "updated": "2026-12-13T19:09:32.000Z",
+    "window": "2026-09-20 → 2026-12-13",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/ethiopians",
     "byMapType": {
-      "other": {
-        "winRate": 49.24,
-        "playRate": 1.87,
-        "picks": 6158
-      },
       "open": {
-        "winRate": 50.48,
+        "winRate": 50.46,
         "playRate": 1.95,
-        "picks": 3617
+        "picks": 3599
+      },
+      "other": {
+        "winRate": 49.19,
+        "playRate": 1.86,
+        "picks": 6141
       },
       "closed": {
-        "winRate": 47.81,
-        "playRate": 1.78,
-        "picks": 868
+        "winRate": 48.09,
+        "playRate": 1.79,
+        "picks": 888
       },
       "nomad": {
         "winRate": 43.17,
@@ -338,9 +338,9 @@
         "picks": 227
       },
       "water": {
-        "winRate": 51.15,
-        "playRate": 1.58,
-        "picks": 174
+        "winRate": 52.79,
+        "playRate": 1.63,
+        "picks": 197
       }
     },
     "strongAgainst": [
@@ -351,50 +351,50 @@
       },
       {
         "name": "khitans",
-        "games": 142,
-        "winRate": 61.97
+        "games": 141,
+        "winRate": 61.7
       },
       {
         "name": "danes",
-        "games": 165,
-        "winRate": 60
+        "games": 166,
+        "winRate": 59.64
       },
       {
         "name": "vikings",
-        "games": 182,
-        "winRate": 57.14
+        "games": 179,
+        "winRate": 57.54
       },
       {
         "name": "burmese",
         "games": 149,
-        "winRate": 56.38
+        "winRate": 57.05
       }
     ],
     "weakAgainst": [
       {
-        "name": "koreans",
-        "games": 173,
-        "winRate": 39.88
-      },
-      {
         "name": "dravidians",
-        "games": 154,
-        "winRate": 40.26
+        "games": 158,
+        "winRate": 39.87
       },
       {
-        "name": "vietnamese",
-        "games": 234,
-        "winRate": 41.03
+        "name": "koreans",
+        "games": 174,
+        "winRate": 40.23
       },
       {
         "name": "slavs",
-        "games": 158,
-        "winRate": 41.77
+        "games": 157,
+        "winRate": 41.4
       },
       {
         "name": "britons",
-        "games": 188,
-        "winRate": 42.02
+        "games": 185,
+        "winRate": 41.62
+      },
+      {
+        "name": "vietnamese",
+        "games": 230,
+        "winRate": 42.17
       }
     ]
   },

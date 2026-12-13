@@ -323,31 +323,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 50.76,
+    "winRate": 50.79,
     "playRate": 2.53,
-    "picks": 14948,
+    "picks": 14962,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-12T19:43:52.000Z",
-    "window": "2026-09-19 → 2026-12-12",
+    "updated": "2026-12-13T19:09:32.000Z",
+    "window": "2026-09-20 → 2026-12-13",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khmer",
     "byMapType": {
-      "open": {
-        "winRate": 50.85,
-        "playRate": 2.52,
-        "picks": 4682
-      },
       "other": {
-        "winRate": 50.63,
+        "winRate": 50.54,
         "playRate": 2.55,
-        "picks": 8414
+        "picks": 8411
+      },
+      "open": {
+        "winRate": 50.97,
+        "playRate": 2.52,
+        "picks": 4646
       },
       "closed": {
-        "winRate": 52.56,
-        "playRate": 2.68,
-        "picks": 1307
+        "winRate": 52.95,
+        "playRate": 2.69,
+        "picks": 1339
       },
       "nomad": {
         "winRate": 46.98,
@@ -355,63 +355,63 @@
         "picks": 298
       },
       "water": {
-        "winRate": 48.18,
-        "playRate": 2.25,
-        "picks": 247
+        "winRate": 48.88,
+        "playRate": 2.21,
+        "picks": 268
       }
     },
     "strongAgainst": [
       {
         "name": "britons",
-        "games": 246,
-        "winRate": 63.01
+        "games": 244,
+        "winRate": 62.7
       },
       {
         "name": "saracens",
-        "games": 248,
-        "winRate": 61.69
+        "games": 243,
+        "winRate": 61.73
       },
       {
         "name": "shu",
-        "games": 121,
-        "winRate": 60.33
-      },
-      {
-        "name": "vietnamese",
-        "games": 326,
-        "winRate": 58.9
+        "games": 119,
+        "winRate": 60.5
       },
       {
         "name": "varangians",
         "games": 366,
         "winRate": 58.74
+      },
+      {
+        "name": "vietnamese",
+        "games": 327,
+        "winRate": 57.8
       }
     ],
     "weakAgainst": [
       {
-        "name": "magyars",
-        "games": 462,
-        "winRate": 40.91
+        "name": "hindustanis",
+        "games": 282,
+        "winRate": 40.78
       },
       {
-        "name": "hindustanis",
-        "games": 281,
-        "winRate": 40.93
+        "name": "magyars",
+        "games": 465,
+        "winRate": 41.51
       },
       {
         "name": "khitans",
-        "games": 153,
-        "winRate": 42.48
-      },
-      {
-        "name": "mapuche",
-        "games": 141,
-        "winRate": 43.97
+        "games": 154,
+        "winRate": 42.86
       },
       {
         "name": "turks",
-        "games": 231,
-        "winRate": 44.16
+        "games": 233,
+        "winRate": 44.21
+      },
+      {
+        "name": "teutons",
+        "games": 265,
+        "winRate": 44.91
       }
     ]
   },
