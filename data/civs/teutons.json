@@ -294,31 +294,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.95,
+    "winRate": 48.83,
     "playRate": 1.82,
-    "picks": 10733,
+    "picks": 10751,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-14T20:58:59.000Z",
-    "window": "2026-09-21 → 2026-12-14",
+    "updated": "2026-12-16T00:26:46.000Z",
+    "window": "2026-09-23 → 2026-12-16",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/teutons",
     "byMapType": {
-      "other": {
-        "winRate": 49.37,
-        "playRate": 1.74,
-        "picks": 5720
-      },
       "open": {
-        "winRate": 49.13,
-        "playRate": 1.69,
-        "picks": 3098
+        "winRate": 49.03,
+        "playRate": 1.7,
+        "picks": 3086
+      },
+      "other": {
+        "winRate": 49.26,
+        "playRate": 1.74,
+        "picks": 5702
       },
       "closed": {
-        "winRate": 48.68,
-        "playRate": 2.84,
-        "picks": 1442
+        "winRate": 48.64,
+        "playRate": 2.83,
+        "picks": 1470
       },
       "nomad": {
         "winRate": 43.08,
@@ -326,63 +326,63 @@
         "picks": 253
       },
       "water": {
-        "winRate": 44.09,
-        "playRate": 1.66,
-        "picks": 220
+        "winRate": 43.33,
+        "playRate": 1.65,
+        "picks": 240
       }
     },
     "strongAgainst": [
       {
-        "name": "portuguese",
-        "games": 142,
-        "winRate": 61.27
+        "name": "mapuche",
+        "games": 91,
+        "winRate": 61.54
       },
       {
-        "name": "mapuche",
-        "games": 90,
-        "winRate": 61.11
+        "name": "portuguese",
+        "games": 144,
+        "winRate": 60.42
       },
       {
         "name": "gurjaras",
-        "games": 150,
-        "winRate": 59.33
+        "games": 151,
+        "winRate": 58.94
       },
       {
         "name": "celts",
-        "games": 185,
-        "winRate": 57.3
+        "games": 186,
+        "winRate": 56.99
       },
       {
-        "name": "lithuanians",
-        "games": 187,
-        "winRate": 55.61
+        "name": "khmer",
+        "games": 274,
+        "winRate": 55.47
       }
     ],
     "weakAgainst": [
       {
         "name": "mongols",
-        "games": 543,
-        "winRate": 40.15
+        "games": 545,
+        "winRate": 40.55
       },
       {
         "name": "malians",
-        "games": 197,
-        "winRate": 41.12
+        "games": 194,
+        "winRate": 40.72
       },
       {
         "name": "malay",
-        "games": 204,
-        "winRate": 41.67
+        "games": 206,
+        "winRate": 41.75
       },
       {
         "name": "magyars",
-        "games": 278,
-        "winRate": 41.73
+        "games": 272,
+        "winRate": 42.28
       },
       {
         "name": "koreans",
-        "games": 184,
-        "winRate": 42.39
+        "games": 186,
+        "winRate": 42.47
       }
     ]
   },
