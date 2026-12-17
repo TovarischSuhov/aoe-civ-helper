@@ -374,29 +374,29 @@
   "stats": {
     "winRate": 49.38,
     "playRate": 1.89,
-    "picks": 11196,
+    "picks": 11195,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-17T10:59:56.000Z",
+    "updated": "2026-12-17T20:36:09.000Z",
     "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/burgundians",
     "byMapType": {
+      "closed": {
+        "winRate": 50.84,
+        "playRate": 3.74,
+        "picks": 2020
+      },
       "other": {
-        "winRate": 49.59,
+        "winRate": 49.61,
         "playRate": 1.75,
-        "picks": 5667
+        "picks": 5650
       },
       "open": {
-        "winRate": 47.77,
+        "winRate": 47.78,
         "playRate": 1.64,
-        "picks": 2979
-      },
-      "closed": {
-        "winRate": 50.9,
-        "playRate": 3.76,
-        "picks": 2010
+        "picks": 2978
       },
       "nomad": {
         "winRate": 50.97,
@@ -404,9 +404,9 @@
         "picks": 259
       },
       "water": {
-        "winRate": 50.18,
-        "playRate": 1.75,
-        "picks": 281
+        "winRate": 49.65,
+        "playRate": 1.73,
+        "picks": 288
       }
     },
     "strongAgainst": [
@@ -427,25 +427,20 @@
       },
       {
         "name": "gurjaras",
-        "games": 144,
-        "winRate": 57.64
+        "games": 145,
+        "winRate": 57.24
       },
       {
         "name": "sicilians",
         "games": 192,
-        "winRate": 56.77
+        "winRate": 56.25
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
-        "games": 124,
-        "winRate": 41.94
-      },
-      {
-        "name": "mongols",
-        "games": 545,
-        "winRate": 42.57
+        "games": 123,
+        "winRate": 41.46
       },
       {
         "name": "mapuche",
@@ -453,14 +448,19 @@
         "winRate": 42.59
       },
       {
+        "name": "mongols",
+        "games": 544,
+        "winRate": 42.65
+      },
+      {
         "name": "mayans",
-        "games": 211,
-        "winRate": 43.13
+        "games": 210,
+        "winRate": 43.33
       },
       {
         "name": "italians",
-        "games": 207,
-        "winRate": 43.48
+        "games": 209,
+        "winRate": 43.54
       }
     ]
   },

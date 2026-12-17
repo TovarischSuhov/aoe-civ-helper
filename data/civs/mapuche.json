@@ -378,31 +378,31 @@
     "takeaway": "Settlements act as multi-resource camps (wood savings) and train buffed trash; Bolas Riders and Kona generate gold per kill. A slow start that scales strongly into mid/late game."
   },
   "stats": {
-    "winRate": 49.5,
+    "winRate": 49.48,
     "playRate": 0.93,
-    "picks": 5501,
+    "picks": 5509,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-17T10:59:56.000Z",
+    "updated": "2026-12-17T20:36:09.000Z",
     "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/mapuche",
     "byMapType": {
       "other": {
-        "winRate": 49.51,
+        "winRate": 49.44,
         "playRate": 0.94,
-        "picks": 3050
+        "picks": 3046
       },
       "open": {
-        "winRate": 49.97,
-        "playRate": 0.96,
-        "picks": 1751
+        "winRate": 49.91,
+        "playRate": 0.97,
+        "picks": 1755
       },
       "closed": {
-        "winRate": 46.41,
-        "playRate": 0.78,
-        "picks": 418
+        "winRate": 46.7,
+        "playRate": 0.79,
+        "picks": 424
       },
       "nomad": {
         "winRate": 51.72,
@@ -410,9 +410,9 @@
         "picks": 145
       },
       "water": {
-        "winRate": 50.36,
-        "playRate": 0.85,
-        "picks": 137
+        "winRate": 51.08,
+        "playRate": 0.84,
+        "picks": 139
       }
     },
     "strongAgainst": [
@@ -422,24 +422,24 @@
         "winRate": 63.93
       },
       {
+        "name": "berbers",
+        "games": 88,
+        "winRate": 62.5
+      },
+      {
         "name": "koreans",
         "games": 85,
         "winRate": 62.35
       },
       {
-        "name": "berbers",
-        "games": 89,
-        "winRate": 61.8
-      },
-      {
-        "name": "varangians",
-        "games": 96,
-        "winRate": 60.42
-      },
-      {
         "name": "lithuanians",
         "games": 98,
         "winRate": 60.2
+      },
+      {
+        "name": "varangians",
+        "games": 97,
+        "winRate": 59.79
       }
     ],
     "weakAgainst": [
