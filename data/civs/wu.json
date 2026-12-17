@@ -351,31 +351,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.54,
+    "winRate": 50.56,
     "playRate": 1.06,
-    "picks": 6245,
+    "picks": 6242,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-16T23:05:19.000Z",
-    "window": "2026-09-23 → 2026-12-16",
+    "updated": "2026-12-17T10:59:56.000Z",
+    "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
+      "closed": {
+        "winRate": 45.02,
+        "playRate": 0.98,
+        "picks": 522
+      },
       "other": {
-        "winRate": 51.87,
+        "winRate": 51.92,
         "playRate": 1.05,
-        "picks": 3399
+        "picks": 3392
       },
       "open": {
-        "winRate": 48.91,
+        "winRate": 48.89,
         "playRate": 1.04,
-        "picks": 1889
-      },
-      "closed": {
-        "winRate": 45.09,
-        "playRate": 0.98,
-        "picks": 519
+        "picks": 1888
       },
       "nomad": {
         "winRate": 54.09,
@@ -383,9 +383,9 @@
         "picks": 220
       },
       "water": {
-        "winRate": 53.21,
-        "playRate": 1.39,
-        "picks": 218
+        "winRate": 53.64,
+        "playRate": 1.37,
+        "picks": 220
       }
     },
     "strongAgainst": [
@@ -406,25 +406,25 @@
       },
       {
         "name": "varangians",
-        "games": 117,
-        "winRate": 60.68
+        "games": 115,
+        "winRate": 60
       },
       {
-        "name": "slavs",
-        "games": 91,
-        "winRate": 59.34
+        "name": "cumans",
+        "games": 98,
+        "winRate": 59.18
       }
     ],
     "weakAgainst": [
       {
         "name": "malians",
-        "games": 129,
-        "winRate": 41.09
+        "games": 130,
+        "winRate": 40.77
       },
       {
         "name": "portuguese",
-        "games": 97,
-        "winRate": 42.27
+        "games": 98,
+        "winRate": 41.84
       },
       {
         "name": "armenians",
@@ -433,8 +433,8 @@
       },
       {
         "name": "mongols",
-        "games": 295,
-        "winRate": 43.05
+        "games": 293,
+        "winRate": 43
       },
       {
         "name": "celts",

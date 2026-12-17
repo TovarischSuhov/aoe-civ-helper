@@ -335,31 +335,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.02,
+    "winRate": 48.04,
     "playRate": 1.57,
-    "picks": 9253,
+    "picks": 9271,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-16T23:05:19.000Z",
-    "window": "2026-09-23 → 2026-12-16",
+    "updated": "2026-12-17T10:59:56.000Z",
+    "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tatars",
     "byMapType": {
       "other": {
-        "winRate": 48.44,
+        "winRate": 48.42,
         "playRate": 1.61,
-        "picks": 5227
-      },
-      "open": {
-        "winRate": 47.1,
-        "playRate": 1.62,
-        "picks": 2949
+        "picks": 5229
       },
       "closed": {
-        "winRate": 48.71,
-        "playRate": 1.25,
-        "picks": 661
+        "winRate": 48.42,
+        "playRate": 1.24,
+        "picks": 665
+      },
+      "open": {
+        "winRate": 47.23,
+        "playRate": 1.63,
+        "picks": 2956
       },
       "nomad": {
         "winRate": 50.25,
@@ -367,16 +367,16 @@
         "picks": 203
       },
       "water": {
-        "winRate": 46.01,
+        "winRate": 46.79,
         "playRate": 1.36,
-        "picks": 213
+        "picks": 218
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 161,
-        "winRate": 62.11
+        "games": 157,
+        "winRate": 62.42
       },
       {
         "name": "georgians",
@@ -395,20 +395,20 @@
       },
       {
         "name": "turks",
-        "games": 161,
-        "winRate": 55.9
+        "games": 162,
+        "winRate": 55.56
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 206,
-        "winRate": 35.92
+        "games": 208,
+        "winRate": 36.06
       },
       {
         "name": "byzantines",
-        "games": 163,
-        "winRate": 36.81
+        "games": 161,
+        "winRate": 37.27
       },
       {
         "name": "persians",
@@ -416,14 +416,14 @@
         "winRate": 40.27
       },
       {
+        "name": "muisca",
+        "games": 89,
+        "winRate": 42.7
+      },
+      {
         "name": "koreans",
         "games": 144,
         "winRate": 43.06
-      },
-      {
-        "name": "malians",
-        "games": 143,
-        "winRate": 43.36
       }
     ]
   },

@@ -295,31 +295,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 52.84,
+    "winRate": 52.85,
     "playRate": 1.69,
-    "picks": 10002,
+    "picks": 10017,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-16T23:05:19.000Z",
-    "window": "2026-09-23 → 2026-12-16",
+    "updated": "2026-12-17T10:59:56.000Z",
+    "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malay",
     "byMapType": {
-      "other": {
-        "winRate": 52.33,
-        "playRate": 1.67,
-        "picks": 5427
-      },
       "open": {
-        "winRate": 52.47,
+        "winRate": 52.43,
         "playRate": 1.55,
-        "picks": 2817
+        "picks": 2823
+      },
+      "other": {
+        "winRate": 52.35,
+        "playRate": 1.67,
+        "picks": 5421
       },
       "closed": {
-        "winRate": 55.8,
-        "playRate": 2.25,
-        "picks": 1190
+        "winRate": 55.89,
+        "playRate": 2.24,
+        "picks": 1197
       },
       "nomad": {
         "winRate": 50.84,
@@ -327,21 +327,21 @@
         "picks": 299
       },
       "water": {
-        "winRate": 56.13,
+        "winRate": 55.96,
         "playRate": 1.72,
-        "picks": 269
+        "picks": 277
       }
     },
     "strongAgainst": [
       {
         "name": "khitans",
-        "games": 106,
-        "winRate": 64.15
+        "games": 108,
+        "winRate": 64.81
       },
       {
         "name": "jurchens",
-        "games": 142,
-        "winRate": 64.08
+        "games": 141,
+        "winRate": 63.83
       },
       {
         "name": "sicilians",
@@ -355,25 +355,20 @@
       },
       {
         "name": "danes",
-        "games": 119,
-        "winRate": 59.66
+        "games": 118,
+        "winRate": 60.17
       }
     ],
     "weakAgainst": [
       {
+        "name": "shu",
+        "games": 111,
+        "winRate": 43.24
+      },
+      {
         "name": "wu",
         "games": 124,
         "winRate": 43.55
-      },
-      {
-        "name": "shu",
-        "games": 110,
-        "winRate": 43.64
-      },
-      {
-        "name": "chinese",
-        "games": 227,
-        "winRate": 46.7
       },
       {
         "name": "hindustanis",
@@ -384,6 +379,11 @@
         "name": "mayans",
         "games": 203,
         "winRate": 46.8
+      },
+      {
+        "name": "varangians",
+        "games": 185,
+        "winRate": 47.03
       }
     ]
   },

@@ -280,31 +280,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.18,
+    "winRate": 48.12,
     "playRate": 1.63,
-    "picks": 9656,
+    "picks": 9650,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-16T23:05:19.000Z",
-    "window": "2026-09-23 → 2026-12-16",
+    "updated": "2026-12-17T10:59:56.000Z",
+    "window": "2026-09-24 → 2026-12-17",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/byzantines",
     "byMapType": {
       "other": {
-        "winRate": 48.2,
+        "winRate": 48.13,
         "playRate": 1.62,
-        "picks": 5274
+        "picks": 5254
       },
       "open": {
-        "winRate": 47.45,
+        "winRate": 47.41,
         "playRate": 1.65,
-        "picks": 2997
+        "picks": 2995
       },
       "closed": {
-        "winRate": 48.19,
+        "winRate": 48.27,
         "playRate": 1.57,
-        "picks": 830
+        "picks": 839
       },
       "nomad": {
         "winRate": 53.48,
@@ -312,16 +312,21 @@
         "picks": 273
       },
       "water": {
-        "winRate": 50.35,
+        "winRate": 49.83,
         "playRate": 1.8,
-        "picks": 282
+        "picks": 289
       }
     },
     "strongAgainst": [
       {
         "name": "tatars",
-        "games": 163,
-        "winRate": 63.19
+        "games": 161,
+        "winRate": 62.73
+      },
+      {
+        "name": "gurjaras",
+        "games": 106,
+        "winRate": 57.55
       },
       {
         "name": "britons",
@@ -329,19 +334,14 @@
         "winRate": 56.91
       },
       {
-        "name": "gurjaras",
-        "games": 108,
-        "winRate": 56.48
-      },
-      {
         "name": "lithuanians",
         "games": 190,
         "winRate": 56.32
       },
       {
-        "name": "magyars",
-        "games": 217,
-        "winRate": 53.92
+        "name": "burmese",
+        "games": 154,
+        "winRate": 53.9
       }
     ],
     "weakAgainst": [
@@ -352,23 +352,23 @@
       },
       {
         "name": "romans",
-        "games": 135,
-        "winRate": 39.26
+        "games": 136,
+        "winRate": 38.97
       },
       {
         "name": "sicilians",
-        "games": 174,
-        "winRate": 40.8
+        "games": 175,
+        "winRate": 40.57
+      },
+      {
+        "name": "mapuche",
+        "games": 95,
+        "winRate": 42.11
       },
       {
         "name": "wei",
-        "games": 136,
-        "winRate": 41.91
-      },
-      {
-        "name": "portuguese",
-        "games": 158,
-        "winRate": 42.41
+        "games": 135,
+        "winRate": 42.22
       }
     ]
   },
