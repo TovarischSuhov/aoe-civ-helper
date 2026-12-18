@@ -380,31 +380,31 @@
     "takeaway": "Honourable mention: the best scout opening + Mangudai; even better on maps with extra huntables, but Arabia late-game stats are weak."
   },
   "stats": {
-    "winRate": 53.07,
-    "playRate": 6.46,
-    "picks": 38190,
+    "winRate": 53.03,
+    "playRate": 6.47,
+    "picks": 38228,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-17T20:36:09.000Z",
-    "window": "2026-09-24 → 2026-12-17",
+    "updated": "2026-12-18T10:36:35.000Z",
+    "window": "2026-09-25 → 2026-12-18",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/mongols",
     "byMapType": {
+      "open": {
+        "winRate": 53.43,
+        "playRate": 6.49,
+        "picks": 11790
+      },
       "other": {
-        "winRate": 53.01,
-        "playRate": 6.93,
-        "picks": 22375
+        "winRate": 52.98,
+        "playRate": 6.94,
+        "picks": 22320
       },
       "closed": {
-        "winRate": 52.66,
-        "playRate": 4.49,
-        "picks": 2423
-      },
-      "open": {
-        "winRate": 53.45,
-        "playRate": 6.48,
-        "picks": 11779
+        "winRate": 52.47,
+        "playRate": 4.54,
+        "picks": 2472
       },
       "nomad": {
         "winRate": 52.5,
@@ -412,31 +412,31 @@
         "picks": 699
       },
       "water": {
-        "winRate": 50.98,
-        "playRate": 5.49,
-        "picks": 914
+        "winRate": 51.11,
+        "playRate": 5.5,
+        "picks": 947
       }
     },
     "strongAgainst": [
       {
         "name": "slavs",
-        "games": 366,
-        "winRate": 62.84
+        "games": 368,
+        "winRate": 62.5
       },
       {
         "name": "varangians",
-        "games": 995,
-        "winRate": 60.5
+        "games": 977,
+        "winRate": 60.49
       },
       {
         "name": "saracens",
-        "games": 372,
-        "winRate": 59.68
+        "games": 374,
+        "winRate": 59.89
       },
       {
         "name": "aztecs",
-        "games": 442,
-        "winRate": 59.05
+        "games": 443,
+        "winRate": 59.14
       },
       {
         "name": "teutons",
@@ -452,23 +452,23 @@
       },
       {
         "name": "italians",
-        "games": 579,
-        "winRate": 45.77
+        "games": 584,
+        "winRate": 45.72
       },
       {
         "name": "chinese",
-        "games": 1396,
-        "winRate": 45.99
-      },
-      {
-        "name": "bengalis",
-        "games": 342,
-        "winRate": 46.49
+        "games": 1414,
+        "winRate": 45.97
       },
       {
         "name": "tupi",
-        "games": 455,
-        "winRate": 46.59
+        "games": 456,
+        "winRate": 46.49
+      },
+      {
+        "name": "bengalis",
+        "games": 340,
+        "winRate": 47.06
       }
     ]
   },
