@@ -353,29 +353,29 @@
   "stats": {
     "winRate": 50.54,
     "playRate": 1.06,
-    "picks": 6256,
+    "picks": 6260,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-18T20:33:58.000Z",
-    "window": "2026-09-25 → 2026-12-18",
+    "updated": "2026-12-19T10:05:55.000Z",
+    "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
       "other": {
-        "winRate": 51.9,
+        "winRate": 51.81,
         "playRate": 1.05,
-        "picks": 3360
-      },
-      "open": {
-        "winRate": 48.84,
-        "playRate": 1.05,
-        "picks": 1900
+        "picks": 3345
       },
       "closed": {
-        "winRate": 44.76,
+        "winRate": 44.88,
         "playRate": 0.97,
-        "picks": 534
+        "picks": 537
+      },
+      "open": {
+        "winRate": 49,
+        "playRate": 1.05,
+        "picks": 1904
       },
       "nomad": {
         "winRate": 54.09,
@@ -383,9 +383,9 @@
         "picks": 220
       },
       "water": {
-        "winRate": 54.55,
-        "playRate": 1.36,
-        "picks": 242
+        "winRate": 54.33,
+        "playRate": 1.38,
+        "picks": 254
       }
     },
     "strongAgainst": [
@@ -405,41 +405,41 @@
         "winRate": 60.24
       },
       {
+        "name": "aztecs",
+        "games": 95,
+        "winRate": 60
+      },
+      {
         "name": "cumans",
         "games": 99,
         "winRate": 59.6
-      },
-      {
-        "name": "aztecs",
-        "games": 93,
-        "winRate": 59.14
       }
     ],
     "weakAgainst": [
       {
         "name": "portuguese",
-        "games": 98,
-        "winRate": 39.8
+        "games": 97,
+        "winRate": 39.18
       },
       {
         "name": "malians",
-        "games": 132,
-        "winRate": 40.91
+        "games": 133,
+        "winRate": 41.35
       },
       {
         "name": "armenians",
-        "games": 119,
-        "winRate": 42.02
+        "games": 120,
+        "winRate": 41.67
       },
       {
         "name": "celts",
-        "games": 105,
-        "winRate": 42.86
+        "games": 106,
+        "winRate": 42.45
       },
       {
         "name": "mongols",
-        "games": 296,
-        "winRate": 42.91
+        "games": 295,
+        "winRate": 43.05
       }
     ]
   },

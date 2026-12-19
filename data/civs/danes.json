@@ -286,31 +286,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 45.23,
-    "playRate": 1.27,
-    "picks": 7523,
+    "winRate": 45.26,
+    "playRate": 1.26,
+    "picks": 7417,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-18T20:33:58.000Z",
-    "window": "2026-09-25 → 2026-12-18",
+    "updated": "2026-12-19T10:05:55.000Z",
+    "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/danes",
     "byMapType": {
+      "open": {
+        "winRate": 44.63,
+        "playRate": 1.13,
+        "picks": 2059
+      },
       "other": {
         "winRate": 45.99,
-        "playRate": 1.36,
-        "picks": 4351
-      },
-      "open": {
-        "winRate": 44.52,
-        "playRate": 1.14,
-        "picks": 2080
+        "playRate": 1.33,
+        "picks": 4260
       },
       "closed": {
-        "winRate": 42.13,
-        "playRate": 1.32,
-        "picks": 724
+        "winRate": 42.24,
+        "playRate": 1.3,
+        "picks": 722
       },
       "nomad": {
         "winRate": 46.03,
@@ -318,48 +318,48 @@
         "picks": 189
       },
       "water": {
-        "winRate": 46.93,
-        "playRate": 1,
-        "picks": 179
+        "winRate": 46.52,
+        "playRate": 1.01,
+        "picks": 187
       }
     },
     "strongAgainst": [
       {
         "name": "bengalis",
-        "games": 106,
-        "winRate": 58.49
+        "games": 104,
+        "winRate": 58.65
       },
       {
         "name": "lithuanians",
-        "games": 112,
-        "winRate": 56.25
+        "games": 113,
+        "winRate": 56.64
       },
       {
         "name": "incas",
-        "games": 109,
-        "winRate": 52.29
+        "games": 107,
+        "winRate": 53.27
+      },
+      {
+        "name": "koreans",
+        "games": 110,
+        "winRate": 52.73
       },
       {
         "name": "saracens",
         "games": 109,
         "winRate": 52.29
-      },
-      {
-        "name": "jurchens",
-        "games": 74,
-        "winRate": 51.35
       }
     ],
     "weakAgainst": [
       {
         "name": "bohemians",
-        "games": 144,
-        "winRate": 34.03
+        "games": 140,
+        "winRate": 33.57
       },
       {
         "name": "turks",
-        "games": 98,
-        "winRate": 36.73
+        "games": 97,
+        "winRate": 36.08
       },
       {
         "name": "romans",
@@ -368,13 +368,13 @@
       },
       {
         "name": "malay",
-        "games": 115,
-        "winRate": 38.26
+        "games": 116,
+        "winRate": 37.07
       },
       {
         "name": "armenians",
-        "games": 113,
-        "winRate": 38.94
+        "games": 111,
+        "winRate": 39.64
       }
     ]
   },

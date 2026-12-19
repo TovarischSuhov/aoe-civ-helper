@@ -323,31 +323,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 50.61,
+    "winRate": 50.59,
     "playRate": 2.56,
-    "picks": 15122,
+    "picks": 15136,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-18T20:33:58.000Z",
-    "window": "2026-09-25 → 2026-12-18",
+    "updated": "2026-12-19T10:05:55.000Z",
+    "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khmer",
     "byMapType": {
-      "open": {
-        "winRate": 50.69,
-        "playRate": 2.55,
-        "picks": 4628
-      },
       "other": {
-        "winRate": 50.32,
+        "winRate": 50.31,
         "playRate": 2.59,
-        "picks": 8295
+        "picks": 8262
+      },
+      "open": {
+        "winRate": 50.64,
+        "playRate": 2.55,
+        "picks": 4643
       },
       "closed": {
-        "winRate": 53.05,
+        "winRate": 52.92,
         "playRate": 2.75,
-        "picks": 1510
+        "picks": 1525
       },
       "nomad": {
         "winRate": 46.98,
@@ -355,26 +355,21 @@
         "picks": 298
       },
       "water": {
-        "winRate": 49.36,
-        "playRate": 2.19,
-        "picks": 391
+        "winRate": 49.75,
+        "playRate": 2.21,
+        "picks": 408
       }
     },
     "strongAgainst": [
       {
         "name": "saracens",
-        "games": 249,
-        "winRate": 62.25
+        "games": 250,
+        "winRate": 62.4
       },
       {
         "name": "britons",
-        "games": 257,
-        "winRate": 61.87
-      },
-      {
-        "name": "sicilians",
-        "games": 251,
-        "winRate": 58.57
+        "games": 256,
+        "winRate": 61.33
       },
       {
         "name": "shu",
@@ -382,36 +377,41 @@
         "winRate": 58.54
       },
       {
-        "name": "tupi",
-        "games": 140,
-        "winRate": 57.86
+        "name": "sicilians",
+        "games": 254,
+        "winRate": 58.27
+      },
+      {
+        "name": "varangians",
+        "games": 310,
+        "winRate": 57.74
       }
     ],
     "weakAgainst": [
       {
         "name": "hindustanis",
-        "games": 285,
-        "winRate": 40.7
+        "games": 288,
+        "winRate": 40.63
       },
       {
         "name": "magyars",
-        "games": 467,
-        "winRate": 42.4
+        "games": 474,
+        "winRate": 42.41
       },
       {
         "name": "khitans",
-        "games": 159,
-        "winRate": 42.77
+        "games": 161,
+        "winRate": 42.86
       },
       {
         "name": "teutons",
-        "games": 275,
-        "winRate": 44.36
+        "games": 277,
+        "winRate": 43.68
       },
       {
         "name": "turks",
-        "games": 242,
-        "winRate": 45.04
+        "games": 241,
+        "winRate": 44.81
       }
     ]
   },

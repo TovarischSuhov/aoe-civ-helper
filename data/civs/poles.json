@@ -340,31 +340,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.2,
-    "playRate": 1.87,
-    "picks": 11074,
+    "winRate": 48.22,
+    "playRate": 1.88,
+    "picks": 11084,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-18T20:33:58.000Z",
-    "window": "2026-09-25 → 2026-12-18",
+    "updated": "2026-12-19T10:05:55.000Z",
+    "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/poles",
     "byMapType": {
-      "other": {
-        "winRate": 47.88,
-        "playRate": 1.78,
-        "picks": 5720
-      },
       "open": {
-        "winRate": 46.71,
+        "winRate": 46.74,
         "playRate": 1.81,
-        "picks": 3297
+        "picks": 3295
+      },
+      "other": {
+        "winRate": 47.89,
+        "playRate": 1.79,
+        "picks": 5705
       },
       "closed": {
-        "winRate": 54.01,
+        "winRate": 54.18,
         "playRate": 2.72,
-        "picks": 1496
+        "picks": 1508
       },
       "nomad": {
         "winRate": 42.42,
@@ -372,9 +372,9 @@
         "picks": 264
       },
       "water": {
-        "winRate": 46.8,
-        "playRate": 1.67,
-        "picks": 297
+        "winRate": 46.15,
+        "playRate": 1.69,
+        "picks": 312
       }
     },
     "strongAgainst": [
@@ -385,8 +385,8 @@
       },
       {
         "name": "teutons",
-        "games": 217,
-        "winRate": 54.84
+        "games": 220,
+        "winRate": 54.55
       },
       {
         "name": "wu",
@@ -394,9 +394,9 @@
         "winRate": 54.31
       },
       {
-        "name": "ethiopians",
-        "games": 202,
-        "winRate": 53.96
+        "name": "vietnamese",
+        "games": 223,
+        "winRate": 54.26
       },
       {
         "name": "koreans",
@@ -407,28 +407,28 @@
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 239,
-        "winRate": 37.24
-      },
-      {
-        "name": "tupi",
-        "games": 99,
-        "winRate": 37.37
+        "games": 237,
+        "winRate": 37.13
       },
       {
         "name": "japanese",
-        "games": 272,
-        "winRate": 38.24
+        "games": 274,
+        "winRate": 37.96
       },
       {
-        "name": "mongols",
-        "games": 566,
-        "winRate": 42.4
+        "name": "tupi",
+        "games": 100,
+        "winRate": 38
       },
       {
         "name": "dravidians",
-        "games": 172,
-        "winRate": 42.44
+        "games": 173,
+        "winRate": 42.2
+      },
+      {
+        "name": "mongols",
+        "games": 567,
+        "winRate": 42.33
       }
     ]
   },
