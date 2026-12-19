@@ -372,31 +372,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 49.38,
+    "winRate": 49.44,
     "playRate": 1.91,
-    "picks": 11258,
+    "picks": 11263,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-19T10:05:55.000Z",
+    "updated": "2026-12-19T19:51:19.000Z",
     "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/burgundians",
     "byMapType": {
-      "other": {
-        "winRate": 49.72,
-        "playRate": 1.76,
-        "picks": 5611
-      },
       "open": {
-        "winRate": 47.85,
-        "playRate": 1.64,
-        "picks": 2976
+        "winRate": 47.93,
+        "playRate": 1.63,
+        "picks": 2971
+      },
+      "other": {
+        "winRate": 49.79,
+        "playRate": 1.76,
+        "picks": 5592
       },
       "closed": {
-        "winRate": 50.46,
+        "winRate": 50.5,
         "playRate": 3.75,
-        "picks": 2083
+        "picks": 2103
       },
       "nomad": {
         "winRate": 50.97,
@@ -404,43 +404,48 @@
         "picks": 259
       },
       "water": {
-        "winRate": 49.24,
+        "winRate": 49.11,
         "playRate": 1.78,
-        "picks": 329
+        "picks": 338
       }
     },
     "strongAgainst": [
       {
         "name": "jurchens",
-        "games": 143,
-        "winRate": 60.14
+        "games": 142,
+        "winRate": 60.56
       },
       {
         "name": "portuguese",
-        "games": 177,
-        "winRate": 59.32
-      },
-      {
-        "name": "gurjaras",
-        "games": 148,
-        "winRate": 57.43
+        "games": 178,
+        "winRate": 59.55
       },
       {
         "name": "berbers",
-        "games": 171,
-        "winRate": 57.31
+        "games": 170,
+        "winRate": 57.06
       },
       {
-        "name": "sicilians",
-        "games": 192,
-        "winRate": 55.21
+        "name": "gurjaras",
+        "games": 149,
+        "winRate": 57.05
+      },
+      {
+        "name": "franks",
+        "games": 172,
+        "winRate": 55.81
       }
     ],
     "weakAgainst": [
       {
+        "name": "romans",
+        "games": 123,
+        "winRate": 42.28
+      },
+      {
         "name": "mongols",
-        "games": 547,
-        "winRate": 42.41
+        "games": 545,
+        "winRate": 42.57
       },
       {
         "name": "mapuche",
@@ -448,19 +453,14 @@
         "winRate": 42.59
       },
       {
-        "name": "romans",
-        "games": 122,
-        "winRate": 42.62
-      },
-      {
         "name": "mayans",
-        "games": 212,
-        "winRate": 43.4
+        "games": 213,
+        "winRate": 43.19
       },
       {
         "name": "italians",
-        "games": 210,
-        "winRate": 43.81
+        "games": 209,
+        "winRate": 44.02
       }
     ]
   },

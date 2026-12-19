@@ -356,29 +356,29 @@
   "stats": {
     "winRate": 49.91,
     "playRate": 1.6,
-    "picks": 9482,
+    "picks": 9480,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-19T10:05:55.000Z",
+    "updated": "2026-12-19T19:51:19.000Z",
     "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/koreans",
     "byMapType": {
-      "other": {
-        "winRate": 49.53,
-        "playRate": 1.58,
-        "picks": 5047
-      },
       "open": {
-        "winRate": 50.67,
+        "winRate": 50.6,
         "playRate": 1.57,
-        "picks": 2856
+        "picks": 2854
+      },
+      "other": {
+        "winRate": 49.58,
+        "playRate": 1.58,
+        "picks": 5028
       },
       "closed": {
-        "winRate": 47.22,
-        "playRate": 1.43,
-        "picks": 792
+        "winRate": 47.14,
+        "playRate": 1.44,
+        "picks": 804
       },
       "nomad": {
         "winRate": 52.62,
@@ -386,9 +386,9 @@
         "picks": 439
       },
       "water": {
-        "winRate": 51.72,
-        "playRate": 1.89,
-        "picks": 348
+        "winRate": 51.83,
+        "playRate": 1.87,
+        "picks": 355
       }
     },
     "strongAgainst": [
@@ -408,41 +408,41 @@
         "winRate": 59.04
       },
       {
-        "name": "shu",
-        "games": 75,
-        "winRate": 58.67
+        "name": "ethiopians",
+        "games": 182,
+        "winRate": 58.24
       },
       {
-        "name": "ethiopians",
-        "games": 183,
-        "winRate": 58.47
+        "name": "shu",
+        "games": 74,
+        "winRate": 58.11
       }
     ],
     "weakAgainst": [
       {
         "name": "mapuche",
-        "games": 88,
-        "winRate": 38.64
+        "games": 89,
+        "winRate": 38.2
       },
       {
         "name": "incas",
-        "games": 146,
-        "winRate": 39.04
+        "games": 147,
+        "winRate": 38.78
       },
       {
         "name": "bohemians",
-        "games": 170,
-        "winRate": 41.76
-      },
-      {
-        "name": "dravidians",
-        "games": 174,
-        "winRate": 43.1
+        "games": 171,
+        "winRate": 42.11
       },
       {
         "name": "goths",
         "games": 176,
         "winRate": 43.18
+      },
+      {
+        "name": "dravidians",
+        "games": 171,
+        "winRate": 43.27
       }
     ]
   },

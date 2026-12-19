@@ -289,31 +289,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.58,
+    "winRate": 47.6,
     "playRate": 1.73,
-    "picks": 10213,
+    "picks": 10206,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-19T10:05:55.000Z",
+    "updated": "2026-12-19T19:51:19.000Z",
     "window": "2026-09-26 → 2026-12-19",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/sicilians",
     "byMapType": {
+      "other": {
+        "winRate": 47.99,
+        "playRate": 1.74,
+        "picks": 5539
+      },
       "open": {
         "winRate": 47.09,
         "playRate": 1.8,
-        "picks": 3277
-      },
-      "other": {
-        "winRate": 47.97,
-        "playRate": 1.74,
-        "picks": 5562
+        "picks": 3281
       },
       "closed": {
-        "winRate": 47.59,
+        "winRate": 47.85,
         "playRate": 1.5,
-        "picks": 830
+        "picks": 838
       },
       "nomad": {
         "winRate": 47.3,
@@ -321,31 +321,31 @@
         "picks": 241
       },
       "water": {
-        "winRate": 45.87,
-        "playRate": 1.64,
-        "picks": 303
+        "winRate": 45.6,
+        "playRate": 1.61,
+        "picks": 307
       }
     },
     "strongAgainst": [
       {
         "name": "mapuche",
-        "games": 110,
-        "winRate": 60.91
+        "games": 111,
+        "winRate": 60.36
       },
       {
         "name": "byzantines",
-        "games": 170,
-        "winRate": 59.41
+        "games": 169,
+        "winRate": 59.17
       },
       {
         "name": "danes",
-        "games": 111,
-        "winRate": 56.76
+        "games": 110,
+        "winRate": 57.27
       },
       {
         "name": "goths",
-        "games": 180,
-        "winRate": 56.67
+        "games": 179,
+        "winRate": 56.42
       },
       {
         "name": "koreans",
@@ -361,23 +361,23 @@
       },
       {
         "name": "vikings",
-        "games": 159,
-        "winRate": 37.74
+        "games": 156,
+        "winRate": 37.82
       },
       {
         "name": "malay",
-        "games": 179,
-        "winRate": 37.99
-      },
-      {
-        "name": "romans",
-        "games": 132,
-        "winRate": 40.15
+        "games": 177,
+        "winRate": 38.42
       },
       {
         "name": "persians",
-        "games": 276,
-        "winRate": 40.22
+        "games": 275,
+        "winRate": 40.36
+      },
+      {
+        "name": "romans",
+        "games": 133,
+        "winRate": 40.6
       }
     ]
   },
