@@ -295,31 +295,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.81,
+    "winRate": 48.79,
     "playRate": 1.21,
-    "picks": 7155,
+    "picks": 7171,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-19T19:51:19.000Z",
-    "window": "2026-09-26 → 2026-12-19",
+    "updated": "2026-12-20T10:11:48.000Z",
+    "window": "2026-09-27 → 2026-12-20",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/georgians",
     "byMapType": {
-      "open": {
-        "winRate": 50.46,
-        "playRate": 1.2,
-        "picks": 2176
-      },
       "other": {
-        "winRate": 48.59,
+        "winRate": 48.53,
         "playRate": 1.25,
-        "picks": 3984
+        "picks": 3981
+      },
+      "open": {
+        "winRate": 50.44,
+        "playRate": 1.2,
+        "picks": 2177
       },
       "closed": {
-        "winRate": 46.18,
-        "playRate": 1.05,
-        "picks": 589
+        "winRate": 46.59,
+        "playRate": 1.06,
+        "picks": 601
       },
       "nomad": {
         "winRate": 44.86,
@@ -327,16 +327,16 @@
         "picks": 185
       },
       "water": {
-        "winRate": 46.61,
-        "playRate": 1.16,
-        "picks": 221
+        "winRate": 46.7,
+        "playRate": 1.15,
+        "picks": 227
       }
     },
     "strongAgainst": [
       {
         "name": "portuguese",
-        "games": 111,
-        "winRate": 59.46
+        "games": 110,
+        "winRate": 60
       },
       {
         "name": "slavs",
@@ -355,8 +355,8 @@
       },
       {
         "name": "varangians",
-        "games": 124,
-        "winRate": 55.65
+        "games": 123,
+        "winRate": 56.1
       }
     ],
     "weakAgainst": [
@@ -371,19 +371,19 @@
         "winRate": 40.41
       },
       {
-        "name": "koreans",
-        "games": 121,
-        "winRate": 40.5
-      },
-      {
         "name": "romans",
-        "games": 98,
-        "winRate": 40.82
+        "games": 100,
+        "winRate": 41
       },
       {
         "name": "vikings",
         "games": 112,
         "winRate": 41.07
+      },
+      {
+        "name": "koreans",
+        "games": 123,
+        "winRate": 41.46
       }
     ]
   },
