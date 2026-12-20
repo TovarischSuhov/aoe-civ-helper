@@ -361,31 +361,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 49.25,
+    "winRate": 49.19,
     "playRate": 1.68,
-    "picks": 9913,
+    "picks": 9904,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-20T10:11:48.000Z",
+    "updated": "2026-12-20T20:07:38.000Z",
     "window": "2026-09-27 → 2026-12-20",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/turks",
     "byMapType": {
-      "other": {
-        "winRate": 48.55,
-        "playRate": 1.59,
-        "picks": 5036
-      },
-      "closed": {
-        "winRate": 53.28,
-        "playRate": 3.12,
-        "picks": 1766
-      },
       "open": {
         "winRate": 46.83,
         "playRate": 1.38,
-        "picks": 2507
+        "picks": 2509
+      },
+      "other": {
+        "winRate": 48.44,
+        "playRate": 1.58,
+        "picks": 5010
+      },
+      "closed": {
+        "winRate": 53.34,
+        "playRate": 3.1,
+        "picks": 1768
       },
       "nomad": {
         "winRate": 51.26,
@@ -393,26 +393,26 @@
         "picks": 277
       },
       "water": {
-        "winRate": 55.05,
-        "playRate": 1.66,
-        "picks": 327
+        "winRate": 54.41,
+        "playRate": 1.68,
+        "picks": 340
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 97,
-        "winRate": 63.92
-      },
-      {
-        "name": "khitans",
-        "games": 93,
-        "winRate": 61.29
+        "games": 99,
+        "winRate": 63.64
       },
       {
         "name": "saracens",
         "games": 144,
         "winRate": 61.11
+      },
+      {
+        "name": "khitans",
+        "games": 94,
+        "winRate": 60.64
       },
       {
         "name": "slavs",
@@ -421,35 +421,35 @@
       },
       {
         "name": "varangians",
-        "games": 146,
-        "winRate": 58.9
+        "games": 145,
+        "winRate": 57.93
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 164,
-        "winRate": 37.8
-      },
-      {
-        "name": "japanese",
-        "games": 220,
-        "winRate": 38.64
+        "games": 162,
+        "winRate": 38.27
       },
       {
         "name": "shu",
-        "games": 77,
-        "winRate": 38.96
+        "games": 78,
+        "winRate": 38.46
+      },
+      {
+        "name": "japanese",
+        "games": 218,
+        "winRate": 38.53
       },
       {
         "name": "gurjaras",
-        "games": 155,
-        "winRate": 39.35
+        "games": 154,
+        "winRate": 38.96
       },
       {
         "name": "persians",
-        "games": 206,
-        "winRate": 42.23
+        "games": 208,
+        "winRate": 42.79
       }
     ]
   },
