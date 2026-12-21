@@ -301,31 +301,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.76,
+    "winRate": 47.83,
     "playRate": 1.48,
-    "picks": 8769,
+    "picks": 8772,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-20T20:07:38.000Z",
-    "window": "2026-09-27 → 2026-12-20",
+    "updated": "2026-12-21T11:54:20.000Z",
+    "window": "2026-09-28 → 2026-12-21",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/portuguese",
     "byMapType": {
       "other": {
-        "winRate": 47.89,
+        "winRate": 48.09,
         "playRate": 1.48,
-        "picks": 4665
+        "picks": 4648
       },
       "open": {
-        "winRate": 48.36,
-        "playRate": 1.39,
-        "picks": 2533
+        "winRate": 48.31,
+        "playRate": 1.4,
+        "picks": 2542
       },
       "closed": {
-        "winRate": 48.62,
-        "playRate": 1.71,
-        "picks": 975
+        "winRate": 48.57,
+        "playRate": 1.69,
+        "picks": 976
       },
       "nomad": {
         "winRate": 40,
@@ -333,21 +333,26 @@
         "picks": 255
       },
       "water": {
-        "winRate": 44.87,
+        "winRate": 44.73,
         "playRate": 1.68,
-        "picks": 341
+        "picks": 351
       }
     },
     "strongAgainst": [
       {
         "name": "wu",
-        "games": 95,
-        "winRate": 60
+        "games": 97,
+        "winRate": 59.79
       },
       {
         "name": "saxons",
-        "games": 119,
-        "winRate": 57.98
+        "games": 117,
+        "winRate": 58.97
+      },
+      {
+        "name": "varangians",
+        "games": 126,
+        "winRate": 58.73
       },
       {
         "name": "japanese",
@@ -355,41 +360,36 @@
         "winRate": 57.82
       },
       {
-        "name": "varangians",
-        "games": 130,
-        "winRate": 57.69
-      },
-      {
         "name": "byzantines",
-        "games": 162,
-        "winRate": 55.56
+        "games": 160,
+        "winRate": 56.25
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 204,
-        "winRate": 36.27
+        "games": 203,
+        "winRate": 36.45
       },
       {
         "name": "georgians",
-        "games": 111,
-        "winRate": 39.64
-      },
-      {
-        "name": "dravidians",
-        "games": 161,
-        "winRate": 39.75
+        "games": 112,
+        "winRate": 39.29
       },
       {
         "name": "britons",
-        "games": 190,
-        "winRate": 40
+        "games": 188,
+        "winRate": 39.36
+      },
+      {
+        "name": "dravidians",
+        "games": 162,
+        "winRate": 39.51
       },
       {
         "name": "burgundians",
-        "games": 177,
-        "winRate": 40.11
+        "games": 178,
+        "winRate": 39.89
       }
     ]
   },

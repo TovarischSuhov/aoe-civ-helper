@@ -350,31 +350,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.49,
+    "winRate": 48.44,
     "playRate": 1.44,
-    "picks": 8536,
+    "picks": 8539,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-20T20:07:38.000Z",
-    "window": "2026-09-27 → 2026-12-20",
+    "updated": "2026-12-21T11:54:20.000Z",
+    "window": "2026-09-28 → 2026-12-21",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wei",
     "byMapType": {
       "other": {
-        "winRate": 48.16,
+        "winRate": 48.18,
         "playRate": 1.43,
-        "picks": 4516
+        "picks": 4502
       },
       "open": {
-        "winRate": 49.64,
+        "winRate": 49.58,
         "playRate": 1.52,
-        "picks": 2760
+        "picks": 2761
       },
       "closed": {
-        "winRate": 46.51,
-        "playRate": 1.38,
-        "picks": 789
+        "winRate": 46.13,
+        "playRate": 1.39,
+        "picks": 800
       },
       "nomad": {
         "winRate": 48.69,
@@ -382,53 +382,53 @@
         "picks": 191
       },
       "water": {
-        "winRate": 47.86,
-        "playRate": 1.38,
-        "picks": 280
+        "winRate": 47.72,
+        "playRate": 1.36,
+        "picks": 285
       }
     },
     "strongAgainst": [
       {
+        "name": "incas",
+        "games": 120,
+        "winRate": 57.5
+      },
+      {
         "name": "vietnamese",
-        "games": 170,
-        "winRate": 57.65
+        "games": 169,
+        "winRate": 57.4
       },
       {
         "name": "byzantines",
-        "games": 132,
-        "winRate": 56.82
-      },
-      {
-        "name": "incas",
-        "games": 122,
-        "winRate": 56.56
+        "games": 133,
+        "winRate": 56.39
       },
       {
         "name": "danes",
-        "games": 97,
-        "winRate": 55.67
+        "games": 95,
+        "winRate": 55.79
       },
       {
         "name": "slavs",
-        "games": 106,
-        "winRate": 55.66
+        "games": 104,
+        "winRate": 55.77
       }
     ],
     "weakAgainst": [
       {
         "name": "malians",
         "games": 140,
-        "winRate": 36.43
+        "winRate": 37.14
+      },
+      {
+        "name": "hindustanis",
+        "games": 181,
+        "winRate": 38.67
       },
       {
         "name": "romans",
         "games": 121,
         "winRate": 38.84
-      },
-      {
-        "name": "hindustanis",
-        "games": 181,
-        "winRate": 39.23
       },
       {
         "name": "berbers",
@@ -437,8 +437,8 @@
       },
       {
         "name": "magyars",
-        "games": 232,
-        "winRate": 41.38
+        "games": 233,
+        "winRate": 41.2
       }
     ]
   },

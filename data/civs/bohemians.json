@@ -343,31 +343,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.28,
+    "winRate": 50.27,
     "playRate": 1.87,
-    "picks": 11051,
+    "picks": 11069,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-20T20:07:38.000Z",
-    "window": "2026-09-27 → 2026-12-20",
+    "updated": "2026-12-21T11:54:20.000Z",
+    "window": "2026-09-28 → 2026-12-21",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/bohemians",
     "byMapType": {
       "other": {
-        "winRate": 49.82,
+        "winRate": 49.78,
         "playRate": 1.71,
-        "picks": 5399
-      },
-      "open": {
-        "winRate": 50.86,
-        "playRate": 1.59,
-        "picks": 2894
+        "picks": 5388
       },
       "closed": {
-        "winRate": 51.72,
+        "winRate": 51.71,
         "playRate": 3.77,
-        "picks": 2152
+        "picks": 2170
+      },
+      "open": {
+        "winRate": 50.92,
+        "playRate": 1.59,
+        "picks": 2895
       },
       "nomad": {
         "winRate": 46.2,
@@ -375,16 +375,16 @@
         "picks": 303
       },
       "water": {
-        "winRate": 46.53,
+        "winRate": 46.65,
         "playRate": 1.49,
-        "picks": 303
+        "picks": 313
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 136,
-        "winRate": 64.71
+        "games": 135,
+        "winRate": 63.7
       },
       {
         "name": "koreans",
@@ -393,13 +393,13 @@
       },
       {
         "name": "saracens",
-        "games": 169,
-        "winRate": 57.99
+        "games": 171,
+        "winRate": 57.31
       },
       {
         "name": "sicilians",
-        "games": 170,
-        "winRate": 57.65
+        "games": 171,
+        "winRate": 57.31
       },
       {
         "name": "goths",
@@ -411,7 +411,12 @@
       {
         "name": "malians",
         "games": 160,
-        "winRate": 41.88
+        "winRate": 42.5
+      },
+      {
+        "name": "mapuche",
+        "games": 93,
+        "winRate": 43.01
       },
       {
         "name": "shu",
@@ -420,18 +425,13 @@
       },
       {
         "name": "malay",
-        "games": 258,
-        "winRate": 43.41
+        "games": 257,
+        "winRate": 43.58
       },
       {
-        "name": "mapuche",
-        "games": 91,
-        "winRate": 43.96
-      },
-      {
-        "name": "mayans",
-        "games": 196,
-        "winRate": 44.39
+        "name": "italians",
+        "games": 233,
+        "winRate": 44.21
       }
     ]
   },
