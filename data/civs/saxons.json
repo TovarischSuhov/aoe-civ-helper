@@ -279,31 +279,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.76,
-    "playRate": 1.82,
-    "picks": 10772,
+    "winRate": 49.7,
+    "playRate": 1.8,
+    "picks": 10615,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-21T11:54:20.000Z",
+    "updated": "2026-12-21T23:03:55.000Z",
     "window": "2026-09-28 → 2026-12-21",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/saxons",
     "byMapType": {
-      "other": {
-        "winRate": 49.92,
-        "playRate": 1.9,
-        "picks": 5990
-      },
       "open": {
-        "winRate": 49.21,
-        "playRate": 1.75,
-        "picks": 3178
+        "winRate": 49.29,
+        "playRate": 1.73,
+        "picks": 3147
+      },
+      "other": {
+        "winRate": 49.78,
+        "playRate": 1.87,
+        "picks": 5858
       },
       "closed": {
-        "winRate": 50.14,
-        "playRate": 1.89,
-        "picks": 1089
+        "winRate": 50.32,
+        "playRate": 1.86,
+        "picks": 1085
       },
       "nomad": {
         "winRate": 53.81,
@@ -311,63 +311,63 @@
         "picks": 236
       },
       "water": {
-        "winRate": 47.67,
-        "playRate": 1.33,
-        "picks": 279
+        "winRate": 47.06,
+        "playRate": 1.34,
+        "picks": 289
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 98,
-        "winRate": 61.22
-      },
-      {
-        "name": "vikings",
-        "games": 154,
-        "winRate": 58.44
+        "games": 97,
+        "winRate": 61.86
       },
       {
         "name": "bengalis",
-        "games": 117,
-        "winRate": 58.12
+        "games": 119,
+        "winRate": 57.98
       },
       {
         "name": "berbers",
-        "games": 139,
-        "winRate": 57.55
+        "games": 138,
+        "winRate": 57.97
       },
       {
-        "name": "danes",
-        "games": 167,
-        "winRate": 56.29
+        "name": "vikings",
+        "games": 152,
+        "winRate": 57.89
+      },
+      {
+        "name": "varangians",
+        "games": 236,
+        "winRate": 56.78
       }
     ],
     "weakAgainst": [
+      {
+        "name": "dravidians",
+        "games": 138,
+        "winRate": 40.58
+      },
+      {
+        "name": "lithuanians",
+        "games": 149,
+        "winRate": 40.94
+      },
       {
         "name": "portuguese",
         "games": 117,
         "winRate": 41.03
       },
       {
-        "name": "dravidians",
-        "games": 140,
-        "winRate": 41.43
-      },
-      {
-        "name": "lithuanians",
-        "games": 152,
-        "winRate": 41.45
+        "name": "georgians",
+        "games": 121,
+        "winRate": 42.15
       },
       {
         "name": "shu",
         "games": 87,
         "winRate": 42.53
-      },
-      {
-        "name": "romans",
-        "games": 152,
-        "winRate": 42.76
       }
     ]
   },

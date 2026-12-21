@@ -330,31 +330,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.01,
-    "playRate": 1.66,
-    "picks": 9791,
+    "winRate": 48.02,
+    "playRate": 1.65,
+    "picks": 9784,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-21T11:54:20.000Z",
+    "updated": "2026-12-21T23:03:55.000Z",
     "window": "2026-09-28 → 2026-12-21",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/cumans",
     "byMapType": {
       "other": {
-        "winRate": 47.5,
+        "winRate": 47.48,
         "playRate": 1.59,
-        "picks": 5010
+        "picks": 4983
       },
       "open": {
-        "winRate": 47.6,
-        "playRate": 1.55,
-        "picks": 2815
+        "winRate": 47.55,
+        "playRate": 1.54,
+        "picks": 2814
       },
       "closed": {
-        "winRate": 51.84,
-        "playRate": 2.4,
-        "picks": 1383
+        "winRate": 51.97,
+        "playRate": 2.39,
+        "picks": 1393
       },
       "nomad": {
         "winRate": 45.53,
@@ -362,48 +362,53 @@
         "picks": 235
       },
       "water": {
-        "winRate": 45.11,
+        "winRate": 45.4,
         "playRate": 1.66,
-        "picks": 348
+        "picks": 359
       }
     },
     "strongAgainst": [
       {
         "name": "berbers",
-        "games": 160,
-        "winRate": 58.13
+        "games": 161,
+        "winRate": 58.39
       },
       {
         "name": "lithuanians",
-        "games": 149,
-        "winRate": 55.7
+        "games": 151,
+        "winRate": 56.29
       },
       {
         "name": "byzantines",
-        "games": 170,
-        "winRate": 54.71
+        "games": 169,
+        "winRate": 55.03
       },
       {
-        "name": "slavs",
-        "games": 162,
-        "winRate": 54.32
+        "name": "georgians",
+        "games": 104,
+        "winRate": 54.81
       },
       {
         "name": "aztecs",
-        "games": 164,
-        "winRate": 54.27
+        "games": 165,
+        "winRate": 54.55
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 199,
-        "winRate": 38.69
+        "games": 201,
+        "winRate": 38.81
       },
       {
         "name": "celts",
-        "games": 179,
-        "winRate": 39.11
+        "games": 178,
+        "winRate": 39.33
+      },
+      {
+        "name": "dravidians",
+        "games": 163,
+        "winRate": 41.1
       },
       {
         "name": "wu",
@@ -411,14 +416,9 @@
         "winRate": 41.18
       },
       {
-        "name": "dravidians",
-        "games": 163,
-        "winRate": 41.72
-      },
-      {
-        "name": "mongols",
-        "games": 464,
-        "winRate": 42.89
+        "name": "italians",
+        "games": 192,
+        "winRate": 42.19
       }
     ]
   },
