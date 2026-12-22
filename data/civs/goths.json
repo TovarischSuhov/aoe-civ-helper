@@ -336,31 +336,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.33,
+    "winRate": 48.32,
     "playRate": 1.48,
-    "picks": 8764,
+    "picks": 8784,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-21T23:03:55.000Z",
-    "window": "2026-09-28 → 2026-12-21",
+    "updated": "2026-12-22T11:41:32.000Z",
+    "window": "2026-09-29 → 2026-12-22",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/goths",
     "byMapType": {
-      "other": {
-        "winRate": 48.66,
-        "playRate": 1.47,
-        "picks": 4610
-      },
       "open": {
-        "winRate": 49.4,
+        "winRate": 49.43,
         "playRate": 1.6,
-        "picks": 2915
+        "picks": 2917
+      },
+      "other": {
+        "winRate": 48.6,
+        "playRate": 1.47,
+        "picks": 4607
       },
       "closed": {
         "winRate": 43.87,
         "playRate": 1.29,
-        "picks": 750
+        "picks": 759
       },
       "nomad": {
         "winRate": 43.69,
@@ -368,16 +368,16 @@
         "picks": 206
       },
       "water": {
-        "winRate": 47.35,
-        "playRate": 1.31,
-        "picks": 283
+        "winRate": 47.46,
+        "playRate": 1.34,
+        "picks": 295
       }
     },
     "strongAgainst": [
       {
         "name": "vietnamese",
-        "games": 186,
-        "winRate": 59.14
+        "games": 187,
+        "winRate": 58.82
       },
       {
         "name": "dravidians",
@@ -386,8 +386,8 @@
       },
       {
         "name": "koreans",
-        "games": 178,
-        "winRate": 56.74
+        "games": 177,
+        "winRate": 56.5
       },
       {
         "name": "cumans",
@@ -395,36 +395,36 @@
         "winRate": 56.21
       },
       {
-        "name": "britons",
-        "games": 170,
-        "winRate": 54.12
+        "name": "lithuanians",
+        "games": 149,
+        "winRate": 54.36
       }
     ],
     "weakAgainst": [
       {
         "name": "japanese",
-        "games": 244,
-        "winRate": 36.89
-      },
-      {
-        "name": "tupi",
-        "games": 75,
-        "winRate": 38.67
-      },
-      {
-        "name": "romans",
-        "games": 125,
-        "winRate": 39.2
+        "games": 243,
+        "winRate": 37.04
       },
       {
         "name": "chinese",
-        "games": 216,
-        "winRate": 39.35
+        "games": 218,
+        "winRate": 38.99
+      },
+      {
+        "name": "tupi",
+        "games": 74,
+        "winRate": 39.19
       },
       {
         "name": "vikings",
-        "games": 163,
-        "winRate": 39.88
+        "games": 164,
+        "winRate": 39.63
+      },
+      {
+        "name": "romans",
+        "games": 126,
+        "winRate": 39.68
       }
     ]
   },
