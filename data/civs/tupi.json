@@ -357,31 +357,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 51.22,
+    "winRate": 51.17,
     "playRate": 1.07,
-    "picks": 6330,
+    "picks": 6334,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-22T11:41:32.000Z",
+    "updated": "2026-12-22T21:30:09.000Z",
     "window": "2026-09-29 → 2026-12-22",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tupi",
     "byMapType": {
       "other": {
-        "winRate": 52.44,
+        "winRate": 52.35,
         "playRate": 1.08,
-        "picks": 3377
+        "picks": 3366
       },
       "open": {
-        "winRate": 50.52,
+        "winRate": 50.57,
         "playRate": 1.11,
         "picks": 2029
       },
       "closed": {
-        "winRate": 45.78,
+        "winRate": 45.59,
         "playRate": 0.99,
-        "picks": 581
+        "picks": 590
       },
       "nomad": {
         "winRate": 54.27,
@@ -389,21 +389,21 @@
         "picks": 164
       },
       "water": {
-        "winRate": 50.84,
+        "winRate": 51.35,
         "playRate": 0.81,
-        "picks": 179
+        "picks": 185
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 75,
-        "winRate": 69.33
+        "games": 76,
+        "winRate": 69.74
       },
       {
         "name": "mapuche",
-        "games": 60,
-        "winRate": 66.67
+        "games": 61,
+        "winRate": 67.21
       },
       {
         "name": "jurchens",
@@ -417,25 +417,20 @@
       },
       {
         "name": "poles",
-        "games": 99,
-        "winRate": 62.63
+        "games": 100,
+        "winRate": 63
       }
     ],
     "weakAgainst": [
       {
         "name": "bengalis",
-        "games": 79,
-        "winRate": 34.18
+        "games": 81,
+        "winRate": 33.33
       },
       {
         "name": "huns",
-        "games": 144,
-        "winRate": 38.89
-      },
-      {
-        "name": "shu",
-        "games": 53,
-        "winRate": 41.51
+        "games": 140,
+        "winRate": 38.57
       },
       {
         "name": "hindustanis",
@@ -446,6 +441,11 @@
         "name": "malay",
         "games": 107,
         "winRate": 42.06
+      },
+      {
+        "name": "chinese",
+        "games": 256,
+        "winRate": 42.19
       }
     ]
   },

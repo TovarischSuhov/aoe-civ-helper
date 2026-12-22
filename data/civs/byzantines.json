@@ -282,29 +282,29 @@
   "stats": {
     "winRate": 48.25,
     "playRate": 1.64,
-    "picks": 9682,
+    "picks": 9711,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-22T11:41:32.000Z",
+    "updated": "2026-12-22T21:30:09.000Z",
     "window": "2026-09-29 → 2026-12-22",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/byzantines",
     "byMapType": {
-      "other": {
-        "winRate": 48.42,
-        "playRate": 1.62,
-        "picks": 5068
-      },
       "open": {
-        "winRate": 47.42,
+        "winRate": 47.41,
         "playRate": 1.65,
-        "picks": 3007
+        "picks": 3012
+      },
+      "other": {
+        "winRate": 48.45,
+        "playRate": 1.63,
+        "picks": 5067
       },
       "closed": {
-        "winRate": 47.7,
+        "winRate": 47.62,
         "playRate": 1.59,
-        "picks": 933
+        "picks": 945
       },
       "nomad": {
         "winRate": 53.48,
@@ -312,26 +312,26 @@
         "picks": 273
       },
       "water": {
-        "winRate": 50.12,
+        "winRate": 50,
         "playRate": 1.82,
-        "picks": 401
+        "picks": 414
       }
     },
     "strongAgainst": [
       {
         "name": "tatars",
-        "games": 167,
-        "winRate": 62.87
+        "games": 168,
+        "winRate": 63.1
       },
       {
         "name": "gurjaras",
-        "games": 109,
-        "winRate": 57.8
+        "games": 112,
+        "winRate": 57.14
       },
       {
         "name": "lithuanians",
         "games": 191,
-        "winRate": 57.07
+        "winRate": 56.54
       },
       {
         "name": "britons",
@@ -340,35 +340,35 @@
       },
       {
         "name": "saracens",
-        "games": 155,
-        "winRate": 55.48
+        "games": 156,
+        "winRate": 55.77
       }
     ],
     "weakAgainst": [
+      {
+        "name": "romans",
+        "games": 132,
+        "winRate": 37.88
+      },
       {
         "name": "celts",
         "games": 175,
         "winRate": 38.29
       },
       {
-        "name": "romans",
-        "games": 133,
-        "winRate": 38.35
-      },
-      {
         "name": "sicilians",
-        "games": 176,
-        "winRate": 39.2
-      },
-      {
-        "name": "mapuche",
-        "games": 99,
-        "winRate": 41.41
+        "games": 175,
+        "winRate": 39.43
       },
       {
         "name": "tupi",
         "games": 128,
-        "winRate": 41.41
+        "winRate": 40.63
+      },
+      {
+        "name": "mapuche",
+        "games": 100,
+        "winRate": 41
       }
     ]
   },
