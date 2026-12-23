@@ -362,29 +362,29 @@
   "stats": {
     "winRate": 51.8,
     "playRate": 2.04,
-    "picks": 12089,
+    "picks": 12087,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-23T11:32:32.000Z",
+    "updated": "2026-12-23T21:21:34.000Z",
     "window": "2026-09-30 → 2026-12-23",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/huns",
     "byMapType": {
+      "other": {
+        "winRate": 51.88,
+        "playRate": 2.11,
+        "picks": 6546
+      },
       "closed": {
-        "winRate": 51.03,
+        "winRate": 51.13,
         "playRate": 1.47,
-        "picks": 878
+        "picks": 882
       },
       "open": {
-        "winRate": 52.21,
+        "winRate": 52.15,
         "playRate": 2.1,
         "picks": 3831
-      },
-      "other": {
-        "winRate": 51.83,
-        "playRate": 2.11,
-        "picks": 6560
       },
       "nomad": {
         "winRate": 51.46,
@@ -392,9 +392,9 @@
         "picks": 377
       },
       "water": {
-        "winRate": 49.66,
+        "winRate": 49.22,
         "playRate": 1.9,
-        "picks": 443
+        "picks": 451
       }
     },
     "strongAgainst": [
@@ -405,45 +405,45 @@
       },
       {
         "name": "saracens",
-        "games": 184,
-        "winRate": 61.41
+        "games": 185,
+        "winRate": 61.62
       },
       {
         "name": "varangians",
-        "games": 219,
-        "winRate": 60.27
+        "games": 214,
+        "winRate": 60.28
       },
       {
         "name": "jurchens",
-        "games": 146,
-        "winRate": 59.59
+        "games": 147,
+        "winRate": 59.86
       },
       {
         "name": "vietnamese",
-        "games": 272,
-        "winRate": 58.46
+        "games": 270,
+        "winRate": 58.15
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 255,
-        "winRate": 38.43
+        "games": 256,
+        "winRate": 38.67
       },
       {
         "name": "romans",
-        "games": 133,
-        "winRate": 40.6
+        "games": 134,
+        "winRate": 41.04
       },
       {
         "name": "vikings",
-        "games": 238,
-        "winRate": 43.28
+        "games": 240,
+        "winRate": 43.33
       },
       {
         "name": "mongols",
-        "games": 786,
-        "winRate": 45.04
+        "games": 787,
+        "winRate": 44.98
       },
       {
         "name": "teutons",
