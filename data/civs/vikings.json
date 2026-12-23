@@ -358,31 +358,31 @@
     "takeaway": "Free Wheelbarrow + Hand Cart is a huge farming boost that saves two expensive techs and Town Center time — a multi-villager advantage that lets you flex into infantry, crossbows, or knights."
   },
   "stats": {
-    "winRate": 52.76,
+    "winRate": 52.81,
     "playRate": 1.81,
-    "picks": 10720,
+    "picks": 10739,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-22T21:30:09.000Z",
-    "window": "2026-09-29 → 2026-12-22",
+    "updated": "2026-12-23T11:32:32.000Z",
+    "window": "2026-09-30 → 2026-12-23",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/vikings",
     "byMapType": {
-      "other": {
-        "winRate": 52.67,
-        "playRate": 1.78,
-        "picks": 5540
-      },
       "open": {
-        "winRate": 53.45,
+        "winRate": 53.51,
         "playRate": 1.84,
-        "picks": 3360
+        "picks": 3366
+      },
+      "other": {
+        "winRate": 52.69,
+        "playRate": 1.78,
+        "picks": 5532
       },
       "closed": {
-        "winRate": 53.31,
-        "playRate": 1.48,
-        "picks": 876
+        "winRate": 53.3,
+        "playRate": 1.47,
+        "picks": 878
       },
       "nomad": {
         "winRate": 46.2,
@@ -390,21 +390,21 @@
         "picks": 303
       },
       "water": {
-        "winRate": 52.26,
-        "playRate": 2.82,
-        "picks": 641
+        "winRate": 52.58,
+        "playRate": 2.83,
+        "picks": 660
       }
     },
     "strongAgainst": [
       {
         "name": "saracens",
         "games": 157,
-        "winRate": 67.52
+        "winRate": 68.15
       },
       {
         "name": "danes",
-        "games": 110,
-        "winRate": 60.91
+        "games": 109,
+        "winRate": 61.47
       },
       {
         "name": "slavs",
@@ -425,28 +425,28 @@
     "weakAgainst": [
       {
         "name": "saxons",
-        "games": 149,
-        "winRate": 41.61
+        "games": 152,
+        "winRate": 42.11
       },
       {
         "name": "britons",
-        "games": 191,
-        "winRate": 42.93
+        "games": 192,
+        "winRate": 43.23
       },
       {
         "name": "muisca",
-        "games": 98,
-        "winRate": 43.88
-      },
-      {
-        "name": "ethiopians",
-        "games": 174,
-        "winRate": 44.83
+        "games": 99,
+        "winRate": 43.43
       },
       {
         "name": "tupi",
         "games": 105,
         "winRate": 45.71
+      },
+      {
+        "name": "ethiopians",
+        "games": 170,
+        "winRate": 45.88
       }
     ]
   },

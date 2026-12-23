@@ -366,31 +366,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.08,
-    "playRate": 1.19,
-    "picks": 7069,
+    "winRate": 47.13,
+    "playRate": 1.2,
+    "picks": 7087,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-22T21:30:09.000Z",
-    "window": "2026-09-29 → 2026-12-22",
+    "updated": "2026-12-23T11:32:32.000Z",
+    "window": "2026-09-30 → 2026-12-23",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/jurchens",
     "byMapType": {
+      "closed": {
+        "winRate": 48.87,
+        "playRate": 1.18,
+        "picks": 708
+      },
       "other": {
-        "winRate": 46.56,
+        "winRate": 46.63,
         "playRate": 1.19,
-        "picks": 3711
+        "picks": 3712
       },
       "open": {
-        "winRate": 47.51,
-        "playRate": 1.22,
-        "picks": 2233
-      },
-      "closed": {
-        "winRate": 48.73,
-        "playRate": 1.19,
-        "picks": 706
+        "winRate": 47.52,
+        "playRate": 1.23,
+        "picks": 2241
       },
       "nomad": {
         "winRate": 46.54,
@@ -398,9 +398,9 @@
         "picks": 159
       },
       "water": {
-        "winRate": 46.54,
-        "playRate": 1.14,
-        "picks": 260
+        "winRate": 46.44,
+        "playRate": 1.15,
+        "picks": 267
       }
     },
     "strongAgainst": [
@@ -411,8 +411,8 @@
       },
       {
         "name": "slavs",
-        "games": 107,
-        "winRate": 59.81
+        "games": 108,
+        "winRate": 60.19
       },
       {
         "name": "wei",
@@ -421,8 +421,8 @@
       },
       {
         "name": "varangians",
-        "games": 122,
-        "winRate": 56.56
+        "games": 123,
+        "winRate": 56.91
       },
       {
         "name": "romans",
@@ -432,29 +432,29 @@
     ],
     "weakAgainst": [
       {
-        "name": "malay",
-        "games": 145,
-        "winRate": 35.17
+        "name": "tupi",
+        "games": 57,
+        "winRate": 35.09
       },
       {
-        "name": "tupi",
-        "games": 58,
-        "winRate": 36.21
+        "name": "malay",
+        "games": 144,
+        "winRate": 35.42
       },
       {
         "name": "bulgarians",
-        "games": 106,
-        "winRate": 36.79
+        "games": 107,
+        "winRate": 37.38
+      },
+      {
+        "name": "bengalis",
+        "games": 94,
+        "winRate": 38.3
       },
       {
         "name": "chinese",
         "games": 166,
         "winRate": 38.55
-      },
-      {
-        "name": "malians",
-        "games": 119,
-        "winRate": 38.66
       }
     ]
   },
