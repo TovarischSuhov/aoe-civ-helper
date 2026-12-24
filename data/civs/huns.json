@@ -360,31 +360,31 @@
     "takeaway": "Never being housed + wood savings give flexibility to mix stable and archery units; the Tarkan is a high-armor anti-building secret weapon. Scales better at higher Elo (cavalry-archer micro)."
   },
   "stats": {
-    "winRate": 51.73,
+    "winRate": 51.65,
     "playRate": 2.04,
-    "picks": 12083,
+    "picks": 12077,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-24T11:35:12.000Z",
+    "updated": "2026-12-24T21:19:09.000Z",
     "window": "2026-10-01 → 2026-12-24",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/huns",
     "byMapType": {
       "other": {
-        "winRate": 51.77,
+        "winRate": 51.71,
+        "playRate": 2.11,
+        "picks": 6506
+      },
+      "open": {
+        "winRate": 52.15,
         "playRate": 2.1,
-        "picks": 6513
+        "picks": 3831
       },
       "closed": {
         "winRate": 50.96,
         "playRate": 1.47,
         "picks": 881
-      },
-      "open": {
-        "winRate": 52.25,
-        "playRate": 2.11,
-        "picks": 3841
       },
       "nomad": {
         "winRate": 51.46,
@@ -392,63 +392,63 @@
         "picks": 377
       },
       "water": {
-        "winRate": 48.41,
-        "playRate": 1.93,
-        "picks": 471
+        "winRate": 48.34,
+        "playRate": 1.94,
+        "picks": 482
       }
     },
     "strongAgainst": [
       {
-        "name": "saracens",
-        "games": 184,
-        "winRate": 61.41
+        "name": "tupi",
+        "games": 143,
+        "winRate": 61.54
       },
       {
-        "name": "tupi",
-        "games": 141,
-        "winRate": 60.99
+        "name": "saracens",
+        "games": 183,
+        "winRate": 61.2
       },
       {
         "name": "varangians",
-        "games": 213,
-        "winRate": 60.09
+        "games": 207,
+        "winRate": 60.87
       },
       {
         "name": "jurchens",
         "games": 147,
-        "winRate": 59.86
+        "winRate": 59.18
       },
       {
         "name": "lithuanians",
-        "games": 205,
-        "winRate": 58.54
+        "games": 206,
+        "winRate": 58.74
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
-        "games": 255,
-        "winRate": 38.82
+        "games": 253,
+        "winRate": 39.13
       },
       {
         "name": "romans",
-        "games": 135,
-        "winRate": 40.74
+        "games": 136,
+        "winRate": 40.44
       },
       {
         "name": "vikings",
-        "games": 244,
-        "winRate": 43.03
-      },
-      {
-        "name": "mongols",
-        "games": 784,
-        "winRate": 45.03
+        "games": 243,
+        "winRate": 42.8
       },
       {
         "name": "malay",
-        "games": 174,
-        "winRate": 45.4
+        "games": 175,
+        "winRate": 44.57
+      },
+      {
+        "name": "mongols",
+        "games": 785,
+        "winRate": 45.1
       }
     ]
   },
