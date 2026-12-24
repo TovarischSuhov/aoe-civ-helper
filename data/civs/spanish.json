@@ -269,31 +269,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.22,
+    "winRate": 49.18,
     "playRate": 2.36,
-    "picks": 13982,
+    "picks": 13993,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-23T21:21:34.000Z",
-    "window": "2026-09-30 → 2026-12-23",
+    "updated": "2026-12-24T11:35:12.000Z",
+    "window": "2026-10-01 → 2026-12-24",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/spanish",
     "byMapType": {
       "other": {
-        "winRate": 49.23,
+        "winRate": 49.1,
         "playRate": 2.37,
-        "picks": 7343
-      },
-      "open": {
-        "winRate": 47.5,
-        "playRate": 2.04,
-        "picks": 3714
+        "picks": 7334
       },
       "closed": {
-        "winRate": 52.16,
+        "winRate": 52.47,
         "playRate": 2.9,
-        "picks": 1735
+        "picks": 1740
+      },
+      "open": {
+        "winRate": 47.48,
+        "playRate": 2.04,
+        "picks": 3715
       },
       "nomad": {
         "winRate": 51.94,
@@ -301,16 +301,16 @@
         "picks": 645
       },
       "water": {
-        "winRate": 48.26,
+        "winRate": 48.12,
         "playRate": 2.29,
-        "picks": 545
+        "picks": 559
       }
     },
     "strongAgainst": [
       {
         "name": "wei",
-        "games": 211,
-        "winRate": 59.24
+        "games": 210,
+        "winRate": 59.52
       },
       {
         "name": "celts",
@@ -318,36 +318,36 @@
         "winRate": 58.14
       },
       {
-        "name": "gurjaras",
-        "games": 153,
-        "winRate": 56.86
-      },
-      {
         "name": "varangians",
         "games": 254,
         "winRate": 56.69
       },
       {
+        "name": "gurjaras",
+        "games": 155,
+        "winRate": 56.13
+      },
+      {
         "name": "burgundians",
-        "games": 275,
-        "winRate": 56
+        "games": 276,
+        "winRate": 55.8
       }
     ],
     "weakAgainst": [
       {
         "name": "italians",
         "games": 304,
-        "winRate": 38.82
+        "winRate": 38.49
       },
       {
         "name": "chinese",
         "games": 376,
-        "winRate": 40.43
+        "winRate": 40.69
       },
       {
         "name": "shu",
         "games": 110,
-        "winRate": 41.82
+        "winRate": 40.91
       },
       {
         "name": "hindustanis",
@@ -355,9 +355,9 @@
         "winRate": 42.55
       },
       {
-        "name": "huns",
-        "games": 261,
-        "winRate": 43.3
+        "name": "vikings",
+        "games": 222,
+        "winRate": 43.69
       }
     ]
   },
