@@ -348,31 +348,31 @@
     "takeaway": "+5% faster gather/build/repair and doubled infantry-armor effect make Romans strong at any game length — dominant under 20 minutes — with flexible infantry / crossbow / cavalry / siege follow-up."
   },
   "stats": {
-    "winRate": 53.84,
+    "winRate": 53.72,
     "playRate": 1.37,
-    "picks": 8113,
+    "picks": 8122,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-24T21:19:09.000Z",
-    "window": "2026-10-01 → 2026-12-24",
+    "updated": "2026-12-25T11:35:26.000Z",
+    "window": "2026-10-02 → 2026-12-25",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/romans",
     "byMapType": {
-      "closed": {
-        "winRate": 52.21,
-        "playRate": 1.09,
-        "picks": 657
+      "open": {
+        "winRate": 53.69,
+        "playRate": 1.43,
+        "picks": 2613
       },
       "other": {
-        "winRate": 54.45,
-        "playRate": 1.41,
-        "picks": 4369
+        "winRate": 54.25,
+        "playRate": 1.42,
+        "picks": 4374
       },
-      "open": {
-        "winRate": 53.78,
-        "playRate": 1.43,
-        "picks": 2616
+      "closed": {
+        "winRate": 52.59,
+        "playRate": 1.09,
+        "picks": 656
       },
       "nomad": {
         "winRate": 45.56,
@@ -380,63 +380,63 @@
         "picks": 169
       },
       "water": {
-        "winRate": 53.64,
-        "playRate": 1.21,
-        "picks": 302
+        "winRate": 53.23,
+        "playRate": 1.22,
+        "picks": 310
       }
     },
     "strongAgainst": [
       {
         "name": "mapuche",
-        "games": 75,
-        "winRate": 66.67
+        "games": 74,
+        "winRate": 66.22
       },
       {
         "name": "muisca",
-        "games": 72,
-        "winRate": 63.89
+        "games": 73,
+        "winRate": 64.38
       },
       {
         "name": "danes",
-        "games": 80,
-        "winRate": 63.75
-      },
-      {
-        "name": "byzantines",
-        "games": 135,
-        "winRate": 61.48
+        "games": 79,
+        "winRate": 63.29
       },
       {
         "name": "bulgarians",
-        "games": 150,
-        "winRate": 61.33
+        "games": 153,
+        "winRate": 61.44
+      },
+      {
+        "name": "wei",
+        "games": 120,
+        "winRate": 60.83
       }
     ],
     "weakAgainst": [
       {
-        "name": "tupi",
-        "games": 68,
-        "winRate": 44.12
-      },
-      {
         "name": "jurchens",
-        "games": 88,
-        "winRate": 44.32
+        "games": 90,
+        "winRate": 43.33
       },
       {
         "name": "spanish",
-        "games": 159,
-        "winRate": 44.65
+        "games": 158,
+        "winRate": 44.3
       },
       {
-        "name": "shu",
+        "name": "tupi",
         "games": 67,
         "winRate": 44.78
       },
       {
         "name": "koreans",
-        "games": 128,
-        "winRate": 46.09
+        "games": 126,
+        "winRate": 45.24
+      },
+      {
+        "name": "shu",
+        "games": 66,
+        "winRate": 45.45
       }
     ]
   },

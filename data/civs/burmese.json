@@ -323,31 +323,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 49.16,
+    "winRate": 49.15,
     "playRate": 1.44,
-    "picks": 8541,
+    "picks": 8542,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-24T21:19:09.000Z",
-    "window": "2026-10-01 → 2026-12-24",
+    "updated": "2026-12-25T11:35:26.000Z",
+    "window": "2026-10-02 → 2026-12-25",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/burmese",
     "byMapType": {
+      "closed": {
+        "winRate": 53.02,
+        "playRate": 1.57,
+        "picks": 943
+      },
       "other": {
-        "winRate": 48.69,
+        "winRate": 48.7,
         "playRate": 1.42,
-        "picks": 4379
+        "picks": 4370
       },
       "open": {
-        "winRate": 48.73,
+        "winRate": 48.66,
         "playRate": 1.45,
-        "picks": 2639
-      },
-      "closed": {
-        "winRate": 52.97,
-        "playRate": 1.57,
-        "picks": 944
+        "picks": 2647
       },
       "nomad": {
         "winRate": 50.21,
@@ -355,16 +355,21 @@
         "picks": 237
       },
       "water": {
-        "winRate": 47.37,
-        "playRate": 1.38,
-        "picks": 342
+        "winRate": 47.25,
+        "playRate": 1.36,
+        "picks": 345
       }
     },
     "strongAgainst": [
       {
         "name": "hindustanis",
-        "games": 150,
-        "winRate": 58.67
+        "games": 151,
+        "winRate": 58.28
+      },
+      {
+        "name": "berbers",
+        "games": 169,
+        "winRate": 57.99
       },
       {
         "name": "varangians",
@@ -372,19 +377,14 @@
         "winRate": 57.89
       },
       {
-        "name": "berbers",
-        "games": 168,
-        "winRate": 57.74
-      },
-      {
-        "name": "danes",
-        "games": 95,
-        "winRate": 55.79
-      },
-      {
         "name": "gurjaras",
-        "games": 147,
-        "winRate": 55.78
+        "games": 145,
+        "winRate": 55.86
+      },
+      {
+        "name": "goths",
+        "games": 151,
+        "winRate": 55.63
       }
     ],
     "weakAgainst": [
@@ -400,18 +400,18 @@
       },
       {
         "name": "malay",
-        "games": 187,
-        "winRate": 42.25
-      },
-      {
-        "name": "ethiopians",
-        "games": 146,
-        "winRate": 42.47
+        "games": 186,
+        "winRate": 41.94
       },
       {
         "name": "japanese",
-        "games": 193,
-        "winRate": 42.49
+        "games": 189,
+        "winRate": 42.33
+      },
+      {
+        "name": "ethiopians",
+        "games": 147,
+        "winRate": 42.86
       }
     ]
   },
