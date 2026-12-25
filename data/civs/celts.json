@@ -361,31 +361,31 @@
     "takeaway": "Extra wood + fast infantry + fast-firing siege make men-at-arms openings and castle-age pushes brutal — but the 1v1 late game falls off (expensive, one-dimensional tech tree)."
   },
   "stats": {
-    "winRate": 51.26,
+    "winRate": 51.32,
     "playRate": 1.75,
-    "picks": 10355,
+    "picks": 10349,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T11:35:26.000Z",
+    "updated": "2026-12-25T21:20:43.000Z",
     "window": "2026-10-02 → 2026-12-25",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/celts",
     "byMapType": {
+      "closed": {
+        "winRate": 49.55,
+        "playRate": 1.47,
+        "picks": 882
+      },
       "other": {
-        "winRate": 50.34,
+        "winRate": 50.39,
         "playRate": 1.79,
-        "picks": 5520
+        "picks": 5505
       },
       "open": {
-        "winRate": 52.43,
+        "winRate": 52.52,
         "playRate": 1.82,
         "picks": 3307
-      },
-      "closed": {
-        "winRate": 49.49,
-        "playRate": 1.47,
-        "picks": 881
       },
       "nomad": {
         "winRate": 55.98,
@@ -393,12 +393,17 @@
         "picks": 259
       },
       "water": {
-        "winRate": 55.15,
-        "playRate": 1.53,
-        "picks": 388
+        "winRate": 55.05,
+        "playRate": 1.54,
+        "picks": 396
       }
     },
     "strongAgainst": [
+      {
+        "name": "khitans",
+        "games": 105,
+        "winRate": 60.95
+      },
       {
         "name": "cumans",
         "games": 183,
@@ -410,19 +415,14 @@
         "winRate": 60.57
       },
       {
-        "name": "khitans",
-        "games": 106,
-        "winRate": 60.38
-      },
-      {
         "name": "saracens",
-        "games": 159,
-        "winRate": 59.75
+        "games": 158,
+        "winRate": 60.13
       },
       {
         "name": "wu",
-        "games": 110,
-        "winRate": 59.09
+        "games": 109,
+        "winRate": 59.63
       }
     ],
     "weakAgainst": [
@@ -438,13 +438,13 @@
       },
       {
         "name": "malay",
-        "games": 171,
-        "winRate": 42.11
+        "games": 172,
+        "winRate": 41.86
       },
       {
         "name": "mongols",
-        "games": 662,
-        "winRate": 43.66
+        "games": 665,
+        "winRate": 43.46
       },
       {
         "name": "armenians",
