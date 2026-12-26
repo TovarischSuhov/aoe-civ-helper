@@ -288,31 +288,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 43.7,
-    "playRate": 1.7,
-    "picks": 10037,
+    "winRate": 43.65,
+    "playRate": 1.68,
+    "picks": 9925,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/varangians",
     "byMapType": {
+      "closed": {
+        "winRate": 42.01,
+        "playRate": 1.45,
+        "picks": 876
+      },
       "other": {
         "winRate": 43.44,
-        "playRate": 1.71,
-        "picks": 5246
-      },
-      "closed": {
-        "winRate": 41.95,
-        "playRate": 1.49,
-        "picks": 894
+        "playRate": 1.69,
+        "picks": 5163
       },
       "open": {
-        "winRate": 43.71,
-        "playRate": 1.65,
-        "picks": 3013
+        "winRate": 43.53,
+        "playRate": 1.64,
+        "picks": 2993
       },
       "nomad": {
         "winRate": 46.01,
@@ -320,63 +320,63 @@
         "picks": 363
       },
       "water": {
-        "winRate": 47.6,
+        "winRate": 47.36,
         "playRate": 2.02,
-        "picks": 521
+        "picks": 530
       }
     },
     "strongAgainst": [
       {
         "name": "sicilians",
-        "games": 186,
-        "winRate": 55.91
+        "games": 180,
+        "winRate": 55.56
+      },
+      {
+        "name": "danes",
+        "games": 127,
+        "winRate": 53.54
       },
       {
         "name": "malay",
-        "games": 160,
-        "winRate": 53.75
+        "games": 158,
+        "winRate": 53.16
       },
       {
         "name": "slavs",
-        "games": 120,
-        "winRate": 53.33
+        "games": 121,
+        "winRate": 52.89
       },
       {
         "name": "incas",
         "games": 142,
         "winRate": 52.82
-      },
-      {
-        "name": "danes",
-        "games": 131,
-        "winRate": 52.67
       }
     ],
     "weakAgainst": [
       {
-        "name": "malians",
-        "games": 156,
-        "winRate": 33.33
+        "name": "armenians",
+        "games": 165,
+        "winRate": 33.94
       },
       {
-        "name": "armenians",
-        "games": 168,
-        "winRate": 33.93
+        "name": "malians",
+        "games": 153,
+        "winRate": 33.99
       },
       {
         "name": "ethiopians",
-        "games": 153,
-        "winRate": 36.6
+        "games": 152,
+        "winRate": 36.18
       },
       {
         "name": "shu",
-        "games": 92,
-        "winRate": 36.96
+        "games": 93,
+        "winRate": 36.56
       },
       {
         "name": "khitans",
-        "games": 120,
-        "winRate": 37.5
+        "games": 117,
+        "winRate": 37.61
       }
     ]
   },

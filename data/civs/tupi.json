@@ -357,31 +357,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 51.45,
-    "playRate": 1.09,
-    "picks": 6463,
+    "winRate": 51.41,
+    "playRate": 1.1,
+    "picks": 6483,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/tupi",
     "byMapType": {
-      "open": {
-        "winRate": 50.8,
-        "playRate": 1.14,
-        "picks": 2073
-      },
       "other": {
-        "winRate": 52.87,
+        "winRate": 52.91,
         "playRate": 1.11,
-        "picks": 3399
+        "picks": 3402
+      },
+      "open": {
+        "winRate": 50.7,
+        "playRate": 1.14,
+        "picks": 2079
       },
       "closed": {
-        "winRate": 44.91,
+        "winRate": 45.02,
         "playRate": 1.03,
-        "picks": 619
+        "picks": 622
       },
       "nomad": {
         "winRate": 54.27,
@@ -389,9 +389,9 @@
         "picks": 164
       },
       "water": {
-        "winRate": 51.92,
-        "playRate": 0.81,
-        "picks": 208
+        "winRate": 50.93,
+        "playRate": 0.82,
+        "picks": 216
       }
     },
     "strongAgainst": [
@@ -402,8 +402,8 @@
       },
       {
         "name": "mapuche",
-        "games": 63,
-        "winRate": 68.25
+        "games": 64,
+        "winRate": 68.75
       },
       {
         "name": "khitans",
@@ -424,8 +424,8 @@
     "weakAgainst": [
       {
         "name": "bengalis",
-        "games": 84,
-        "winRate": 32.14
+        "games": 82,
+        "winRate": 32.93
       },
       {
         "name": "huns",
@@ -434,18 +434,18 @@
       },
       {
         "name": "chinese",
-        "games": 268,
-        "winRate": 41.04
-      },
-      {
-        "name": "shu",
-        "games": 57,
-        "winRate": 42.11
+        "games": 272,
+        "winRate": 40.81
       },
       {
         "name": "bulgarians",
         "games": 113,
-        "winRate": 43.36
+        "winRate": 42.48
+      },
+      {
+        "name": "shu",
+        "games": 56,
+        "winRate": 42.86
       }
     ]
   },

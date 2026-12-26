@@ -366,31 +366,31 @@
     "takeaway": "#1 in both 2024 and 2025. Cheaper villagers are flexible all game; Ghulam (anti-archer) + faster anti-building camels (anti-cavalry) + +2-range hand cannons cover most comps — but hard-countered by aggressive infantry civs."
   },
   "stats": {
-    "winRate": 52.17,
+    "winRate": 52.18,
     "playRate": 1.82,
-    "picks": 10754,
+    "picks": 10733,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/hindustanis",
     "byMapType": {
-      "open": {
-        "winRate": 52.79,
-        "playRate": 1.88,
-        "picks": 3419
+      "closed": {
+        "winRate": 53.34,
+        "playRate": 1.76,
+        "picks": 1063
       },
       "other": {
-        "winRate": 51.73,
-        "playRate": 1.83,
-        "picks": 5608
+        "winRate": 51.8,
+        "playRate": 1.82,
+        "picks": 5583
       },
-      "closed": {
-        "winRate": 53.36,
-        "playRate": 1.76,
-        "picks": 1055
+      "open": {
+        "winRate": 52.72,
+        "playRate": 1.87,
+        "picks": 3405
       },
       "nomad": {
         "winRate": 53.16,
@@ -398,63 +398,63 @@
         "picks": 237
       },
       "water": {
-        "winRate": 49.43,
-        "playRate": 1.69,
-        "picks": 435
+        "winRate": 49.66,
+        "playRate": 1.7,
+        "picks": 445
       }
     },
     "strongAgainst": [
       {
         "name": "saracens",
-        "games": 191,
-        "winRate": 64.92
+        "games": 190,
+        "winRate": 65.26
       },
       {
         "name": "wei",
-        "games": 175,
-        "winRate": 64.57
+        "games": 176,
+        "winRate": 64.77
       },
       {
         "name": "shu",
-        "games": 114,
-        "winRate": 64.04
-      },
-      {
-        "name": "bengalis",
-        "games": 150,
-        "winRate": 62.67
+        "games": 115,
+        "winRate": 64.35
       },
       {
         "name": "britons",
-        "games": 192,
-        "winRate": 62.5
+        "games": 189,
+        "winRate": 63.49
+      },
+      {
+        "name": "bengalis",
+        "games": 149,
+        "winRate": 63.09
       }
     ],
     "weakAgainst": [
       {
         "name": "burmese",
-        "games": 151,
-        "winRate": 41.72
+        "games": 149,
+        "winRate": 41.61
       },
       {
         "name": "romans",
-        "games": 148,
-        "winRate": 42.57
-      },
-      {
-        "name": "franks",
-        "games": 211,
-        "winRate": 42.65
+        "games": 149,
+        "winRate": 42.95
       },
       {
         "name": "vikings",
         "games": 207,
-        "winRate": 43.48
+        "winRate": 43
       },
       {
-        "name": "italians",
-        "games": 195,
-        "winRate": 44.62
+        "name": "franks",
+        "games": 211,
+        "winRate": 43.13
+      },
+      {
+        "name": "wu",
+        "games": 107,
+        "winRate": 44.86
       }
     ]
   },

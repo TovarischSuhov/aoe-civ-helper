@@ -348,31 +348,31 @@
     "takeaway": "+5% faster gather/build/repair and doubled infantry-armor effect make Romans strong at any game length — dominant under 20 minutes — with flexible infantry / crossbow / cavalry / siege follow-up."
   },
   "stats": {
-    "winRate": 53.72,
+    "winRate": 53.69,
     "playRate": 1.38,
-    "picks": 8125,
+    "picks": 8141,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/romans",
     "byMapType": {
+      "closed": {
+        "winRate": 52.37,
+        "playRate": 1.12,
+        "picks": 674
+      },
       "other": {
         "winRate": 54.24,
-        "playRate": 1.42,
-        "picks": 4373
+        "playRate": 1.43,
+        "picks": 4384
       },
       "open": {
-        "winRate": 53.74,
+        "winRate": 53.7,
         "playRate": 1.43,
-        "picks": 2605
-      },
-      "closed": {
-        "winRate": 52.41,
-        "playRate": 1.11,
-        "picks": 664
+        "picks": 2598
       },
       "nomad": {
         "winRate": 45.56,
@@ -380,16 +380,16 @@
         "picks": 169
       },
       "water": {
-        "winRate": 53.5,
-        "playRate": 1.22,
-        "picks": 314
+        "winRate": 53.16,
+        "playRate": 1.2,
+        "picks": 316
       }
     },
     "strongAgainst": [
       {
         "name": "mapuche",
-        "games": 74,
-        "winRate": 66.22
+        "games": 73,
+        "winRate": 67.12
       },
       {
         "name": "muisca",
@@ -407,9 +407,9 @@
         "winRate": 61.86
       },
       {
-        "name": "bulgarians",
-        "games": 154,
-        "winRate": 61.69
+        "name": "byzantines",
+        "games": 137,
+        "winRate": 61.31
       }
     ],
     "weakAgainst": [
@@ -420,8 +420,8 @@
       },
       {
         "name": "spanish",
-        "games": 159,
-        "winRate": 44.03
+        "games": 161,
+        "winRate": 44.1
       },
       {
         "name": "tupi",

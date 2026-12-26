@@ -381,31 +381,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 52.97,
+    "winRate": 52.89,
     "playRate": 1.61,
-    "picks": 9539,
+    "picks": 9532,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malians",
     "byMapType": {
-      "other": {
-        "winRate": 53.06,
-        "playRate": 1.66,
-        "picks": 5102
-      },
       "open": {
-        "winRate": 52.86,
+        "winRate": 52.74,
         "playRate": 1.58,
-        "picks": 2881
+        "picks": 2884
+      },
+      "other": {
+        "winRate": 52.9,
+        "playRate": 1.66,
+        "picks": 5081
       },
       "closed": {
-        "winRate": 53.24,
-        "playRate": 1.46,
-        "picks": 879
+        "winRate": 53.39,
+        "playRate": 1.47,
+        "picks": 884
       },
       "nomad": {
         "winRate": 52.69,
@@ -413,43 +413,43 @@
         "picks": 279
       },
       "water": {
-        "winRate": 52.26,
+        "winRate": 52.72,
         "playRate": 1.54,
-        "picks": 398
+        "picks": 404
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 123,
-        "winRate": 73.17
+        "games": 124,
+        "winRate": 72.58
       },
       {
         "name": "varangians",
-        "games": 156,
-        "winRate": 66.67
+        "games": 153,
+        "winRate": 66.01
       },
       {
         "name": "wei",
-        "games": 152,
-        "winRate": 63.16
+        "games": 153,
+        "winRate": 63.4
       },
       {
         "name": "jurchens",
-        "games": 118,
-        "winRate": 61.02
+        "games": 116,
+        "winRate": 60.34
       },
       {
         "name": "khitans",
-        "games": 140,
-        "winRate": 58.57
+        "games": 139,
+        "winRate": 58.99
       }
     ],
     "weakAgainst": [
       {
         "name": "chinese",
-        "games": 247,
-        "winRate": 38.06
+        "games": 250,
+        "winRate": 38
       },
       {
         "name": "shu",
@@ -457,19 +457,19 @@
         "winRate": 46.32
       },
       {
-        "name": "vikings",
-        "games": 163,
-        "winRate": 46.63
-      },
-      {
         "name": "vietnamese",
-        "games": 210,
-        "winRate": 46.67
+        "games": 213,
+        "winRate": 46.48
       },
       {
         "name": "huns",
-        "games": 186,
-        "winRate": 46.77
+        "games": 185,
+        "winRate": 46.49
+      },
+      {
+        "name": "vikings",
+        "games": 164,
+        "winRate": 46.95
       }
     ]
   },

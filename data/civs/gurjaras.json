@@ -371,31 +371,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.65,
+    "winRate": 47.68,
     "playRate": 1.25,
-    "picks": 7395,
+    "picks": 7398,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-25T21:20:43.000Z",
-    "window": "2026-10-02 → 2026-12-25",
+    "updated": "2026-12-26T11:00:59.000Z",
+    "window": "2026-10-03 → 2026-12-26",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/gurjaras",
     "byMapType": {
-      "open": {
-        "winRate": 46.15,
-        "playRate": 1.23,
-        "picks": 2236
-      },
       "other": {
-        "winRate": 49.35,
+        "winRate": 49.4,
         "playRate": 1.27,
-        "picks": 3903
+        "picks": 3893
       },
       "closed": {
-        "winRate": 46.57,
+        "winRate": 46.78,
         "playRate": 1.24,
-        "picks": 743
+        "picks": 746
+      },
+      "open": {
+        "winRate": 46.05,
+        "playRate": 1.23,
+        "picks": 2241
       },
       "nomad": {
         "winRate": 41.4,
@@ -403,9 +403,9 @@
         "picks": 215
       },
       "water": {
-        "winRate": 43.96,
-        "playRate": 1.16,
-        "picks": 298
+        "winRate": 44.22,
+        "playRate": 1.15,
+        "picks": 303
       }
     },
     "strongAgainst": [
@@ -415,19 +415,19 @@
         "winRate": 61.64
       },
       {
-        "name": "berbers",
-        "games": 134,
-        "winRate": 58.96
-      },
-      {
         "name": "franks",
         "games": 138,
         "winRate": 58.7
       },
       {
+        "name": "berbers",
+        "games": 134,
+        "winRate": 58.21
+      },
+      {
         "name": "varangians",
-        "games": 95,
-        "winRate": 57.89
+        "games": 93,
+        "winRate": 58.06
       },
       {
         "name": "jurchens",
@@ -438,8 +438,8 @@
     "weakAgainst": [
       {
         "name": "malians",
-        "games": 123,
-        "winRate": 26.83
+        "games": 124,
+        "winRate": 27.42
       },
       {
         "name": "tupi",
@@ -448,18 +448,18 @@
       },
       {
         "name": "muisca",
-        "games": 69,
-        "winRate": 34.78
+        "games": 70,
+        "winRate": 35.71
+      },
+      {
+        "name": "mayans",
+        "games": 153,
+        "winRate": 37.25
       },
       {
         "name": "koreans",
         "games": 139,
         "winRate": 37.41
-      },
-      {
-        "name": "mayans",
-        "games": 151,
-        "winRate": 37.75
       }
     ]
   },
