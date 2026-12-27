@@ -347,31 +347,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 49.19,
+    "winRate": 49.25,
     "playRate": 1.52,
-    "picks": 8985,
+    "picks": 8978,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-26T20:09:40.000Z",
-    "window": "2026-10-03 → 2026-12-26",
+    "updated": "2026-12-27T11:12:39.000Z",
+    "window": "2026-10-04 → 2026-12-27",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/aztecs",
     "byMapType": {
-      "other": {
-        "winRate": 48.69,
-        "playRate": 1.5,
-        "picks": 4588
+      "closed": {
+        "winRate": 49.29,
+        "playRate": 1.62,
+        "picks": 982
       },
       "open": {
-        "winRate": 50,
+        "winRate": 50.05,
         "playRate": 1.55,
-        "picks": 2826
+        "picks": 2827
       },
-      "closed": {
-        "winRate": 49.18,
-        "playRate": 1.62,
-        "picks": 978
+      "other": {
+        "winRate": 48.77,
+        "playRate": 1.49,
+        "picks": 4562
       },
       "nomad": {
         "winRate": 48.88,
@@ -379,48 +379,53 @@
         "picks": 223
       },
       "water": {
-        "winRate": 49.46,
-        "playRate": 1.38,
-        "picks": 370
+        "winRate": 49.22,
+        "playRate": 1.4,
+        "picks": 384
       }
     },
     "strongAgainst": [
       {
         "name": "vietnamese",
-        "games": 184,
-        "winRate": 58.15
-      },
-      {
-        "name": "byzantines",
-        "games": 159,
-        "winRate": 57.86
+        "games": 183,
+        "winRate": 57.92
       },
       {
         "name": "muisca",
-        "games": 84,
-        "winRate": 57.14
+        "games": 85,
+        "winRate": 57.65
+      },
+      {
+        "name": "byzantines",
+        "games": 160,
+        "winRate": 57.5
       },
       {
         "name": "spanish",
-        "games": 205,
-        "winRate": 56.1
+        "games": 202,
+        "winRate": 56.44
       },
       {
-        "name": "gurjaras",
-        "games": 137,
-        "winRate": 54.74
+        "name": "goths",
+        "games": 133,
+        "winRate": 54.89
       }
     ],
     "weakAgainst": [
       {
         "name": "tupi",
-        "games": 77,
-        "winRate": 38.96
+        "games": 78,
+        "winRate": 38.46
       },
       {
         "name": "malians",
         "games": 152,
         "winRate": 41.45
+      },
+      {
+        "name": "italians",
+        "games": 142,
+        "winRate": 42.96
       },
       {
         "name": "bohemians",
@@ -429,13 +434,8 @@
       },
       {
         "name": "mongols",
-        "games": 445,
-        "winRate": 43.15
-      },
-      {
-        "name": "italians",
-        "games": 141,
-        "winRate": 43.26
+        "games": 447,
+        "winRate": 43.4
       }
     ]
   },
