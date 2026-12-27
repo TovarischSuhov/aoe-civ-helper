@@ -273,31 +273,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.39,
+    "winRate": 49.45,
     "playRate": 2.88,
-    "picks": 17028,
+    "picks": 17024,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-27T11:12:39.000Z",
+    "updated": "2026-12-27T20:42:16.000Z",
     "window": "2026-10-04 → 2026-12-27",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/magyars",
     "byMapType": {
-      "open": {
-        "winRate": 48.6,
-        "playRate": 3.13,
-        "picks": 5697
+      "closed": {
+        "winRate": 50.06,
+        "playRate": 2.73,
+        "picks": 1658
       },
       "other": {
-        "winRate": 49.47,
+        "winRate": 49.56,
         "playRate": 2.81,
-        "picks": 8581
+        "picks": 8564
       },
-      "closed": {
-        "winRate": 49.79,
-        "playRate": 2.74,
-        "picks": 1663
+      "open": {
+        "winRate": 48.54,
+        "playRate": 3.12,
+        "picks": 5698
       },
       "nomad": {
         "winRate": 53.03,
@@ -305,21 +305,21 @@
         "picks": 330
       },
       "water": {
-        "winRate": 51.92,
-        "playRate": 2.77,
-        "picks": 757
+        "winRate": 52.2,
+        "playRate": 2.78,
+        "picks": 774
       }
     },
     "strongAgainst": [
       {
         "name": "muisca",
         "games": 153,
-        "winRate": 61.44
+        "winRate": 62.09
       },
       {
         "name": "varangians",
-        "games": 308,
-        "winRate": 61.04
+        "games": 304,
+        "winRate": 61.18
       },
       {
         "name": "wei",
@@ -328,13 +328,13 @@
       },
       {
         "name": "teutons",
-        "games": 279,
-        "winRate": 58.06
+        "games": 277,
+        "winRate": 58.12
       },
       {
         "name": "wu",
-        "games": 150,
-        "winRate": 57.33
+        "games": 148,
+        "winRate": 57.43
       }
     ],
     "weakAgainst": [
@@ -345,23 +345,23 @@
       },
       {
         "name": "mayans",
-        "games": 378,
-        "winRate": 41.8
+        "games": 376,
+        "winRate": 42.02
       },
       {
         "name": "japanese",
-        "games": 506,
-        "winRate": 43.48
-      },
-      {
-        "name": "chinese",
-        "games": 563,
-        "winRate": 43.52
+        "games": 507,
+        "winRate": 43.39
       },
       {
         "name": "hindustanis",
-        "games": 331,
-        "winRate": 43.81
+        "games": 334,
+        "winRate": 43.71
+      },
+      {
+        "name": "chinese",
+        "games": 566,
+        "winRate": 43.82
       }
     ]
   },

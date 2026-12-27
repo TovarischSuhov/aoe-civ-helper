@@ -300,31 +300,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 51.11,
+    "winRate": 51.07,
     "playRate": 2.83,
-    "picks": 16718,
+    "picks": 16745,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-27T11:12:39.000Z",
+    "updated": "2026-12-27T20:42:16.000Z",
     "window": "2026-10-04 → 2026-12-27",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/japanese",
     "byMapType": {
-      "closed": {
-        "winRate": 48.6,
-        "playRate": 1.99,
-        "picks": 1210
-      },
       "other": {
-        "winRate": 51.76,
+        "winRate": 51.71,
         "playRate": 2.91,
-        "picks": 8880
+        "picks": 8883
+      },
+      "closed": {
+        "winRate": 48.47,
+        "playRate": 1.99,
+        "picks": 1209
       },
       "open": {
-        "winRate": 50.63,
-        "playRate": 2.9,
-        "picks": 5293
+        "winRate": 50.64,
+        "playRate": 2.91,
+        "picks": 5302
       },
       "nomad": {
         "winRate": 48.64,
@@ -332,36 +332,36 @@
         "picks": 440
       },
       "water": {
-        "winRate": 52.07,
+        "winRate": 52.03,
         "playRate": 3.27,
-        "picks": 895
+        "picks": 911
       }
     },
     "strongAgainst": [
       {
-        "name": "goths",
-        "games": 240,
-        "winRate": 62.5
+        "name": "turks",
+        "games": 216,
+        "winRate": 62.04
       },
       {
-        "name": "turks",
-        "games": 215,
-        "winRate": 62.33
+        "name": "goths",
+        "games": 236,
+        "winRate": 61.86
       },
       {
         "name": "incas",
-        "games": 251,
-        "winRate": 61.35
+        "games": 254,
+        "winRate": 60.63
       },
       {
         "name": "poles",
-        "games": 280,
-        "winRate": 58.57
+        "games": 279,
+        "winRate": 58.78
       },
       {
         "name": "bulgarians",
-        "games": 275,
-        "winRate": 58.55
+        "games": 276,
+        "winRate": 58.7
       }
     ],
     "weakAgainst": [
@@ -372,23 +372,23 @@
       },
       {
         "name": "bengalis",
-        "games": 216,
-        "winRate": 43.52
-      },
-      {
-        "name": "khmer",
-        "games": 460,
-        "winRate": 44.35
+        "games": 215,
+        "winRate": 43.26
       },
       {
         "name": "mayans",
-        "games": 416,
+        "games": 414,
+        "winRate": 44.44
+      },
+      {
+        "name": "khmer",
+        "games": 461,
         "winRate": 44.47
       },
       {
         "name": "portuguese",
-        "games": 208,
-        "winRate": 44.71
+        "games": 209,
+        "winRate": 44.5
       }
     ]
   },
