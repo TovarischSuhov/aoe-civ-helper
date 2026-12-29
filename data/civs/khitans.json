@@ -359,31 +359,31 @@
     "takeaway": "Pastures (faster than farms) + doubled melee-attack upgrades + faster scouts → Steppe Lancers, a bleed-damage infantry unique unit, and a discounted early Heavy Cavalry Archer — a textbook eco + synergy + transitions civ."
   },
   "stats": {
-    "winRate": 47.44,
-    "playRate": 1.17,
-    "picks": 6901,
+    "winRate": 47.4,
+    "playRate": 1.16,
+    "picks": 6890,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-28T13:14:54.000Z",
-    "window": "2026-10-05 → 2026-12-28",
+    "updated": "2026-12-29T00:38:08.000Z",
+    "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khitans",
     "byMapType": {
-      "closed": {
-        "winRate": 45.49,
-        "playRate": 0.89,
-        "picks": 543
-      },
       "open": {
         "winRate": 47.73,
-        "playRate": 1.26,
-        "picks": 2292
+        "playRate": 1.25,
+        "picks": 2290
       },
       "other": {
-        "winRate": 47.52,
+        "winRate": 47.45,
         "playRate": 1.17,
-        "picks": 3567
+        "picks": 3551
+      },
+      "closed": {
+        "winRate": 45.66,
+        "playRate": 0.88,
+        "picks": 541
       },
       "nomad": {
         "winRate": 48.52,
@@ -391,16 +391,16 @@
         "picks": 169
       },
       "water": {
-        "winRate": 47.27,
-        "playRate": 1.16,
-        "picks": 330
+        "winRate": 46.9,
+        "playRate": 1.17,
+        "picks": 339
       }
     },
     "strongAgainst": [
       {
         "name": "varangians",
-        "games": 114,
-        "winRate": 63.16
+        "games": 112,
+        "winRate": 63.39
       },
       {
         "name": "sicilians",
@@ -415,24 +415,19 @@
       {
         "name": "khmer",
         "games": 169,
-        "winRate": 57.99
+        "winRate": 57.4
       },
       {
         "name": "danes",
-        "games": 72,
-        "winRate": 56.94
+        "games": 71,
+        "winRate": 56.34
       }
     ],
     "weakAgainst": [
       {
         "name": "mapuche",
-        "games": 61,
-        "winRate": 34.43
-      },
-      {
-        "name": "tupi",
-        "games": 77,
-        "winRate": 35.06
+        "games": 62,
+        "winRate": 33.87
       },
       {
         "name": "malay",
@@ -440,14 +435,19 @@
         "winRate": 35.29
       },
       {
+        "name": "tupi",
+        "games": 76,
+        "winRate": 35.53
+      },
+      {
         "name": "wu",
-        "games": 71,
-        "winRate": 36.62
+        "games": 69,
+        "winRate": 36.23
       },
       {
         "name": "ethiopians",
-        "games": 143,
-        "winRate": 38.46
+        "games": 144,
+        "winRate": 38.19
       }
     ]
   },

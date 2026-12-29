@@ -295,31 +295,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 52.78,
-    "playRate": 1.75,
-    "picks": 10375,
+    "winRate": 52.81,
+    "playRate": 1.76,
+    "picks": 10396,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-28T13:14:54.000Z",
-    "window": "2026-10-05 → 2026-12-28",
+    "updated": "2026-12-29T00:38:08.000Z",
+    "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malay",
     "byMapType": {
+      "open": {
+        "winRate": 52.26,
+        "playRate": 1.6,
+        "picks": 2918
+      },
       "other": {
-        "winRate": 52.31,
+        "winRate": 52.38,
         "playRate": 1.7,
-        "picks": 5181
+        "picks": 5176
       },
       "closed": {
-        "winRate": 55.12,
-        "playRate": 2.31,
-        "picks": 1406
-      },
-      "open": {
-        "winRate": 52.28,
-        "playRate": 1.6,
-        "picks": 2913
+        "winRate": 55.14,
+        "playRate": 2.3,
+        "picks": 1411
       },
       "nomad": {
         "winRate": 50.84,
@@ -327,9 +327,9 @@
         "picks": 299
       },
       "water": {
-        "winRate": 54.86,
-        "playRate": 2.02,
-        "picks": 576
+        "winRate": 54.73,
+        "playRate": 2.04,
+        "picks": 592
       }
     },
     "strongAgainst": [
@@ -344,26 +344,36 @@
         "winRate": 64.71
       },
       {
+        "name": "gurjaras",
+        "games": 151,
+        "winRate": 61.59
+      },
+      {
         "name": "danes",
         "games": 104,
         "winRate": 61.54
       },
       {
-        "name": "gurjaras",
-        "games": 153,
-        "winRate": 61.44
-      },
-      {
         "name": "sicilians",
-        "games": 172,
-        "winRate": 61.05
+        "games": 173,
+        "winRate": 60.69
       }
     ],
     "weakAgainst": [
       {
         "name": "hindustanis",
-        "games": 167,
-        "winRate": 44.31
+        "games": 166,
+        "winRate": 44.58
+      },
+      {
+        "name": "magyars",
+        "games": 258,
+        "winRate": 45.35
+      },
+      {
+        "name": "shu",
+        "games": 118,
+        "winRate": 45.76
       },
       {
         "name": "wu",
@@ -371,19 +381,9 @@
         "winRate": 45.93
       },
       {
-        "name": "magyars",
-        "games": 256,
-        "winRate": 46.09
-      },
-      {
         "name": "mayans",
         "games": 198,
         "winRate": 46.46
-      },
-      {
-        "name": "shu",
-        "games": 116,
-        "winRate": 46.55
       }
     ]
   },
