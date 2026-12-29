@@ -351,31 +351,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.43,
+    "winRate": 50.47,
     "playRate": 1.06,
-    "picks": 6308,
+    "picks": 6295,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T12:39:29.000Z",
+    "updated": "2026-12-29T22:14:52.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
-      "open": {
-        "winRate": 49.22,
-        "playRate": 1.05,
-        "picks": 1920
-      },
       "other": {
-        "winRate": 51.63,
+        "winRate": 51.51,
         "playRate": 1.05,
-        "picks": 3196
+        "picks": 3180
+      },
+      "open": {
+        "winRate": 49.32,
+        "playRate": 1.05,
+        "picks": 1924
       },
       "closed": {
-        "winRate": 46.03,
-        "playRate": 0.9,
-        "picks": 554
+        "winRate": 46.82,
+        "playRate": 0.89,
+        "picks": 551
       },
       "nomad": {
         "winRate": 54.09,
@@ -383,31 +383,31 @@
         "picks": 220
       },
       "water": {
-        "winRate": 50.72,
-        "playRate": 1.42,
-        "picks": 418
+        "winRate": 50.71,
+        "playRate": 1.4,
+        "picks": 420
       }
     },
     "strongAgainst": [
       {
         "name": "khitans",
-        "games": 70,
-        "winRate": 64.29
+        "games": 72,
+        "winRate": 63.89
       },
       {
         "name": "gurjaras",
-        "games": 84,
-        "winRate": 61.9
+        "games": 85,
+        "winRate": 63.53
       },
       {
         "name": "danes",
-        "games": 59,
-        "winRate": 61.02
+        "games": 57,
+        "winRate": 61.4
       },
       {
         "name": "goths",
-        "games": 78,
-        "winRate": 60.26
+        "games": 79,
+        "winRate": 59.49
       },
       {
         "name": "incas",
@@ -418,8 +418,8 @@
     "weakAgainst": [
       {
         "name": "celts",
-        "games": 110,
-        "winRate": 40
+        "games": 109,
+        "winRate": 40.37
       },
       {
         "name": "tatars",
@@ -433,13 +433,13 @@
       },
       {
         "name": "mongols",
-        "games": 282,
-        "winRate": 42.2
+        "games": 281,
+        "winRate": 42.35
       },
       {
-        "name": "chinese",
-        "games": 154,
-        "winRate": 43.51
+        "name": "huns",
+        "games": 124,
+        "winRate": 42.74
       }
     ]
   },

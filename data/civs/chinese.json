@@ -327,31 +327,31 @@
     "takeaway": "#1 at the very top Elo. Cheaper techs + extra farm food + fire lancers + Chu Ko Nu shine mid/late, but you start down 200 food and need strong game sense to exploit the cheaper techs."
   },
   "stats": {
-    "winRate": 53.95,
+    "winRate": 53.93,
     "playRate": 2.85,
-    "picks": 16906,
+    "picks": 16926,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T12:39:29.000Z",
+    "updated": "2026-12-29T22:14:52.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/chinese",
     "byMapType": {
+      "closed": {
+        "winRate": 53.55,
+        "playRate": 2.22,
+        "picks": 1365
+      },
       "other": {
         "winRate": 54.39,
         "playRate": 2.92,
-        "picks": 8854
+        "picks": 8847
       },
       "open": {
-        "winRate": 53.72,
+        "winRate": 53.7,
         "playRate": 3.1,
-        "picks": 5666
-      },
-      "closed": {
-        "winRate": 53.71,
-        "playRate": 2.22,
-        "picks": 1361
+        "picks": 5678
       },
       "nomad": {
         "winRate": 52.45,
@@ -359,16 +359,16 @@
         "picks": 368
       },
       "water": {
-        "winRate": 51.14,
+        "winRate": 51.5,
         "playRate": 2.23,
-        "picks": 657
+        "picks": 668
       }
     },
     "strongAgainst": [
       {
         "name": "jurchens",
-        "games": 165,
-        "winRate": 62.42
+        "games": 166,
+        "winRate": 62.65
       },
       {
         "name": "malians",
@@ -377,45 +377,45 @@
       },
       {
         "name": "shu",
-        "games": 145,
-        "winRate": 60.69
+        "games": 150,
+        "winRate": 59.33
       },
       {
         "name": "tupi",
-        "games": 278,
-        "winRate": 59.35
+        "games": 279,
+        "winRate": 59.14
       },
       {
-        "name": "goths",
-        "games": 218,
-        "winRate": 58.72
+        "name": "muisca",
+        "games": 144,
+        "winRate": 59.03
       }
     ],
     "weakAgainst": [
       {
         "name": "romans",
-        "games": 232,
-        "winRate": 45.26
+        "games": 234,
+        "winRate": 45.3
       },
       {
         "name": "slavs",
-        "games": 193,
-        "winRate": 46.11
-      },
-      {
-        "name": "bulgarians",
-        "games": 287,
-        "winRate": 48.43
+        "games": 194,
+        "winRate": 45.88
       },
       {
         "name": "italians",
-        "games": 256,
-        "winRate": 48.44
+        "games": 253,
+        "winRate": 48.22
+      },
+      {
+        "name": "bulgarians",
+        "games": 286,
+        "winRate": 48.25
       },
       {
         "name": "dravidians",
         "games": 220,
-        "winRate": 49.09
+        "winRate": 48.64
       }
     ]
   },

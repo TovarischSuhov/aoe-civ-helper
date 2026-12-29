@@ -289,31 +289,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 47.76,
+    "winRate": 47.69,
     "playRate": 1.72,
-    "picks": 10183,
+    "picks": 10173,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T12:39:29.000Z",
+    "updated": "2026-12-29T22:14:52.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/sicilians",
     "byMapType": {
-      "open": {
-        "winRate": 47.27,
-        "playRate": 1.79,
-        "picks": 3281
-      },
       "other": {
-        "winRate": 48.28,
-        "playRate": 1.74,
-        "picks": 5265
+        "winRate": 48.18,
+        "playRate": 1.73,
+        "picks": 5243
       },
       "closed": {
-        "winRate": 46.95,
-        "playRate": 1.5,
-        "picks": 918
+        "winRate": 47.16,
+        "playRate": 1.49,
+        "picks": 916
+      },
+      "open": {
+        "winRate": 47.21,
+        "playRate": 1.79,
+        "picks": 3283
       },
       "nomad": {
         "winRate": 47.3,
@@ -321,9 +321,9 @@
         "picks": 241
       },
       "water": {
-        "winRate": 47.07,
-        "playRate": 1.62,
-        "picks": 478
+        "winRate": 46.73,
+        "playRate": 1.64,
+        "picks": 490
       }
     },
     "strongAgainst": [
@@ -339,8 +339,8 @@
       },
       {
         "name": "danes",
-        "games": 89,
-        "winRate": 58.43
+        "games": 88,
+        "winRate": 57.95
       },
       {
         "name": "goths",
@@ -349,35 +349,35 @@
       },
       {
         "name": "koreans",
-        "games": 193,
-        "winRate": 54.92
+        "games": 194,
+        "winRate": 54.64
       }
     ],
     "weakAgainst": [
       {
         "name": "khitans",
-        "games": 120,
-        "winRate": 39.17
+        "games": 117,
+        "winRate": 37.61
       },
       {
         "name": "malay",
-        "games": 173,
-        "winRate": 39.31
+        "games": 172,
+        "winRate": 38.95
       },
       {
         "name": "vikings",
-        "games": 160,
-        "winRate": 39.38
-      },
-      {
-        "name": "persians",
-        "games": 266,
-        "winRate": 41.35
+        "games": 161,
+        "winRate": 39.13
       },
       {
         "name": "romans",
-        "games": 141,
-        "winRate": 42.55
+        "games": 140,
+        "winRate": 41.43
+      },
+      {
+        "name": "huns",
+        "games": 202,
+        "winRate": 41.58
       }
     ]
   },

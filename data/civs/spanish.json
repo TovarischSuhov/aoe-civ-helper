@@ -269,31 +269,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.29,
+    "winRate": 49.33,
     "playRate": 2.41,
-    "picks": 14268,
+    "picks": 14313,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T12:39:29.000Z",
+    "updated": "2026-12-29T22:14:52.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/spanish",
     "byMapType": {
-      "closed": {
-        "winRate": 52.54,
-        "playRate": 2.92,
-        "picks": 1791
-      },
       "other": {
-        "winRate": 49.13,
-        "playRate": 2.42,
-        "picks": 7341
+        "winRate": 49.23,
+        "playRate": 2.43,
+        "picks": 7347
+      },
+      "closed": {
+        "winRate": 52.51,
+        "playRate": 2.92,
+        "picks": 1796
       },
       "open": {
-        "winRate": 47.6,
-        "playRate": 2.09,
-        "picks": 3828
+        "winRate": 47.57,
+        "playRate": 2.1,
+        "picks": 3847
       },
       "nomad": {
         "winRate": 51.94,
@@ -301,9 +301,9 @@
         "picks": 645
       },
       "water": {
-        "winRate": 49.47,
-        "playRate": 2.25,
-        "picks": 663
+        "winRate": 49.56,
+        "playRate": 2.26,
+        "picks": 678
       }
     },
     "strongAgainst": [
@@ -314,13 +314,8 @@
       },
       {
         "name": "celts",
-        "games": 217,
-        "winRate": 58.53
-      },
-      {
-        "name": "varangians",
-        "games": 246,
-        "winRate": 56.91
+        "games": 220,
+        "winRate": 58.64
       },
       {
         "name": "romans",
@@ -331,6 +326,11 @@
         "name": "gurjaras",
         "games": 156,
         "winRate": 56.41
+      },
+      {
+        "name": "varangians",
+        "games": 243,
+        "winRate": 56.38
       }
     ],
     "weakAgainst": [
@@ -346,18 +346,18 @@
       },
       {
         "name": "shu",
-        "games": 111,
-        "winRate": 42.34
+        "games": 115,
+        "winRate": 42.61
       },
       {
         "name": "chinese",
-        "games": 397,
-        "winRate": 42.57
+        "games": 398,
+        "winRate": 42.71
       },
       {
-        "name": "aztecs",
-        "games": 201,
-        "winRate": 43.28
+        "name": "tupi",
+        "games": 131,
+        "winRate": 43.51
       }
     ]
   },
