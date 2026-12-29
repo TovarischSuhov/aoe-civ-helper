@@ -335,31 +335,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.13,
+    "winRate": 49.05,
     "playRate": 2.11,
-    "picks": 12470,
+    "picks": 12479,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T00:38:08.000Z",
+    "updated": "2026-12-29T12:39:29.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/vietnamese",
     "byMapType": {
-      "other": {
-        "winRate": 49.49,
-        "playRate": 2.07,
-        "picks": 6272
+      "open": {
+        "winRate": 48.63,
+        "playRate": 2.18,
+        "picks": 3985
       },
       "closed": {
-        "winRate": 48.87,
-        "playRate": 2.17,
-        "picks": 1328
+        "winRate": 48.91,
+        "playRate": 2.16,
+        "picks": 1329
       },
-      "open": {
-        "winRate": 48.73,
-        "playRate": 2.18,
-        "picks": 3979
+      "other": {
+        "winRate": 49.47,
+        "playRate": 2.06,
+        "picks": 6262
       },
       "nomad": {
         "winRate": 48.77,
@@ -367,63 +367,63 @@
         "picks": 324
       },
       "water": {
-        "winRate": 48.68,
-        "playRate": 1.95,
-        "picks": 567
+        "winRate": 47.84,
+        "playRate": 1.97,
+        "picks": 579
       }
     },
     "strongAgainst": [
       {
         "name": "danes",
-        "games": 120,
-        "winRate": 60
-      },
-      {
-        "name": "italians",
-        "games": 218,
-        "winRate": 57.34
+        "games": 119,
+        "winRate": 59.66
       },
       {
         "name": "bengalis",
-        "games": 171,
-        "winRate": 57.31
-      },
-      {
-        "name": "ethiopians",
-        "games": 231,
-        "winRate": 57.14
+        "games": 173,
+        "winRate": 57.23
       },
       {
         "name": "teutons",
-        "games": 228,
-        "winRate": 57.02
+        "games": 229,
+        "winRate": 57.21
+      },
+      {
+        "name": "ethiopians",
+        "games": 229,
+        "winRate": 57.21
+      },
+      {
+        "name": "italians",
+        "games": 217,
+        "winRate": 57.14
       }
     ],
     "weakAgainst": [
       {
         "name": "huns",
-        "games": 256,
-        "winRate": 41.8
+        "games": 255,
+        "winRate": 41.57
       },
       {
         "name": "chinese",
-        "games": 376,
-        "winRate": 42.29
+        "games": 377,
+        "winRate": 42.44
       },
       {
         "name": "aztecs",
-        "games": 187,
-        "winRate": 42.78
+        "games": 188,
+        "winRate": 42.55
+      },
+      {
+        "name": "persians",
+        "games": 340,
+        "winRate": 42.94
       },
       {
         "name": "tupi",
         "games": 150,
         "winRate": 43.33
-      },
-      {
-        "name": "persians",
-        "games": 341,
-        "winRate": 43.4
       }
     ]
   },

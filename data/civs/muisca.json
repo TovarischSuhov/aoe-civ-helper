@@ -380,29 +380,29 @@
   "stats": {
     "winRate": 48.41,
     "playRate": 0.93,
-    "picks": 5501,
+    "picks": 5526,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T00:38:08.000Z",
+    "updated": "2026-12-29T12:39:29.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/muisca",
     "byMapType": {
+      "closed": {
+        "winRate": 45.11,
+        "playRate": 0.9,
+        "picks": 552
+      },
       "other": {
-        "winRate": 48.36,
-        "playRate": 0.92,
-        "picks": 2804
+        "winRate": 48.27,
+        "playRate": 0.93,
+        "picks": 2809
       },
       "open": {
-        "winRate": 48.75,
-        "playRate": 0.94,
-        "picks": 1725
-      },
-      "closed": {
-        "winRate": 45.59,
-        "playRate": 0.89,
-        "picks": 544
+        "winRate": 48.96,
+        "playRate": 0.95,
+        "picks": 1728
       },
       "nomad": {
         "winRate": 49.36,
@@ -410,9 +410,9 @@
         "picks": 156
       },
       "water": {
-        "winRate": 51.84,
-        "playRate": 0.94,
-        "picks": 272
+        "winRate": 52.31,
+        "playRate": 0.95,
+        "picks": 281
       }
     },
     "strongAgainst": [
@@ -428,8 +428,8 @@
       },
       {
         "name": "lithuanians",
-        "games": 94,
-        "winRate": 61.7
+        "games": 95,
+        "winRate": 62.11
       },
       {
         "name": "mapuche",
@@ -449,14 +449,14 @@
         "winRate": 35.71
       },
       {
-        "name": "romans",
-        "games": 72,
-        "winRate": 36.11
-      },
-      {
         "name": "jurchens",
         "games": 63,
         "winRate": 36.51
+      },
+      {
+        "name": "romans",
+        "games": 73,
+        "winRate": 36.99
       },
       {
         "name": "magyars",

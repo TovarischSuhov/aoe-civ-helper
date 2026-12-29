@@ -358,31 +358,31 @@
     "takeaway": "Free Wheelbarrow + Hand Cart is a huge farming boost that saves two expensive techs and Town Center time — a multi-villager advantage that lets you flex into infantry, crossbows, or knights."
   },
   "stats": {
-    "winRate": 52.89,
+    "winRate": 52.91,
     "playRate": 1.83,
-    "picks": 10863,
+    "picks": 10853,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T00:38:08.000Z",
+    "updated": "2026-12-29T12:39:29.000Z",
     "window": "2026-10-06 → 2026-12-29",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/vikings",
     "byMapType": {
+      "closed": {
+        "winRate": 53.08,
+        "playRate": 1.45,
+        "picks": 893
+      },
       "other": {
-        "winRate": 53.1,
-        "playRate": 1.79,
-        "picks": 5424
+        "winRate": 53.18,
+        "playRate": 1.78,
+        "picks": 5401
       },
       "open": {
-        "winRate": 53.32,
+        "winRate": 53.22,
         "playRate": 1.85,
-        "picks": 3389
-      },
-      "closed": {
-        "winRate": 53.14,
-        "playRate": 1.46,
-        "picks": 892
+        "picks": 3384
       },
       "nomad": {
         "winRate": 46.2,
@@ -390,9 +390,9 @@
         "picks": 303
       },
       "water": {
-        "winRate": 51.93,
-        "playRate": 2.95,
-        "picks": 855
+        "winRate": 52.18,
+        "playRate": 2.96,
+        "picks": 872
       }
     },
     "strongAgainst": [
@@ -403,30 +403,30 @@
       },
       {
         "name": "danes",
-        "games": 104,
-        "winRate": 63.46
+        "games": 106,
+        "winRate": 63.21
       },
       {
         "name": "goths",
-        "games": 165,
-        "winRate": 61.21
-      },
-      {
-        "name": "georgians",
-        "games": 110,
-        "winRate": 60.91
+        "games": 164,
+        "winRate": 60.98
       },
       {
         "name": "sicilians",
         "games": 160,
-        "winRate": 59.38
+        "winRate": 60.63
+      },
+      {
+        "name": "georgians",
+        "games": 109,
+        "winRate": 60.55
       }
     ],
     "weakAgainst": [
       {
         "name": "britons",
-        "games": 209,
-        "winRate": 42.58
+        "games": 211,
+        "winRate": 42.65
       },
       {
         "name": "wei",
@@ -435,13 +435,13 @@
       },
       {
         "name": "muisca",
-        "games": 101,
-        "winRate": 45.54
+        "games": 102,
+        "winRate": 46.08
       },
       {
         "name": "mongols",
-        "games": 613,
-        "winRate": 46.82
+        "games": 612,
+        "winRate": 47.06
       },
       {
         "name": "tupi",
