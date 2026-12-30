@@ -256,13 +256,13 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.41,
+    "winRate": 49.44,
     "playRate": 1.42,
     "picks": 8426,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-29T22:14:52.000Z",
-    "window": "2026-10-06 → 2026-12-29",
+    "updated": "2026-12-30T11:56:24.000Z",
+    "window": "2026-10-07 → 2026-12-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/bengalis",
@@ -270,17 +270,17 @@
       "other": {
         "winRate": 47.93,
         "playRate": 1.4,
-        "picks": 4235
+        "picks": 4231
+      },
+      "closed": {
+        "winRate": 53.68,
+        "playRate": 1.87,
+        "picks": 1155
       },
       "open": {
         "winRate": 49.64,
         "playRate": 1.3,
-        "picks": 2383
-      },
-      "closed": {
-        "winRate": 53.44,
-        "playRate": 1.87,
-        "picks": 1149
+        "picks": 2377
       },
       "nomad": {
         "winRate": 55,
@@ -288,9 +288,9 @@
         "picks": 220
       },
       "water": {
-        "winRate": 48.97,
-        "playRate": 1.47,
-        "picks": 439
+        "winRate": 48.98,
+        "playRate": 1.46,
+        "picks": 443
       }
     },
     "strongAgainst": [
@@ -301,50 +301,50 @@
       },
       {
         "name": "jurchens",
-        "games": 94,
-        "winRate": 60.64
+        "games": 93,
+        "winRate": 61.29
       },
       {
         "name": "dravidians",
-        "games": 118,
-        "winRate": 59.32
-      },
-      {
-        "name": "japanese",
-        "games": 215,
-        "winRate": 55.81
+        "games": 119,
+        "winRate": 58.82
       },
       {
         "name": "mapuche",
         "games": 86,
         "winRate": 55.81
+      },
+      {
+        "name": "portuguese",
+        "games": 158,
+        "winRate": 55.7
       }
     ],
     "weakAgainst": [
       {
         "name": "hindustanis",
-        "games": 149,
-        "winRate": 35.57
+        "games": 148,
+        "winRate": 35.14
       },
       {
         "name": "slavs",
-        "games": 139,
-        "winRate": 39.57
+        "games": 137,
+        "winRate": 40.15
       },
       {
         "name": "mayans",
-        "games": 177,
-        "winRate": 41.81
-      },
-      {
-        "name": "celts",
-        "games": 163,
-        "winRate": 42.33
+        "games": 173,
+        "winRate": 42.2
       },
       {
         "name": "georgians",
         "games": 106,
         "winRate": 42.45
+      },
+      {
+        "name": "celts",
+        "games": 160,
+        "winRate": 42.5
       }
     ]
   },
