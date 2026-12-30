@@ -354,31 +354,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 49.95,
+    "winRate": 49.99,
     "playRate": 1.65,
-    "picks": 9792,
+    "picks": 9795,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-30T11:56:24.000Z",
+    "updated": "2026-12-30T22:10:37.000Z",
     "window": "2026-10-07 → 2026-12-30",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/koreans",
     "byMapType": {
-      "closed": {
-        "winRate": 47.19,
-        "playRate": 1.55,
-        "picks": 962
+      "other": {
+        "winRate": 49.59,
+        "playRate": 1.62,
+        "picks": 4884
       },
       "open": {
-        "winRate": 50.56,
+        "winRate": 50.63,
         "playRate": 1.6,
-        "picks": 2933
+        "picks": 2935
       },
-      "other": {
-        "winRate": 49.64,
-        "playRate": 1.62,
-        "picks": 4899
+      "closed": {
+        "winRate": 47.78,
+        "playRate": 1.56,
+        "picks": 967
       },
       "nomad": {
         "winRate": 52.62,
@@ -386,9 +386,9 @@
         "picks": 439
       },
       "water": {
-        "winRate": 52.06,
+        "winRate": 51.93,
         "playRate": 1.84,
-        "picks": 559
+        "picks": 570
       }
     },
     "strongAgainst": [
@@ -399,30 +399,30 @@
       },
       {
         "name": "teutons",
-        "games": 195,
-        "winRate": 61.54
+        "games": 196,
+        "winRate": 61.73
       },
       {
         "name": "ethiopians",
-        "games": 183,
-        "winRate": 59.02
+        "games": 182,
+        "winRate": 59.34
       },
       {
         "name": "italians",
-        "games": 191,
-        "winRate": 58.12
+        "games": 190,
+        "winRate": 58.42
       },
       {
         "name": "britons",
-        "games": 159,
-        "winRate": 57.23
+        "games": 160,
+        "winRate": 56.88
       }
     ],
     "weakAgainst": [
       {
         "name": "incas",
         "games": 161,
-        "winRate": 38.51
+        "winRate": 39.13
       },
       {
         "name": "mapuche",
@@ -430,19 +430,19 @@
         "winRate": 41.94
       },
       {
-        "name": "dravidians",
-        "games": 181,
-        "winRate": 42.54
-      },
-      {
         "name": "goths",
         "games": 176,
         "winRate": 42.61
       },
       {
+        "name": "dravidians",
+        "games": 183,
+        "winRate": 43.17
+      },
+      {
         "name": "saxons",
-        "games": 154,
-        "winRate": 43.51
+        "games": 152,
+        "winRate": 44.08
       }
     ]
   },
