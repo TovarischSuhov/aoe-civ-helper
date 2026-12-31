@@ -297,29 +297,29 @@
   "stats": {
     "winRate": 52.73,
     "playRate": 1.76,
-    "picks": 10453,
+    "picks": 10457,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-31T12:24:14.000Z",
+    "updated": "2026-12-31T21:53:03.000Z",
     "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/malay",
     "byMapType": {
       "open": {
-        "winRate": 52.44,
+        "winRate": 52.51,
         "playRate": 1.6,
-        "picks": 2927
+        "picks": 2933
       },
       "other": {
-        "winRate": 52.29,
+        "winRate": 52.32,
         "playRate": 1.7,
-        "picks": 5123
+        "picks": 5115
       },
       "closed": {
-        "winRate": 54.47,
-        "playRate": 2.34,
-        "picks": 1454
+        "winRate": 54.31,
+        "playRate": 2.32,
+        "picks": 1449
       },
       "nomad": {
         "winRate": 50.84,
@@ -327,21 +327,26 @@
         "picks": 299
       },
       "water": {
-        "winRate": 54.46,
+        "winRate": 54.31,
         "playRate": 2.07,
-        "picks": 650
+        "picks": 661
       }
     },
     "strongAgainst": [
       {
         "name": "jurchens",
-        "games": 145,
-        "winRate": 66.21
+        "games": 141,
+        "winRate": 66.67
       },
       {
         "name": "khitans",
         "games": 119,
-        "winRate": 63.87
+        "winRate": 64.71
+      },
+      {
+        "name": "danes",
+        "games": 100,
+        "winRate": 61
       },
       {
         "name": "sicilians",
@@ -350,40 +355,35 @@
       },
       {
         "name": "wei",
-        "games": 141,
-        "winRate": 60.28
-      },
-      {
-        "name": "gurjaras",
-        "games": 151,
-        "winRate": 60.26
+        "games": 142,
+        "winRate": 60.56
       }
     ],
     "weakAgainst": [
       {
         "name": "magyars",
         "games": 259,
-        "winRate": 45.17
+        "winRate": 44.79
       },
       {
         "name": "wu",
         "games": 137,
-        "winRate": 45.99
-      },
-      {
-        "name": "hindustanis",
-        "games": 172,
-        "winRate": 46.51
+        "winRate": 45.26
       },
       {
         "name": "dravidians",
-        "games": 176,
-        "winRate": 46.59
+        "games": 179,
+        "winRate": 46.37
       },
       {
-        "name": "mayans",
-        "games": 195,
-        "winRate": 46.67
+        "name": "varangians",
+        "games": 148,
+        "winRate": 46.62
+      },
+      {
+        "name": "hindustanis",
+        "games": 177,
+        "winRate": 46.89
       }
     ]
   },

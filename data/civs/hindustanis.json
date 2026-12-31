@@ -366,31 +366,31 @@
     "takeaway": "#1 in both 2024 and 2025. Cheaper villagers are flexible all game; Ghulam (anti-archer) + faster anti-building camels (anti-cavalry) + +2-range hand cannons cover most comps — but hard-countered by aggressive infantry civs."
   },
   "stats": {
-    "winRate": 52.05,
+    "winRate": 51.98,
     "playRate": 1.82,
-    "picks": 10802,
+    "picks": 10812,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-31T12:24:14.000Z",
+    "updated": "2026-12-31T21:53:03.000Z",
     "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/hindustanis",
     "byMapType": {
       "other": {
-        "winRate": 51.26,
+        "winRate": 51.16,
         "playRate": 1.82,
-        "picks": 5492
+        "picks": 5491
+      },
+      "closed": {
+        "winRate": 53.72,
+        "playRate": 1.78,
+        "picks": 1115
       },
       "open": {
         "winRate": 52.96,
         "playRate": 1.87,
-        "picks": 3425
-      },
-      "closed": {
-        "winRate": 53.99,
-        "playRate": 1.79,
-        "picks": 1115
+        "picks": 3427
       },
       "nomad": {
         "winRate": 53.16,
@@ -398,21 +398,21 @@
         "picks": 237
       },
       "water": {
-        "winRate": 49.72,
+        "winRate": 50,
         "playRate": 1.7,
-        "picks": 533
+        "picks": 542
       }
     },
     "strongAgainst": [
       {
+        "name": "bengalis",
+        "games": 153,
+        "winRate": 65.36
+      },
+      {
         "name": "wei",
         "games": 175,
         "winRate": 65.14
-      },
-      {
-        "name": "bengalis",
-        "games": 152,
-        "winRate": 65.13
       },
       {
         "name": "shu",
@@ -421,20 +421,20 @@
       },
       {
         "name": "britons",
-        "games": 196,
-        "winRate": 62.24
+        "games": 198,
+        "winRate": 62.12
       },
       {
         "name": "saracens",
-        "games": 192,
-        "winRate": 60.94
+        "games": 188,
+        "winRate": 60.11
       }
     ],
     "weakAgainst": [
       {
         "name": "wu",
-        "games": 104,
-        "winRate": 42.31
+        "games": 103,
+        "winRate": 40.78
       },
       {
         "name": "burmese",
@@ -443,13 +443,13 @@
       },
       {
         "name": "vikings",
-        "games": 216,
-        "winRate": 43.52
+        "games": 219,
+        "winRate": 42.92
       },
       {
         "name": "romans",
-        "games": 148,
-        "winRate": 43.92
+        "games": 149,
+        "winRate": 43.62
       },
       {
         "name": "jurchens",

@@ -301,31 +301,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 47.5,
-    "playRate": 1.67,
-    "picks": 9948,
+    "winRate": 47.57,
+    "playRate": 1.68,
+    "picks": 9975,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-31T12:24:14.000Z",
+    "updated": "2026-12-31T21:53:03.000Z",
     "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/inca",
     "byMapType": {
+      "closed": {
+        "winRate": 46.11,
+        "playRate": 1.26,
+        "picks": 785
+      },
       "other": {
-        "winRate": 48.43,
-        "playRate": 1.73,
-        "picks": 5226
+        "winRate": 48.45,
+        "playRate": 1.74,
+        "picks": 5240
       },
       "open": {
-        "winRate": 46.67,
+        "winRate": 46.8,
         "playRate": 1.73,
-        "picks": 3167
-      },
-      "closed": {
-        "winRate": 45.84,
-        "playRate": 1.25,
-        "picks": 781
+        "picks": 3171
       },
       "nomad": {
         "winRate": 50.22,
@@ -333,36 +333,36 @@
         "picks": 229
       },
       "water": {
-        "winRate": 44.59,
-        "playRate": 1.73,
-        "picks": 545
+        "winRate": 44.55,
+        "playRate": 1.72,
+        "picks": 550
       }
     },
     "strongAgainst": [
       {
         "name": "koreans",
-        "games": 163,
-        "winRate": 60.74
-      },
-      {
-        "name": "saracens",
-        "games": 153,
-        "winRate": 55.56
+        "games": 164,
+        "winRate": 60.98
       },
       {
         "name": "berbers",
-        "games": 155,
-        "winRate": 54.84
+        "games": 154,
+        "winRate": 55.19
       },
       {
-        "name": "byzantines",
-        "games": 170,
-        "winRate": 54.12
+        "name": "saracens",
+        "games": 149,
+        "winRate": 55.03
+      },
+      {
+        "name": "tupi",
+        "games": 111,
+        "winRate": 54.05
       },
       {
         "name": "poles",
-        "games": 196,
-        "winRate": 54.08
+        "games": 197,
+        "winRate": 53.81
       }
     ],
     "weakAgainst": [
@@ -374,12 +374,12 @@
       {
         "name": "japanese",
         "games": 260,
-        "winRate": 39.23
+        "winRate": 39.62
       },
       {
         "name": "bulgarians",
-        "games": 180,
-        "winRate": 39.44
+        "games": 179,
+        "winRate": 39.66
       },
       {
         "name": "wu",

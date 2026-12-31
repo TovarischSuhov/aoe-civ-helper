@@ -301,31 +301,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.24,
+    "winRate": 48.18,
     "playRate": 1.52,
-    "picks": 9012,
+    "picks": 9024,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-31T12:24:14.000Z",
+    "updated": "2026-12-31T21:53:03.000Z",
     "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/portuguese",
     "byMapType": {
-      "open": {
-        "winRate": 48.95,
-        "playRate": 1.43,
-        "picks": 2615
-      },
       "other": {
-        "winRate": 48.49,
+        "winRate": 48.46,
         "playRate": 1.51,
-        "picks": 4547
+        "picks": 4548
       },
       "closed": {
-        "winRate": 48,
+        "winRate": 48.06,
         "playRate": 1.69,
-        "picks": 1052
+        "picks": 1057
+      },
+      "open": {
+        "winRate": 48.81,
+        "playRate": 1.42,
+        "picks": 2610
       },
       "nomad": {
         "winRate": 40,
@@ -333,9 +333,9 @@
         "picks": 255
       },
       "water": {
-        "winRate": 46.96,
+        "winRate": 46.93,
         "playRate": 1.73,
-        "picks": 543
+        "picks": 554
       }
     },
     "strongAgainst": [
@@ -346,18 +346,18 @@
       },
       {
         "name": "jurchens",
-        "games": 127,
-        "winRate": 56.69
+        "games": 126,
+        "winRate": 57.14
       },
       {
         "name": "saxons",
-        "games": 103,
-        "winRate": 56.31
+        "games": 100,
+        "winRate": 57
       },
       {
         "name": "japanese",
-        "games": 201,
-        "winRate": 56.22
+        "games": 203,
+        "winRate": 56.65
       },
       {
         "name": "byzantines",
@@ -372,24 +372,24 @@
         "winRate": 38.68
       },
       {
-        "name": "burgundians",
-        "games": 172,
-        "winRate": 40.7
-      },
-      {
         "name": "khitans",
         "games": 86,
-        "winRate": 40.7
+        "winRate": 39.53
+      },
+      {
+        "name": "burgundians",
+        "games": 173,
+        "winRate": 39.88
       },
       {
         "name": "britons",
-        "games": 191,
-        "winRate": 40.84
+        "games": 189,
+        "winRate": 41.27
       },
       {
         "name": "dravidians",
-        "games": 166,
-        "winRate": 42.17
+        "games": 168,
+        "winRate": 42.26
       }
     ]
   },
