@@ -361,29 +361,29 @@
   "stats": {
     "winRate": 47.42,
     "playRate": 1.16,
-    "picks": 6898,
+    "picks": 6906,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-30T22:10:37.000Z",
-    "window": "2026-10-07 → 2026-12-30",
+    "updated": "2026-12-31T12:24:14.000Z",
+    "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/khitans",
     "byMapType": {
+      "open": {
+        "winRate": 47.58,
+        "playRate": 1.25,
+        "picks": 2297
+      },
       "other": {
-        "winRate": 47.56,
+        "winRate": 47.61,
         "playRate": 1.17,
-        "picks": 3522
+        "picks": 3520
       },
       "closed": {
-        "winRate": 45.14,
-        "playRate": 0.9,
-        "picks": 556
-      },
-      "open": {
-        "winRate": 47.65,
-        "playRate": 1.25,
-        "picks": 2294
+        "winRate": 45.06,
+        "playRate": 0.89,
+        "picks": 557
       },
       "nomad": {
         "winRate": 48.52,
@@ -391,9 +391,9 @@
         "picks": 169
       },
       "water": {
-        "winRate": 47.62,
+        "winRate": 47.66,
         "playRate": 1.15,
-        "picks": 357
+        "picks": 363
       }
     },
     "strongAgainst": [
@@ -414,13 +414,13 @@
       },
       {
         "name": "khmer",
-        "games": 168,
-        "winRate": 57.14
+        "games": 167,
+        "winRate": 56.89
       },
       {
-        "name": "saxons",
-        "games": 106,
-        "winRate": 56.6
+        "name": "danes",
+        "games": 66,
+        "winRate": 56.06
       }
     ],
     "weakAgainst": [
@@ -431,8 +431,8 @@
       },
       {
         "name": "tupi",
-        "games": 77,
-        "winRate": 35.06
+        "games": 76,
+        "winRate": 34.21
       },
       {
         "name": "wu",
@@ -441,13 +441,13 @@
       },
       {
         "name": "malay",
-        "games": 118,
-        "winRate": 36.44
+        "games": 119,
+        "winRate": 36.13
       },
       {
         "name": "ethiopians",
-        "games": 143,
-        "winRate": 37.06
+        "games": 142,
+        "winRate": 37.32
       }
     ]
   },

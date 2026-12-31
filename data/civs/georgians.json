@@ -295,31 +295,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.69,
+    "winRate": 48.63,
     "playRate": 1.22,
-    "picks": 7226,
+    "picks": 7218,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2026-12-30T22:10:37.000Z",
-    "window": "2026-10-07 → 2026-12-30",
+    "updated": "2026-12-31T12:24:14.000Z",
+    "window": "2026-10-08 → 2026-12-31",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/georgians",
     "byMapType": {
+      "open": {
+        "winRate": 50.23,
+        "playRate": 1.19,
+        "picks": 2180
+      },
       "other": {
         "winRate": 48.24,
         "playRate": 1.27,
-        "picks": 3841
-      },
-      "open": {
-        "winRate": 50.34,
-        "playRate": 1.19,
-        "picks": 2183
+        "picks": 3831
       },
       "closed": {
-        "winRate": 48.08,
+        "winRate": 47.72,
         "playRate": 1.09,
-        "picks": 676
+        "picks": 679
       },
       "nomad": {
         "winRate": 44.86,
@@ -327,9 +327,9 @@
         "picks": 185
       },
       "water": {
-        "winRate": 46.33,
-        "playRate": 1.1,
-        "picks": 341
+        "winRate": 46.65,
+        "playRate": 1.09,
+        "picks": 343
       }
     },
     "strongAgainst": [
@@ -344,26 +344,31 @@
         "winRate": 59.8
       },
       {
+        "name": "muisca",
+        "games": 73,
+        "winRate": 58.9
+      },
+      {
         "name": "khitans",
         "games": 85,
         "winRate": 58.82
       },
       {
-        "name": "muisca",
-        "games": 75,
-        "winRate": 58.67
-      },
-      {
         "name": "portuguese",
-        "games": 117,
-        "winRate": 58.12
+        "games": 116,
+        "winRate": 57.76
       }
     ],
     "weakAgainst": [
       {
         "name": "mayans",
         "games": 155,
-        "winRate": 38.71
+        "winRate": 38.06
+      },
+      {
+        "name": "vikings",
+        "games": 110,
+        "winRate": 40
       },
       {
         "name": "tatars",
@@ -371,14 +376,9 @@
         "winRate": 40.19
       },
       {
-        "name": "vikings",
-        "games": 109,
-        "winRate": 40.37
-      },
-      {
         "name": "romans",
-        "games": 109,
-        "winRate": 40.37
+        "games": 108,
+        "winRate": 40.74
       },
       {
         "name": "italians",
