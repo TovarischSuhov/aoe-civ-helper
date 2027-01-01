@@ -323,31 +323,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 49.28,
+    "winRate": 49.19,
     "playRate": 1.46,
-    "picks": 8665,
+    "picks": 8681,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T12:53:13.000Z",
+    "updated": "2027-01-01T22:17:46.000Z",
     "window": "2026-10-09 → 2027-01-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/burmese",
     "byMapType": {
+      "closed": {
+        "winRate": 53.84,
+        "playRate": 1.53,
+        "picks": 964
+      },
       "open": {
-        "winRate": 49.04,
+        "winRate": 48.93,
         "playRate": 1.48,
-        "picks": 2712
+        "picks": 2722
       },
       "other": {
         "winRate": 48.54,
         "playRate": 1.44,
-        "picks": 4312
-      },
-      "closed": {
-        "winRate": 54.11,
-        "playRate": 1.53,
-        "picks": 961
+        "picks": 4306
       },
       "nomad": {
         "winRate": 50.21,
@@ -355,9 +355,9 @@
         "picks": 237
       },
       "water": {
-        "winRate": 46.95,
+        "winRate": 46.46,
         "playRate": 1.37,
-        "picks": 443
+        "picks": 452
       }
     },
     "strongAgainst": [
@@ -368,8 +368,8 @@
       },
       {
         "name": "mapuche",
-        "games": 79,
-        "winRate": 58.23
+        "games": 78,
+        "winRate": 57.69
       },
       {
         "name": "hindustanis",
@@ -378,8 +378,8 @@
       },
       {
         "name": "gurjaras",
-        "games": 145,
-        "winRate": 57.24
+        "games": 143,
+        "winRate": 57.34
       },
       {
         "name": "berbers",
@@ -390,13 +390,13 @@
     "weakAgainst": [
       {
         "name": "shu",
-        "games": 99,
-        "winRate": 35.35
+        "games": 100,
+        "winRate": 35
       },
       {
         "name": "malay",
-        "games": 185,
-        "winRate": 40.54
+        "games": 188,
+        "winRate": 40.43
       },
       {
         "name": "japanese",
@@ -409,9 +409,9 @@
         "winRate": 43.08
       },
       {
-        "name": "chinese",
-        "games": 217,
-        "winRate": 43.32
+        "name": "ethiopians",
+        "games": 146,
+        "winRate": 43.15
       }
     ]
   },

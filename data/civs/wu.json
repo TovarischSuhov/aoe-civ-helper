@@ -351,31 +351,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.47,
+    "winRate": 50.46,
     "playRate": 1.06,
-    "picks": 6317,
+    "picks": 6310,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T12:53:13.000Z",
+    "updated": "2027-01-01T22:17:46.000Z",
     "window": "2026-10-09 → 2027-01-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/wu",
     "byMapType": {
-      "closed": {
-        "winRate": 47.36,
-        "playRate": 0.91,
-        "picks": 568
-      },
       "other": {
-        "winRate": 51.46,
+        "winRate": 51.34,
         "playRate": 1.05,
-        "picks": 3156
+        "picks": 3136
+      },
+      "closed": {
+        "winRate": 47.26,
+        "playRate": 0.9,
+        "picks": 565
       },
       "open": {
-        "winRate": 49.17,
+        "winRate": 49.35,
         "playRate": 1.05,
-        "picks": 1918
+        "picks": 1919
       },
       "nomad": {
         "winRate": 54.09,
@@ -383,9 +383,9 @@
         "picks": 220
       },
       "water": {
-        "winRate": 51.21,
-        "playRate": 1.4,
-        "picks": 455
+        "winRate": 51.28,
+        "playRate": 1.42,
+        "picks": 470
       }
     },
     "strongAgainst": [
@@ -396,40 +396,40 @@
       },
       {
         "name": "gurjaras",
-        "games": 88,
-        "winRate": 63.64
-      },
-      {
-        "name": "goths",
-        "games": 79,
-        "winRate": 60.76
+        "games": 91,
+        "winRate": 63.74
       },
       {
         "name": "danes",
-        "games": 56,
-        "winRate": 60.71
+        "games": 57,
+        "winRate": 61.4
       },
       {
         "name": "shu",
         "games": 58,
         "winRate": 60.34
+      },
+      {
+        "name": "hindustanis",
+        "games": 102,
+        "winRate": 59.8
       }
     ],
     "weakAgainst": [
-      {
-        "name": "celts",
-        "games": 111,
-        "winRate": 39.64
-      },
       {
         "name": "armenians",
         "games": 122,
         "winRate": 40.16
       },
       {
+        "name": "celts",
+        "games": 109,
+        "winRate": 40.37
+      },
+      {
         "name": "huns",
-        "games": 122,
-        "winRate": 41.8
+        "games": 121,
+        "winRate": 40.5
       },
       {
         "name": "tatars",
@@ -438,8 +438,8 @@
       },
       {
         "name": "georgians",
-        "games": 97,
-        "winRate": 42.27
+        "games": 96,
+        "winRate": 42.71
       }
     ]
   },

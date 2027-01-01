@@ -333,31 +333,31 @@
   },
   "sotl": null,
   "stats": {
-    "winRate": 53.62,
+    "winRate": 53.63,
     "playRate": 2.27,
-    "picks": 13479,
+    "picks": 13499,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T12:53:13.000Z",
+    "updated": "2027-01-01T22:17:46.000Z",
     "window": "2026-10-09 → 2027-01-01",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/maya",
     "byMapType": {
+      "closed": {
+        "winRate": 50.56,
+        "playRate": 1.71,
+        "picks": 1074
+      },
       "other": {
-        "winRate": 52.56,
+        "winRate": 52.61,
         "playRate": 2.19,
-        "picks": 6560
+        "picks": 6564
       },
       "open": {
-        "winRate": 55.82,
+        "winRate": 55.76,
         "playRate": 2.71,
         "picks": 4964
-      },
-      "closed": {
-        "winRate": 50.37,
-        "playRate": 1.71,
-        "picks": 1070
       },
       "nomad": {
         "winRate": 52.94,
@@ -365,36 +365,36 @@
         "picks": 272
       },
       "water": {
-        "winRate": 53.02,
+        "winRate": 52.96,
         "playRate": 1.89,
-        "picks": 613
+        "picks": 625
       }
     },
     "strongAgainst": [
       {
         "name": "gurjaras",
-        "games": 163,
-        "winRate": 63.8
+        "games": 165,
+        "winRate": 63.64
       },
       {
         "name": "saracens",
-        "games": 166,
-        "winRate": 63.25
+        "games": 167,
+        "winRate": 62.87
       },
       {
         "name": "poles",
-        "games": 236,
-        "winRate": 62.71
+        "games": 237,
+        "winRate": 62.87
       },
       {
         "name": "tatars",
-        "games": 216,
-        "winRate": 62.5
+        "games": 217,
+        "winRate": 62.67
       },
       {
-        "name": "turks",
-        "games": 163,
-        "winRate": 61.96
+        "name": "huns",
+        "games": 240,
+        "winRate": 62.08
       }
     ],
     "weakAgainst": [
@@ -410,18 +410,18 @@
       },
       {
         "name": "goths",
-        "games": 231,
-        "winRate": 46.75
+        "games": 229,
+        "winRate": 46.72
       },
       {
         "name": "franks",
-        "games": 244,
-        "winRate": 47.13
+        "games": 245,
+        "winRate": 47.35
       },
       {
         "name": "malians",
-        "games": 216,
-        "winRate": 47.22
+        "games": 215,
+        "winRate": 47.44
       }
     ]
   },
