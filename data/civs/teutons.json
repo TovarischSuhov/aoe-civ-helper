@@ -294,31 +294,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 48.54,
+    "winRate": 48.5,
     "playRate": 1.87,
-    "picks": 11089,
+    "picks": 11111,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T22:17:46.000Z",
-    "window": "2026-10-09 → 2027-01-01",
+    "updated": "2027-01-02T11:32:37.000Z",
+    "window": "2026-10-10 → 2027-01-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/teutons",
     "byMapType": {
-      "open": {
-        "winRate": 48.77,
-        "playRate": 1.75,
-        "picks": 3205
-      },
       "other": {
-        "winRate": 49.03,
-        "playRate": 1.78,
-        "picks": 5333
+        "winRate": 49.02,
+        "playRate": 1.79,
+        "picks": 5347
       },
       "closed": {
-        "winRate": 48.4,
-        "playRate": 2.78,
-        "picks": 1746
+        "winRate": 48.19,
+        "playRate": 2.77,
+        "picks": 1745
+      },
+      "open": {
+        "winRate": 48.78,
+        "playRate": 1.75,
+        "picks": 3206
       },
       "nomad": {
         "winRate": 43.08,
@@ -326,9 +326,9 @@
         "picks": 253
       },
       "water": {
-        "winRate": 45.47,
+        "winRate": 45.36,
         "playRate": 1.67,
-        "picks": 552
+        "picks": 560
       }
     },
     "strongAgainst": [
@@ -345,7 +345,7 @@
       {
         "name": "celts",
         "games": 185,
-        "winRate": 57.84
+        "winRate": 57.3
       },
       {
         "name": "varangians",
@@ -353,36 +353,36 @@
         "winRate": 56.39
       },
       {
-        "name": "saracens",
-        "games": 177,
-        "winRate": 55.37
+        "name": "portuguese",
+        "games": 153,
+        "winRate": 55.56
       }
     ],
     "weakAgainst": [
       {
         "name": "koreans",
-        "games": 195,
-        "winRate": 37.44
+        "games": 196,
+        "winRate": 37.24
       },
       {
         "name": "magyars",
-        "games": 278,
-        "winRate": 39.21
+        "games": 277,
+        "winRate": 39.35
       },
       {
         "name": "malians",
-        "games": 197,
-        "winRate": 40.61
+        "games": 196,
+        "winRate": 40.82
+      },
+      {
+        "name": "mongols",
+        "games": 551,
+        "winRate": 42.83
       },
       {
         "name": "bulgarians",
         "games": 182,
         "winRate": 42.86
-      },
-      {
-        "name": "vietnamese",
-        "games": 233,
-        "winRate": 42.92
       }
     ]
   },

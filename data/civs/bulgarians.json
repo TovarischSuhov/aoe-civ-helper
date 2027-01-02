@@ -288,31 +288,31 @@
   "strategy": {},
   "sotl": null,
   "stats": {
-    "winRate": 50.23,
+    "winRate": 50.22,
     "playRate": 1.77,
-    "picks": 10529,
+    "picks": 10534,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T22:17:46.000Z",
-    "window": "2026-10-09 → 2027-01-01",
+    "updated": "2027-01-02T11:32:37.000Z",
+    "window": "2026-10-10 → 2027-01-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/bulgarians",
     "byMapType": {
       "open": {
-        "winRate": 50.67,
+        "winRate": 50.69,
         "playRate": 1.87,
-        "picks": 3422
+        "picks": 3425
+      },
+      "closed": {
+        "winRate": 45.65,
+        "playRate": 1.37,
+        "picks": 863
       },
       "other": {
         "winRate": 50.36,
         "playRate": 1.82,
-        "picks": 5455
-      },
-      "closed": {
-        "winRate": 45.49,
-        "playRate": 1.38,
-        "picks": 864
+        "picks": 5449
       },
       "nomad": {
         "winRate": 56.2,
@@ -320,9 +320,9 @@
         "picks": 242
       },
       "water": {
-        "winRate": 51.1,
-        "playRate": 1.65,
-        "picks": 546
+        "winRate": 50.45,
+        "playRate": 1.66,
+        "picks": 555
       }
     },
     "strongAgainst": [
@@ -333,13 +333,8 @@
       },
       {
         "name": "jurchens",
-        "games": 109,
-        "winRate": 63.3
-      },
-      {
-        "name": "danes",
-        "games": 100,
-        "winRate": 60
+        "games": 108,
+        "winRate": 63.89
       },
       {
         "name": "incas",
@@ -348,8 +343,13 @@
       },
       {
         "name": "tupi",
-        "games": 119,
-        "winRate": 58.82
+        "games": 118,
+        "winRate": 59.32
+      },
+      {
+        "name": "danes",
+        "games": 100,
+        "winRate": 59
       }
     ],
     "weakAgainst": [
@@ -360,23 +360,23 @@
       },
       {
         "name": "japanese",
-        "games": 276,
-        "winRate": 42.03
+        "games": 275,
+        "winRate": 42.18
       },
       {
         "name": "huns",
-        "games": 206,
-        "winRate": 42.23
+        "games": 207,
+        "winRate": 42.51
       },
       {
-        "name": "celts",
-        "games": 171,
-        "winRate": 42.69
+        "name": "armenians",
+        "games": 175,
+        "winRate": 42.86
       },
       {
         "name": "mongols",
-        "games": 624,
-        "winRate": 42.95
+        "games": 628,
+        "winRate": 42.99
       }
     ]
   },

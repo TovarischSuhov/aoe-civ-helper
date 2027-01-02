@@ -350,31 +350,31 @@
     "takeaway": "Multiple scout/knight bonuses + cheaper castles; farm food now arrives instantly on age-up and buffed Throwing Axemen complement cavalry. Still the most beginner-friendly safe pick."
   },
   "stats": {
-    "winRate": 50.06,
+    "winRate": 50.09,
     "playRate": 1.84,
-    "picks": 10954,
+    "picks": 10956,
     "ladder": "1v1 Random Map",
     "rating": "top 4000 (high-Elo sample)",
-    "updated": "2027-01-01T22:17:46.000Z",
-    "window": "2026-10-09 → 2027-01-01",
+    "updated": "2027-01-02T11:32:37.000Z",
+    "window": "2026-10-10 → 2027-01-02",
     "source": "Self-aggregated from the live AoE2 match backend (aoe-api.worldsedgelink.com)",
     "sourceUrl": "https://github.com/ustacode/aoe2-apis",
     "sourceCiv": "https://aoestats.io/civs/franks",
     "byMapType": {
+      "closed": {
+        "winRate": 48.95,
+        "playRate": 1.67,
+        "picks": 1050
+      },
       "other": {
-        "winRate": 49.93,
-        "playRate": 1.88,
-        "picks": 5620
+        "winRate": 49.96,
+        "playRate": 1.87,
+        "picks": 5611
       },
       "open": {
         "winRate": 50.59,
-        "playRate": 1.93,
-        "picks": 3548
-      },
-      "closed": {
-        "winRate": 48.81,
-        "playRate": 1.67,
-        "picks": 1047
+        "playRate": 1.94,
+        "picks": 3550
       },
       "nomad": {
         "winRate": 47.37,
@@ -382,9 +382,9 @@
         "picks": 228
       },
       "water": {
-        "winRate": 51.66,
-        "playRate": 1.55,
-        "picks": 511
+        "winRate": 51.64,
+        "playRate": 1.54,
+        "picks": 517
       }
     },
     "strongAgainst": [
@@ -395,50 +395,50 @@
       },
       {
         "name": "incas",
-        "games": 178,
-        "winRate": 61.8
+        "games": 177,
+        "winRate": 61.58
+      },
+      {
+        "name": "danes",
+        "games": 110,
+        "winRate": 60
       },
       {
         "name": "dravidians",
         "games": 160,
-        "winRate": 60.63
-      },
-      {
-        "name": "danes",
-        "games": 111,
-        "winRate": 59.46
+        "winRate": 60
       },
       {
         "name": "varangians",
-        "games": 137,
-        "winRate": 57.66
+        "games": 136,
+        "winRate": 58.09
       }
     ],
     "weakAgainst": [
       {
         "name": "gurjaras",
-        "games": 134,
-        "winRate": 41.04
+        "games": 135,
+        "winRate": 40.74
       },
       {
         "name": "japanese",
-        "games": 290,
-        "winRate": 42.41
+        "games": 292,
+        "winRate": 42.47
       },
       {
         "name": "romans",
-        "games": 162,
-        "winRate": 43.83
-      },
-      {
-        "name": "armenians",
-        "games": 195,
-        "winRate": 44.1
+        "games": 160,
+        "winRate": 42.5
       },
       {
         "name": "malay",
-        "games": 182,
-        "winRate": 44.51
+        "games": 184,
+        "winRate": 44.02
+      },
+      {
+        "name": "armenians",
+        "games": 194,
+        "winRate": 44.33
       }
     ]
   },
